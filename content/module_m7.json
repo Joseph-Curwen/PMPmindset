@@ -3,7 +3,7 @@
  "order": 7,
  "title": "Risks, issues, knowledge and communication",
  "short": "Risks, issues, communication",
- "minutes": 19,
+ "minutes": 20,
  "intro": "Three everyday questions: has it happened yet, who already knows the answer, and how should this message travel? Each has a clear PMI answer, and each has exceptions that examiners like.",
  "objectives": [
   {
@@ -116,8 +116,7 @@
   "m7-q07",
   "m7-q08",
   "m7-q09",
-  "m7-q10",
-  "m7-q11"
+  "m7-q10"
  ],
  "interleaved": [
   "m7-q12",

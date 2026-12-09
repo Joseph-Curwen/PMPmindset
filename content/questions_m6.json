@@ -132,7 +132,7 @@
  },
  {
   "id": "m6-q04",
-  "pool": "module",
+  "pool": "review",
   "module": "m6",
   "type": "single",
   "stem": "A museum is developing a visitor-guide app in three-week iterations. The curators, who are the main users, give vague and changing descriptions of what the guide should do, and the product owner cannot turn them into clear backlog items. The product owner suggests pausing development for two months to write a complete requirements specification with the curators. What should the project manager recommend?",

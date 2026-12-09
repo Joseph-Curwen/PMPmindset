@@ -387,7 +387,7 @@
  },
  {
   "id": "m4-q10",
-  "pool": "module",
+  "pool": "review",
   "module": "m4",
   "type": "single",
   "stem": "A hospital is installing a new imaging archive under a predictive plan. The team must estimate the work to connect the archive to a radiotherapy planning system. No one on the team has worked with that system, and the team says it cannot give a reliable estimate. The hospital's medical physics department has a specialist in the system. The baseline is due for approval next month. What should the project manager do?",

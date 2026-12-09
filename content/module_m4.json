@@ -3,7 +3,7 @@
  "order": 4,
  "title": "Servant leadership, the team and conflict",
  "short": "Leading the team",
- "minutes": 19,
+ "minutes": 20,
  "intro": "Most People questions turn on one judgement: how far should the project manager step in? The default is to support the team and let it decide. This module shows which facts in a stem change that.",
  "objectives": [
   {
@@ -115,7 +115,6 @@
   "m4-q07",
   "m4-q08",
   "m4-q09",
-  "m4-q10",
   "m4-q11"
  ],
  "interleaved": [

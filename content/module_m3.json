@@ -3,7 +3,7 @@
  "order": 3,
  "title": "Authority, urgency and the schedule",
  "short": "Authority and escalation",
- "minutes": 19,
+ "minutes": 20,
  "intro": "Three questions decide most 'what now?' items: is this mine to solve, does it need action today, and does it really threaten the finish date? Each has exceptions that the exam likes to test.",
  "objectives": [
   {
@@ -108,7 +108,6 @@
  "practice": [
   "m3-q01",
   "m3-q02",
-  "m3-q03",
   "m3-q04",
   "m3-q05",
   "m3-q06",

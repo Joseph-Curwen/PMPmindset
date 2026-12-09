@@ -3,7 +3,7 @@
  "order": 5,
  "title": "Predictive governance: change, plans and closure",
  "short": "Predictive governance",
- "minutes": 19,
+ "minutes": 20,
  "intro": "Predictive projects run on agreed baselines and documents. This module trains three moves: taking a change through the process, finding the plan that already answers the question, and closing properly, including when a project is cancelled.",
  "objectives": [
   {
@@ -118,7 +118,6 @@
   "m5-q07",
   "m5-q08",
   "m5-q09",
-  "m5-q10",
   "m5-q11"
  ],
  "interleaved": [
