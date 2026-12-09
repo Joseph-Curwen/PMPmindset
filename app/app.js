@@ -113,7 +113,7 @@
     let h = '<div class="stack">';
     h += chipsFor(q, opts.chip);
     if (q.case) h += `<div class="card flat case small"><div class="label">Scenario</div><div>${md(q.case.text)}</div></div>`;
-    if (opts.hints && q.hints && q.hints.length) h += `<div class="card flat small"><div class="label">Method — first steps done for you</div>${q.hints.map((s) => `<div class="step"><b class="sl">${esc(s.label)}</b>${md(s.text)}</div>`).join('')}</div>`;
+    if (opts.hints && q.hints && q.hints.length) h += `<div class="card flat small hintbox"><div class="label">First two steps done for you</div>${q.hints.map((s) => `<p><strong>${esc(s.label)}:</strong> ${md(s.text)}</p>`).join('')}</div>`;
     h += `<p class="stem">${md(q.stem)}</p><div class="opts">`;
     q.options.forEach((o, i) => {
       h += `<button class="opt${sel.includes(i) ? ' sel' : ''}" data-opt="${i}" aria-pressed="${sel.includes(i)}"><span class="badge">${LETTERS[i]}</span><span class="otext">${md(o.text)}</span></button>`;
@@ -184,8 +184,8 @@
     let h = '<div class="stack-lg">';
     h += `<div class="hero"><h1>PMP Mindset</h1><p class="muted small" style="margin-top:4px">Course ${cp}% complete${st.n ? ` · ${pct(st.ok, st.n)}% correct so far` : ''}</p><div class="mini" style="height:6px;border-radius:3px"><i style="width:${cp}%"></i></div></div>`;
     h += `<div class="tiles">
-      <button class="tile" data-go="review"><b>Daily review</b><span>${due ? due + ' due today' : '10 questions · 10 min'}</span></button>
-      <button class="tile" data-go="final"><b>Final exam</b><span>${S.finalDone ? 'Last score ' + S.finalDone.score + '%' : '40 questions · 35 min'}</span></button>
+      <button class="tile" data-go="review"><b>Daily review</b><span>${due ? due + ' due today' : '10 questions'}</span></button>
+      <button class="tile" data-go="final"><b>Final exam</b><span>${S.finalDone ? 'Last score ' + S.finalDone.score + '%' : '40 questions'}</span></button>
       <button class="tile" data-go="rulebook"><b>Rulebook</b><span>${RULES.length} rules, one page</span></button>
       <button class="tile" data-go="progress"><b>Progress</b><span>${st.n ? st.n + ' answers logged' : 'Accuracy and confidence'}</span></button></div>`;
     h += '<div><h3 style="margin-bottom:10px">Modules</h3>';

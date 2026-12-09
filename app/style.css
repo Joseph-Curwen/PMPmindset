@@ -140,3 +140,4 @@ details.rule .rb > * + * { margin-top: 10px; }
 .seg button { flex: 1; min-height: 48px; border: 0; background: var(--surface); color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
 .seg button.on { background: var(--accent); color: var(--on-accent); }
 .center { text-align: center; }
+.hintbox { padding: 12px 14px; } .hintbox > * + * { margin-top: 4px; }
