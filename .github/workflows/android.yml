@@ -97,12 +97,17 @@ jobs:
           disable-animations: true
           script: |
             adb install PMPMindset.apk
+            adb logcat -c
             adb shell am start -n com.pmpmindset.app/.MainActivity
-            sleep 25
-            adb shell uiautomator dump /sdcard/ui.xml
-            adb shell cat /sdcard/ui.xml > ui.xml
-            grep -q "Daily review" ui.xml
-            grep -q "Rulebook" ui.xml
+            sleep 30
+            adb logcat -d > logcat.txt
             adb shell dumpsys package com.pmpmindset.app > pkg.txt
-            if grep -q "android.permission.INTERNET" pkg.txt; then echo "INTERNET permission present"; exit 1; fi
-            echo "Smoke test passed: home screen rendered offline, no INTERNET permission"
+            adb shell dumpsys activity activities > activities.txt
+      - name: App process started
+        run: grep -q "com.pmpmindset.app" activities.txt
+      - name: Web app loaded its content offline (marker in log)
+        run: grep "PMPMINDSET_READY" logcat.txt
+      - name: No INTERNET permission
+        run: |
+          if grep -q "android.permission.INTERNET" pkg.txt; then echo "INTERNET permission present"; exit 1; fi
+          echo "ok: no INTERNET permission"

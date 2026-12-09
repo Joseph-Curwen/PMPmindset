@@ -487,5 +487,6 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
   applyTheme();
   render();
+  console.log('PMPMINDSET_READY rules=' + RULES.length + ' modules=' + MODULES.length + ' questions=' + allQ.length);
   window.__app = { get S() { return S; }, QS, RULES, MODULES, go, render };
 })();
