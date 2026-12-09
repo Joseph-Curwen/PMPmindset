@@ -1,0 +1,1654 @@
+[
+ {
+  "id": "fx-01",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A utility is building a solar farm against an approved cost baseline. The monthly earned value report shows the cost performance index falling from 1.02 to 0.88 in a single period. Nobody on the team has yet explained the drop, and the sponsor has asked for a revised forecast by the end of the week. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Request release of contingency reserve to cover the overrun.",
+    "correct": false,
+    "why": "Contingency is for identified risks; nothing yet shows what caused the drop or that a real overrun exists."
+   },
+   {
+    "text": "Send the sponsor a revised forecast based on the new index.",
+    "correct": false,
+    "why": "A forecast built on an unexplained figure may be wrong, for example if costs were booked to the wrong period."
+   },
+   {
+    "text": "Instruct the work package leads to cut spending next period.",
+    "correct": false,
+    "why": "This is a fix chosen before the cause is known; it may cut the wrong work."
+   },
+   {
+    "text": "Analyse the period's cost data with the cost controller.",
+    "correct": true,
+    "why": "The drop is new and unexplained, so the first step is to understand it with the people who hold the cost data."
+   }
+  ],
+  "rules": [
+   "R04",
+   "R01"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 9,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "The sponsor's deadline makes the forecast feel like the first task. A forecast is only as good as the understanding behind it, and the stem says nobody has explained the drop."
+ },
+ {
+  "id": "fx-02",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A payments start-up builds a merchant dashboard in two-week sprints. On day four the developers find that one selected story, an export function, is twice as large as estimated. They and the product owner want to replace it with a smaller story from the product backlog, and all agree that the sprint goal would still be met. A developer asks the scrum master whether this is allowed. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Help the developers and product owner to adjust the sprint scope.",
+    "correct": true,
+    "why": "Sprint scope may be renegotiated between developers and product owner as more is learned, provided the sprint goal is not endangered."
+   },
+   {
+    "text": "Explain that sprint scope is fixed and the swap must wait a sprint.",
+    "correct": false,
+    "why": "The sprint goal is protected, not every item; the stem says the goal would still be met."
+   },
+   {
+    "text": "Ask the developers to work extra hours to finish the export function.",
+    "correct": false,
+    "why": "Overtime to defend an estimate that proved wrong is not needed when the goal can be met another way."
+   },
+   {
+    "text": "Advise the product owner to cancel the sprint and plan it again.",
+    "correct": false,
+    "why": "Cancellation is for a sprint goal that has become obsolete; this goal remains valid."
+   }
+  ],
+  "rules": [
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Sprint scope can be clarified and renegotiated with the product owner as long as the sprint goal is not endangered.",
+  "trap": "Candidates often memorise that nothing changes once a sprint has started. The protected thing is the sprint goal; the items serving it can be renegotiated with the product owner."
+ },
+ {
+  "id": "fx-03",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A pharmaceutical firm runs a hybrid project: a production line under a baselined plan and a batch-tracking application built in iterations. A senior validation engineer has three times dismissed colleagues' findings in review meetings, against the team charter. The project manager has twice coached him privately and noted both conversations. Yesterday he did it again. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Hold a third private coaching conversation about the team charter.",
+    "correct": false,
+    "why": "Two documented conversations have not changed the behaviour; repeating the same step lets the breach continue."
+   },
+   {
+    "text": "Pursue the matter through the organisation's performance process.",
+    "correct": true,
+    "why": "Coaching came first and was tried twice; a repeated ground-rule breach then goes through the organisation's process."
+   },
+   {
+    "text": "Remove him from review meetings and circulate his comments by email.",
+    "correct": false,
+    "why": "This is a penalty imposed by the project manager alone, and it removes needed expertise from the reviews."
+   },
+   {
+    "text": "Ask the team to revise the charter's rule on behaviour in reviews.",
+    "correct": false,
+    "why": "The rule is clear and agreed; the problem is that one person does not keep it."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R12"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Repeated ground-rule violations are addressed privately first, then through the organisation's process.",
+  "trap": "Servant leadership is often read as endless patience. Coaching comes first, but persistent breaches of an agreed ground rule are still dealt with."
+ },
+ {
+  "id": "fx-04",
+  "pool": "final",
+  "module": "final",
+  "type": "multi",
+  "stem": "On a predictive bridge-refurbishment project that is two weeks behind its baseline, the project manager walks the site and sees that a scaffold on which four painters are working has lost several of its ties to the structure. The subcontractor's foreman says the crew will finish in an hour and the ties can be refitted afterwards. Which two actions should the project manager take? (Choose two)",
+  "options": [
+   {
+    "text": "Allow the hour of work to finish, then have the ties refitted.",
+    "correct": false,
+    "why": "This trades the painters' safety against an hour of progress."
+   },
+   {
+    "text": "Stop work on the scaffold and have the painters come down.",
+    "correct": true,
+    "why": "Immediate danger to people: the affected work stops first, whatever the schedule says."
+   },
+   {
+    "text": "Assess the schedule effect of a stoppage before deciding.",
+    "correct": false,
+    "why": "Analysis comes after people are safe; the two-week delay has no bearing on this decision."
+   },
+   {
+    "text": "Report the condition under the site's safety procedure.",
+    "correct": true,
+    "why": "Safety violations are reported through the established procedure so that the scaffold is made safe and the event is recorded."
+   },
+   {
+    "text": "Raise the missing ties at the next weekly safety meeting.",
+    "correct": false,
+    "why": "Deferring a present hazard to a meeting leaves four people at risk in the meantime."
+   }
+  ],
+  "rules": [
+   "R24",
+   "R08"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "exception": "Immediate danger to people: make it safe first and analyse afterwards.",
+  "trap": "The project is late and the foreman's offer sounds practical. Safety is not weighed against schedule, and stopping the affected work is the one stop PMI expects without analysis."
+ },
+ {
+  "id": "fx-05",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A contractor is building a school extension against a baselined schedule. Delivery of the internal doors will be six working days late. The project manager has checked the schedule: door installation has fourteen days of total float, and its crew is not needed on any critical activity. The site supervisor proposes paying for express delivery. What should the project manager do?",
+  "options": [
+   {
+    "text": "Approve the express delivery to keep the original installation date.",
+    "correct": false,
+    "why": "This buys back time the project does not need; the completion date is not threatened."
+   },
+   {
+    "text": "Raise a change request to move the schedule baseline by six days.",
+    "correct": false,
+    "why": "The baseline completion date is unaffected, so there is nothing to change."
+   },
+   {
+    "text": "Record the delay and keep monitoring the float on that activity.",
+    "correct": true,
+    "why": "The delay is well inside the activity's float and touches no critical work, so no recovery is needed; the remaining float is watched."
+   },
+   {
+    "text": "Overlap door installation with plastering to recover the six days.",
+    "correct": false,
+    "why": "Fast tracking adds rework risk; it is not justified when float absorbs the delay."
+   }
+  ],
+  "rules": [
+   "R09",
+   "R03"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A delay on an activity with float may need no recovery action.",
+  "trap": "A late delivery triggers the urge to recover, and an option that only records and monitors looks like doing nothing. Checking the float was the action; it showed that no recovery is required."
+ },
+ {
+  "id": "fx-06",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A regional bank has trained its teams and now delivers a mortgage application service in sprints. The head of finance, who approves the quarterly funding, says she cannot work without a detailed eighteen-month plan and asks the project manager to return the project to a predictive approach. The product owner maintains a release roadmap. What should the project manager do?",
+  "options": [
+   {
+    "text": "Prepare a detailed eighteen-month plan in order to secure her approval.",
+    "correct": false,
+    "why": "This gives in by switching back in practice, and commits to detail the approach deliberately leaves open."
+   },
+   {
+    "text": "Ask the sponsor to approve the funding without her involvement.",
+    "correct": false,
+    "why": "Bypassing a stakeholder with real authority damages trust and leaves her concern unresolved."
+   },
+   {
+    "text": "Send her the agile training material that the teams received.",
+    "correct": false,
+    "why": "Generic material by email does not address what she needs for funding decisions."
+   },
+   {
+    "text": "Meet her to understand her needs and show how the roadmap serves them.",
+    "correct": true,
+    "why": "A stakeholder who resists agile is engaged and educated, starting from what she needs for her own decisions."
+   }
+  ],
+  "rules": [
+   "R19",
+   "R22"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "She holds the money, so producing the plan she asks for looks like good stakeholder management. Her need is a basis for funding decisions, which may be met without abandoning the approach."
+ },
+ {
+  "id": "fx-07",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A rail operator is renewing signalling equipment under a predictive plan. In a risk workshop, two engineers rate the same threat as high and as low because each reads the probability scale differently, and nobody is sure how often risks are to be reviewed. A new team member asks how the project settles such points. What should the project manager do?",
+  "options": [
+   {
+    "text": "Check how earlier threats were rated in the risk register.",
+    "correct": false,
+    "why": "The risk register lists the risks and their ratings; it does not define the scales behind them."
+   },
+   {
+    "text": "Ask both engineers to justify their rating and take the average.",
+    "correct": false,
+    "why": "Averaging two readings of an unclear scale produces a number without a shared meaning."
+   },
+   {
+    "text": "Review the risk management plan's definitions with the team.",
+    "correct": true,
+    "why": "How risk is managed, including scales and review frequency, is set out in the risk management plan."
+   },
+   {
+    "text": "Let the owner of the threat decide which rating is to apply.",
+    "correct": false,
+    "why": "One person's choice settles this threat but leaves the scale and the review rhythm undefined."
+   }
+  ],
+  "rules": [
+   "R14"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "The risk register is the risk document people open every week, so it is the first one that comes to mind. It holds the risks; the rules for rating them live in the plan."
+ },
+ {
+  "id": "fx-08",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A retail chain's loyalty app is developed in two-week sprints. In each of the last three sprints, stories accepted at the sprint review later produced defects in live use. Developers and testers give different explanations for this. The retrospective takes place tomorrow. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Explore the root cause with the team at the retrospective.",
+    "correct": true,
+    "why": "The problem recurs and its cause is disputed; the people who do the work find the cause first, and the retrospective is tomorrow."
+   },
+   {
+    "text": "Add a second code review to the team's definition of done.",
+    "correct": false,
+    "why": "This is a remedy picked before the cause is known; the defects may have nothing to do with code review."
+   },
+   {
+    "text": "Ask the product owner to plan fewer stories for the next sprint.",
+    "correct": false,
+    "why": "It assumes overload is the cause, which nobody has confirmed, and it reduces delivery without fixing anything."
+   },
+   {
+    "text": "Bring in a test specialist from another team to check each story.",
+    "correct": false,
+    "why": "Extra inspection treats the symptom and bypasses the team, which has not yet examined the problem itself."
+   }
+  ],
+  "rules": [
+   "R05",
+   "R11"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "Adding a check feels like taking quality seriously. When explanations differ, a check aimed at the wrong cause costs time and the defects keep coming."
+ },
+ {
+  "id": "fx-09",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A retailer's hybrid project combines a warehouse extension built under a fixed-price contract with a stock application developed in sprints. In a video call, the project manager and the contractor's director settle a dispute and agree a revised delivery date. The contract requires changes to dates to be made by written notice. The director says the call is sufficient between partners. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Rely on the call in order to protect the working relationship.",
+    "correct": false,
+    "why": "Goodwill does not replace the contract's notice requirement; an unrecorded date cannot be relied on later."
+   },
+   {
+    "text": "Update the schedule with the revised date and inform the team.",
+    "correct": false,
+    "why": "The date is not contractually valid until notice is given, so the schedule would rest on an informal promise."
+   },
+   {
+    "text": "Confirm the revised date in writing as the contract requires.",
+    "correct": true,
+    "why": "The conversation settled the matter; a contractual change still needs the written record that the contract prescribes."
+   },
+   {
+    "text": "Ask the sponsor to settle the form of the agreement with the director.",
+    "correct": false,
+    "why": "The contract already states the form; applying it is within the project manager's authority."
+   }
+  ],
+  "rules": [
+   "R22",
+   "R14"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Formal matters such as contract notices still need a written record after the conversation.",
+  "trap": "After a difficult dispute ends well, insisting on paperwork feels like distrust. The conversation was the right way to resolve it; the written notice is what makes the result hold."
+ },
+ {
+  "id": "fx-10",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "case": {
+   "id": "C-fx-2",
+   "text": "A water company is building a pumping station under a predictive plan with approved baselines. The risk register lists a threat that the river may flood the excavation; the agreed response is to hire dewatering pumps, funded from the contingency reserve. The sponsor controls a separate management reserve."
+  },
+  "stem": "After a week of rain the river rises and water begins to enter the excavation. The site manager calls the project manager and asks how to proceed. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Implement the dewatering response recorded in the risk register.",
+    "correct": true,
+    "why": "An identified risk has occurred and an agreed response exists, so the response is executed without re-analysis."
+   },
+   {
+    "text": "Analyse the effect of the flooding on the schedule and the budget.",
+    "correct": false,
+    "why": "Analysis would be the first step for an unplanned event; here the plan already says what to do, and delay lets the water rise."
+   },
+   {
+    "text": "Ask the sponsor to release funds from the management reserve.",
+    "correct": false,
+    "why": "The response is funded from contingency reserve, which is inside the plan; management reserve is for unforeseen work."
+   },
+   {
+    "text": "Raise a change request to add dewatering to the project scope.",
+    "correct": false,
+    "why": "The response is already part of the approved plan, so no change is being requested."
+   }
+  ],
+  "rules": [
+   "R20",
+   "R03"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "When an identified risk occurs, its planned response is executed; analyse-first does not apply where an agreed response exists.",
+  "trap": "The analyse-first habit. It is sound for something new, but a risk that was identified, analysed and given a response has had its analysis already."
+ },
+ {
+  "id": "fx-11",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "case": {
+   "id": "C-fx-2",
+   "text": "A water company is building a pumping station under a predictive plan with approved baselines. The risk register lists a threat that the river may flood the excavation; the agreed response is to hire dewatering pumps, funded from the contingency reserve. The sponsor controls a separate management reserve."
+  },
+  "stem": "During excavation the team uncovers an unrecorded buried culvert that must be diverted. The diversion is within the project's scope but appears nowhere in the risk register. The team has estimated its cost, and the contingency reserve is fully allocated to identified risks. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Fund the diversion from the contingency reserve held for flooding.",
+    "correct": false,
+    "why": "Contingency reserve is allocated to identified risks; spending it here leaves the flooding threat unfunded."
+   },
+   {
+    "text": "Ask the sponsor for management reserve, with the estimate.",
+    "correct": true,
+    "why": "Unforeseen in-scope work is what management reserve is for, and its release is the sponsor's decision, made on the project manager's analysis."
+   },
+   {
+    "text": "Ask the site team to reduce other work to free up the amount.",
+    "correct": false,
+    "why": "Cutting approved work to find money changes the scope without a decision from the change authority."
+   },
+   {
+    "text": "Add the culvert to the risk register and plan a response.",
+    "correct": false,
+    "why": "The culvert has been found, so it is an issue to resolve, not an uncertain future event."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R20"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Management reserve lies outside the project manager's authority: go to the sponsor with the analysis and the request.",
+  "trap": "On site, money in the project is money in the project, and the nearest reserve gets used. PMI separates the two reserves by who controls them and what they are for."
+ },
+ {
+  "id": "fx-12",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "An agricultural cooperative is building a crop-forecasting service in iterations. Two data engineers argue in most design sessions about how to structure the weather data, each challenging the other's proposals. Their stories are completed on time, the iteration goal is on track, and other team members say the debates improve the design. A visiting stakeholder asks the project manager to intervene. What should the project manager do?",
+  "options": [
+   {
+    "text": "Facilitate a session in which the two engineers agree on one approach.",
+    "correct": false,
+    "why": "Facilitation is for conflict that persists and threatens objectives; here the work and the design benefit."
+   },
+   {
+    "text": "Decide which data structure to use so that the arguments stop.",
+    "correct": false,
+    "why": "Directing is reserved for emergencies, and how to build the solution belongs to the team."
+   },
+   {
+    "text": "Continue to observe, since the debate is not harming the work.",
+    "correct": true,
+    "why": "This is healthy disagreement with progress intact: the right level to handle it is the two engineers themselves."
+   },
+   {
+    "text": "Meet each engineer separately to find the source of the conflict.",
+    "correct": false,
+    "why": "This treats a productive technical debate as a problem to be solved and signals that challenge is unwelcome."
+   }
+  ],
+  "rules": [
+   "R12"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Healthy disagreement with progress intact: do not intervene; observe.",
+  "trap": "A stakeholder's request and audible arguments make inaction feel negligent. The stem gives three signs that the disagreement is productive."
+ },
+ {
+  "id": "fx-13",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A university is developing a course-registration service in three-week sprints. Student representatives who tried the latest increment have several comments on the timetable view. They ask the scrum master when they can give their feedback to the team. The sprint ends in two days and none of the comments is urgent. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Invite the representatives to the sprint retrospective.",
+    "correct": false,
+    "why": "The retrospective is where the team examines how it works; it is not the forum for product feedback."
+   },
+   {
+    "text": "Ask the representatives to brief the developers this afternoon.",
+    "correct": false,
+    "why": "Non-urgent comments do not justify interrupting the sprint when the review is two days away."
+   },
+   {
+    "text": "Collect the comments by email and rank them for the next sprint.",
+    "correct": false,
+    "why": "Ranking work is the product owner's role, and email loses the conversation about the increment."
+   },
+   {
+    "text": "Invite the representatives to the sprint review in two days.",
+    "correct": true,
+    "why": "Feedback on the product belongs in the sprint review, which is two days away, and nothing here is urgent."
+   }
+  ],
+  "rules": [
+   "R17"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "Review and retrospective both sit at the end of the sprint and both involve feedback, so they are easily swapped. One is about the product, the other about the team's way of working."
+ },
+ {
+  "id": "fx-14",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A port authority is procuring dredging services for a harbour extension under its procurement management plan. Bids close in five days. A senior operations director asks the project manager to tell a long-standing contractor the lowest price received so far, arguing that this contractor's experience would reduce delivery risk. The authority's procurement policy forbids sharing bid information. What should the project manager do?",
+  "options": [
+   {
+    "text": "Assess how the disclosure would affect delivery risk before deciding.",
+    "correct": false,
+    "why": "A prohibited act is not weighed against its benefits; assessing it treats a mandatory rule as negotiable."
+   },
+   {
+    "text": "Decline the request and explain what the procurement policy allows.",
+    "correct": true,
+    "why": "The request breaks a policy in force and is unfair to other bidders; it is refused, with the reason and the compliant route."
+   },
+   {
+    "text": "Pass the request to the procurement officer to handle as they see fit.",
+    "correct": false,
+    "why": "Forwarding it without objection leaves the improper request alive and avoids the project manager's own responsibility."
+   },
+   {
+    "text": "Share a price range without naming the bidder who submitted it.",
+    "correct": false,
+    "why": "A range still gives one bidder confidential information the others do not have."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R24"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A request to do something illegal or unethical is refused: explain why and point to the compliant alternative.",
+  "trap": "A senior person with a reasonable-sounding argument, plus the habit of assessing every request before answering. Assessment is for legitimate requests; this one is forbidden by policy."
+ },
+ {
+  "id": "fx-15",
+  "pool": "final",
+  "module": "final",
+  "type": "multi",
+  "stem": "A telecom provider's billing team works in sprints. The organisation has approved an AI assistant for internal use, under a policy that customer data must not be entered into it. The assistant has drafted a release forecast from the team's board; the forecast looks plausible, and the steering group expects it today. Which two actions should the project manager take? (Choose two)",
+  "options": [
+   {
+    "text": "Check the forecast against the team's actual velocity data.",
+    "correct": true,
+    "why": "The project manager stays accountable for what is reported, so the tool's output is verified against the source data."
+   },
+   {
+    "text": "Send the forecast as drafted, noting that an AI tool produced it.",
+    "correct": false,
+    "why": "A label does not transfer accountability; an unverified forecast may mislead the steering group."
+   },
+   {
+    "text": "Discard the draft, because AI output is unsuitable for reporting.",
+    "correct": false,
+    "why": "The tool is approved for internal use; refusing it outright is not required by the policy or by PMI."
+   },
+   {
+    "text": "Confirm that no customer data was entered into the assistant.",
+    "correct": true,
+    "why": "The policy protecting confidential data is in force, and compliance with it is the project manager's responsibility."
+   },
+   {
+    "text": "Ask the AI assistant to confirm that its forecast is accurate.",
+    "correct": false,
+    "why": "A tool confirming its own output is not verification."
+   }
+  ],
+  "rules": [
+   "R24"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 9,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "A plausible draft and a deadline today invite sending it on. AI output is a tool's output: the person who reports it answers for its accuracy and for the data used."
+ },
+ {
+  "id": "fx-16",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A food manufacturer is installing a bottling line against a baselined schedule with a contractual start-up date. The filler supplier confirms that delivery will be five weeks late, on the critical path. The project manager and the team have analysed every compression option; together these recover two weeks at most. The steering committee next meets in a month. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Keep reporting the baseline date until the filler has arrived.",
+    "correct": false,
+    "why": "Reporting a date known to be unachievable is misleading and removes the stakeholders' time to react."
+   },
+   {
+    "text": "Present the delay at next month's steering committee meeting.",
+    "correct": false,
+    "why": "Holding known bad news for a month is deferral; a contractual date is affected and the decision-makers need the time."
+   },
+   {
+    "text": "Authorise overtime to try to recover the remaining three weeks.",
+    "correct": false,
+    "why": "The completed analysis already shows that compression recovers two weeks at most; this spends money against the evidence."
+   },
+   {
+    "text": "Report the forecast delay now and raise a change request.",
+    "correct": true,
+    "why": "Analysis shows recovery is impossible within the project manager's authority, so the delay is reported honestly and taken to the change authority."
+   }
+  ],
+  "rules": [
+   "R08",
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "If recovery is impossible within your authority, report the delay honestly and raise a change request.",
+  "trap": "Many candidates have learned that a project manager does not report a delay but fixes it. That holds while recovery is possible; once analysis shows it is not, honest reporting is the proactive step."
+ },
+ {
+  "id": "fx-17",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A municipality is developing a parking-permit service in iterations. Three iterations before launch, a residents' association that was never consulted objects publicly to the permit zones, and the council postpones the launch. The stakeholder register had not been revisited since the project started. What should the project manager have done to prevent this?",
+  "options": [
+   {
+    "text": "Met the association as soon as it objected to understand its concerns.",
+    "correct": false,
+    "why": "This is a sound reaction to the objection, but it comes after the damage and prevents nothing."
+   },
+   {
+    "text": "Asked the council to announce the permit zones only after the launch.",
+    "correct": false,
+    "why": "Withholding information from affected people postpones the objection and makes it stronger."
+   },
+   {
+    "text": "Repeated stakeholder identification and analysis during the project.",
+    "correct": true,
+    "why": "The stem asks for prevention: continuous identification would have found the association before it became an opponent."
+   },
+   {
+    "text": "Sent the published status reports to all residents from the start.",
+    "correct": false,
+    "why": "Broadcasting the same report to everyone is not identifying or analysing stakeholders, and status reports do not ask for views."
+   }
+  ],
+  "rules": [
+   "R22",
+   "R01"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "'Should have done' asks for prevention in the past, not for a fix now.",
+  "trap": "Meeting an upset stakeholder is the right first reaction, so it looks right here. The final sentence asks what should have happened earlier."
+ },
+ {
+  "id": "fx-18",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A medical-device maker is building a sterile filling line to a baselined, validated design, while the operator screens are developed in iterations. Operators cannot yet say how the screens should be laid out. A manager proposes starting production early and adjusting screens and equipment from real use; any change to the validated line requires costly revalidation. What should the project manager recommend?",
+  "options": [
+   {
+    "text": "Start production early and adjust the line as operators give feedback.",
+    "correct": false,
+    "why": "Incremental delivery on a validated line means repeated revalidation; the stem says each change is costly."
+   },
+   {
+    "text": "Freeze the screen design now, based on the engineers' best judgement.",
+    "correct": false,
+    "why": "This removes the users' feedback at the point where their requirements are unclear."
+   },
+   {
+    "text": "Test screen mock-ups with operators before the design is frozen.",
+    "correct": true,
+    "why": "Where rework is very expensive, early feedback comes from prototypes and models instead of from the live product."
+   },
+   {
+    "text": "Pause screen development until operators can state what they need.",
+    "correct": false,
+    "why": "People seldom know what they need until they see something; waiting produces no new information."
+   }
+  ],
+  "rules": [
+   "R17",
+   "R02"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Where rework is very expensive or regulation fixes the design, use prototypes, models or phase reviews for feedback.",
+  "trap": "Agile teaching says to deliver early and learn from real use. That works for the screens' design, but the regulated equipment limits how the feedback can be obtained."
+ },
+ {
+  "id": "fx-19",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A machine builder has installed and commissioned a packaging cell for a customer under a predictive, fixed-scope agreement. Every test in the acceptance plan has passed, but the customer's plant manager has been travelling and has not signed the acceptance certificate. Functional managers are asking for their engineers back, and the finance department wants to close the project account. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Release the engineers, since the acceptance tests have all passed.",
+    "correct": false,
+    "why": "If the customer raises a point before signing, the people able to resolve it would be gone."
+   },
+   {
+    "text": "Close the project account and archive the project records.",
+    "correct": false,
+    "why": "Financial and administrative closure follow acceptance; closing first leaves no route for late costs."
+   },
+   {
+    "text": "Issue the final invoice on the strength of the passed tests.",
+    "correct": false,
+    "why": "Final payment normally depends on formal acceptance, which the customer has not yet given."
+   },
+   {
+    "text": "Obtain the customer's signed acceptance of the packaging cell.",
+    "correct": true,
+    "why": "A project cannot be closed while formal acceptance is missing; passed tests are evidence for acceptance, not the acceptance itself."
+   }
+  ],
+  "rules": [
+   "R15"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 10,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "When the tests have passed, the work feels finished and everyone wants to move on. For PMI, completion is a formal act by the customer."
+ },
+ {
+  "id": "fx-20",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A hospital group has formed its first agile team to build an appointment-booking service. The team has been trained, but after two sprints its daily meetings run to forty minutes, sprint planning ends without a sprint goal, and members wait to be told what to do. They ask the scrum master for help. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Let the team work it out, because self-organising teams learn by doing.",
+    "correct": false,
+    "why": "Leaving a struggling new team alone after it asked for help is withholding support, not empowerment."
+   },
+   {
+    "text": "Guide the events closely for now, stepping back as the team matures.",
+    "correct": true,
+    "why": "A team new to agile may need more direction for a while; the style is adapted to the team and relaxed as it learns."
+   },
+   {
+    "text": "Assign each member's tasks every day until the release is delivered.",
+    "correct": false,
+    "why": "This takes ownership of the work away for the whole release, well beyond temporary guidance on the events."
+   },
+   {
+    "text": "Ask management to return the project to a predictive approach.",
+    "correct": false,
+    "why": "Early difficulty is a reason to coach; abandoning the approach after two sprints skips that step."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R19"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A team new to agile may need more direction for a while; leadership style is adapted to the team.",
+  "trap": "Candidates who have learned that agile teams self-organise conclude that the leader must keep hands off. Servant leadership means giving the team what it needs, and a new team needs more guidance."
+ },
+ {
+  "id": "fx-21",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A bank is replacing its payments reconciliation software under a predictive plan with an approved scope baseline and a change control board. A branch operations manager asks the project manager for one extra export format, saying it would take a developer an hour. The team has assessed the request: two days of work and a retest of one interface. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Ask the team to add the format, as the effort is small.",
+    "correct": false,
+    "why": "This changes approved scope without a decision; the size of a change does not remove the need for approval."
+   },
+   {
+    "text": "Submit a change request with the assessment for a decision.",
+    "correct": true,
+    "why": "The impact is assessed, so the next step for baselined scope is the formal request to the change authority."
+   },
+   {
+    "text": "Tell the manager that the approved scope cannot be extended.",
+    "correct": false,
+    "why": "Rejecting the request outright is a reflex; the decision belongs to the change control board after assessment."
+   },
+   {
+    "text": "Add the request to a backlog for ranking in a later release.",
+    "correct": false,
+    "why": "A ranked backlog is the path in an agile project; this stem describes a scope baseline and a change control board."
+   }
+  ],
+  "rules": [
+   "R13",
+   "R02",
+   "R06"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Software work suggests a backlog, and a small request suggests a quick yes. The stem's baseline and change control board decide the path, not the industry or the size."
+ },
+ {
+  "id": "fx-22",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A health-technology firm is building a patient-messaging app in sprints. A regulator publishes a draft rule that, if adopted next year, would require messages to be stored in-country. A developer proposes starting the storage redesign in the next sprint. A product owner orders the backlog and the team maintains a risk register. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Ask the product owner to put the storage redesign into the next sprint.",
+    "correct": false,
+    "why": "This jumps to a response and treats a draft as a requirement in force, before its impact is assessed."
+   },
+   {
+    "text": "Wait for the regulator's final decision before taking any action.",
+    "correct": false,
+    "why": "Monitoring the environment is ongoing; ignoring a published draft until it binds leaves no time to prepare."
+   },
+   {
+    "text": "Record the draft rule as a risk and assess its impact with the team.",
+    "correct": true,
+    "why": "A rule that may be adopted is uncertain and in the future: a risk to record and analyse before any response is chosen."
+   },
+   {
+    "text": "Enter the draft rule in the issue log and assign it to the developer.",
+    "correct": false,
+    "why": "Nothing has happened yet; an issue is a current condition, and this is still uncertain."
+   }
+  ],
+  "rules": [
+   "R25",
+   "R20",
+   "R24"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A regulation that may change is a risk to assess and register; one that is in force is a requirement to implement.",
+  "trap": "Regulation triggers the reflex 'compliance is mandatory, implement it'. That applies to rules in force; a draft is a risk, and the first step with a new risk is to record and analyse it."
+ },
+ {
+  "id": "fx-23",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A telecom operator runs a hybrid project in a matrix organisation: tower construction follows a baselined schedule, while monitoring software is built in sprints. The radio engineering manager has reassigned the project's only antenna specialist to an operational fault for three weeks. The project manager has confirmed that the tower commissioning milestone would slip as a result. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Negotiate with the engineering manager for cover or an earlier return.",
+    "correct": true,
+    "why": "In a matrix the functional manager owns the resource; resolving this with that manager is the project manager's own job."
+   },
+   {
+    "text": "Escalate the reassignment to the sponsor as a breach of the resource plan.",
+    "correct": false,
+    "why": "Going to the sponsor before talking to the manager who made the decision hands the project manager's work upward."
+   },
+   {
+    "text": "Raise a change request to move the commissioning milestone by three weeks.",
+    "correct": false,
+    "why": "This accepts the delay before any attempt to solve the resource problem."
+   },
+   {
+    "text": "Ask the software team to lend a developer to the commissioning work.",
+    "correct": false,
+    "why": "The stem says the specialist is the only one; a developer does not replace an antenna specialist."
+   }
+  ],
+  "rules": [
+   "R07"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A resource problem in a matrix organisation goes to the functional manager; that is negotiation, not escalation.",
+  "trap": "A confirmed milestone slip feels serious enough for the sponsor. Seriousness does not decide who to go to; ownership of the resource does."
+ },
+ {
+  "id": "fx-24",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A travel company's booking engine is developed in sprints. The developers have estimated the remaining release backlog at about six sprints. The sales director, who has promised a partner a launch after four, tells the scrum master that the estimates are padded and asks him to have them reduced. A product owner orders the backlog. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Ask the developers to re-estimate the stories against a four-sprint target.",
+    "correct": false,
+    "why": "Estimating to a target turns the estimate into a wish; the people who do the work gave their figure."
+   },
+   {
+    "text": "Arrange for the director and the product owner to review release options.",
+    "correct": true,
+    "why": "The developers own the estimate; what fits into four sprints is a question of scope and order, which belongs to the product owner."
+   },
+   {
+    "text": "Reduce the estimates himself where they look generous for the work.",
+    "correct": false,
+    "why": "The scrum master does not do the work and does not own its estimate."
+   },
+   {
+    "text": "Tell the director that the promised launch date cannot be met.",
+    "correct": false,
+    "why": "This refuses by reflex; a smaller release in four sprints may be possible and is the product owner's call."
+   }
+  ],
+  "rules": [
+   "R11",
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Under pressure from a senior stakeholder, estimates get 'reviewed' until they fit the promise. The lever in agile is the content of the release, not the numbers."
+ },
+ {
+  "id": "fx-25",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "case": {
+   "id": "C-fx-1",
+   "text": "A city transport authority is introducing contactless ticketing. Card readers are supplied and installed by a vendor under a fixed-price contract, with a specification that changes only through the contract's change control board. The passenger app is built by an in-house team in sprints, with a product owner from the customer service department."
+  },
+  "stem": "At a sprint review, the product owner asks for payment by wearable devices and puts it at the top of the product backlog. The developers report that it would work only if the installed readers ran different firmware from the version in the contract specification. The cost and schedule effect on the vendor's work is not yet known. What should the project manager do?",
+  "options": [
+   {
+    "text": "Let the team build the feature, as the product owner has ranked it first.",
+    "correct": false,
+    "why": "Backlog order governs the app; it cannot alter a fixed-price specification on its own."
+   },
+   {
+    "text": "Ask the vendor to load the new firmware at the next installation visit.",
+    "correct": false,
+    "why": "An informal instruction changes contracted scope without assessment, price or approval."
+   },
+   {
+    "text": "Assess the firmware impact and take it through contract change control.",
+    "correct": true,
+    "why": "The backlog item touches the contractual specification, so that part needs impact assessment and formal change control as well."
+   },
+   {
+    "text": "Tell the product owner that reader-dependent features cannot be taken on.",
+    "correct": false,
+    "why": "This refuses by reflex; the feature may be approved once its contractual impact is assessed."
+   }
+  ],
+  "rules": [
+   "R18",
+   "R13"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A change in the agile part that touches a contractual baseline needs formal change control as well.",
+  "trap": "The product owner's ranking normally settles what an agile team builds next. In a hybrid project a backlog item can reach into the contractual part, and then both paths apply."
+ },
+ {
+  "id": "fx-26",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "case": {
+   "id": "C-fx-1",
+   "text": "A city transport authority is introducing contactless ticketing. Card readers are supplied and installed by a vendor under a fixed-price contract, with a specification that changes only through the contract's change control board. The passenger app is built by an in-house team in sprints, with a product owner from the customer service department."
+  },
+  "stem": "The PMO director, citing consistency, asks that every app backlog item also be approved by the change control board before a sprint starts. App changes so far have not affected the readers or the contract. What should the project manager do?",
+  "options": [
+   {
+    "text": "Route all backlog items through the change control board as asked.",
+    "correct": false,
+    "why": "Formal change control on every backlog item removes the adaptability for which the app is built in sprints."
+   },
+   {
+    "text": "Move the reader installation to sprints so both parts work alike.",
+    "correct": false,
+    "why": "This forces one method on the whole project and conflicts with a fixed-price, specified contract."
+   },
+   {
+    "text": "Decline the request because the PMO has no say over an agile team.",
+    "correct": false,
+    "why": "The PMO is a legitimate governance stakeholder; refusing outright ignores its concern and its role."
+   },
+   {
+    "text": "Explain how each part is governed and propose keeping both paths.",
+    "correct": true,
+    "why": "Each component keeps its own governance; the director is engaged with the reasons instead of being obeyed or dismissed."
+   }
+  ],
+  "rules": [
+   "R18",
+   "R02"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Do not force one method on the whole project for the sake of consistency.",
+  "trap": "Consistency sounds like good governance, and a request from the PMO carries weight. Hybrid means the governance fits the component; uniformity is not the aim."
+ },
+ {
+  "id": "fx-27",
+  "pool": "final",
+  "module": "final",
+  "type": "multi",
+  "stem": "A parcel carrier's route-planning product is developed in sprints. The only developer who understands the mapping interface has resigned and leaves in three weeks. The product owner has confirmed that mapping stories remain high in the product backlog. Which two actions should the scrum master take? (Choose two)",
+  "options": [
+   {
+    "text": "Work with the team to identify the knowledge that only she holds.",
+    "correct": true,
+    "why": "Transfer starts with knowing what is critical and held by one person."
+   },
+   {
+    "text": "Ask the product owner to move the mapping stories behind all others.",
+    "correct": false,
+    "why": "Order follows value and is the product owner's decision; postponing the stories avoids the gap without closing it."
+   },
+   {
+    "text": "Arrange for her to pair with colleagues on mapping work before she leaves.",
+    "correct": true,
+    "why": "Working together on real stories moves the knowledge to colleagues while she is still there."
+   },
+   {
+    "text": "Wait for her replacement and let that person learn from the code.",
+    "correct": false,
+    "why": "This lets the knowledge leave with her and assumes a replacement arrives in time."
+   },
+   {
+    "text": "Request that human resources extend her notice period by a month.",
+    "correct": false,
+    "why": "A longer notice period delays the loss without transferring anything, and is not the scrum master's to arrange."
+   }
+  ],
+  "rules": [
+   "R21"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "A resignation is treated as a staffing problem, so attention goes to replacement and dates. The urgent task is the knowledge, and three weeks is enough to move much of it."
+ },
+ {
+  "id": "fx-28",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "An aerospace supplier is building a test rig under a predictive plan with a change control board. Inspection finds a welded frame three millimetres outside the tolerance in the approved specification. The cause is known: a jig was set incorrectly. The quality management plan calls for nonconforming parts to be reworked and reinspected; the rework takes two days and the activity has float. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Submit a change request to the change control board for the rework.",
+    "correct": false,
+    "why": "No baseline changes: the specification stays as approved and the float absorbs the two days."
+   },
+   {
+    "text": "Ask the customer to accept the frame with the deviation as built.",
+    "correct": false,
+    "why": "Accepting a part outside tolerance would alter the approved specification, and that would need a formal change."
+   },
+   {
+    "text": "Have the frame reworked and reinspected to the specification.",
+    "correct": true,
+    "why": "Bringing a defective part back to specification stays within the baseline and follows the quality plan; it is not a scope change."
+   },
+   {
+    "text": "Run a root cause analysis with the welders before any rework starts.",
+    "correct": false,
+    "why": "The stem states the cause, so investigating again only delays the correction."
+   }
+  ],
+  "rules": [
+   "R13",
+   "R05"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Corrective work that keeps the project within the baseline is not a scope change.",
+  "trap": "Candidates who have learned that everything goes through change control send defect repair there too. Change control protects the baseline; fixing work to meet the baseline does not alter it."
+ },
+ {
+  "id": "fx-29",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A media company's subscription platform is built in sprints. A newly hired developer deployed a wrong configuration that took the demonstration environment offline an hour before the sprint review. Two colleagues criticised her openly in the team channel, and she has not spoken in the daily meetings since. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Restrict her deployment rights until she has had more training.",
+    "correct": false,
+    "why": "This punishes one person before anyone knows how the process let the error through."
+   },
+   {
+    "text": "Ask her to explain the error to the team at the next daily meeting.",
+    "correct": false,
+    "why": "Putting her in front of the team deepens the blame and makes others less willing to admit mistakes."
+   },
+   {
+    "text": "Leave the team to settle it, since it organises its own work.",
+    "correct": false,
+    "why": "Self-organisation covers how the work is done; a member who has gone silent after public criticism needs the leader's attention."
+   },
+   {
+    "text": "Meet her privately to offer support and understand what happened.",
+    "correct": true,
+    "why": "A servant leader supports the person, keeps it safe to speak, and learns what happened before anything else is decided."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "After a visible failure, managers want to show that something has been done about the person. The lasting damage here is a team where mistakes are hidden."
+ },
+ {
+  "id": "fx-30",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A car-parts maker is building a production line for a diesel component under a predictive plan; the project is on schedule and under budget. The main customer has confirmed that it will end its diesel orders in two years, and the project manager's analysis with the finance department shows that the business case no longer gives a positive return. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Present the analysis and a recommendation to the sponsor.",
+    "correct": true,
+    "why": "The business case no longer holds, and whether to continue is a governance decision made on the project manager's evidence."
+   },
+   {
+    "text": "Continue the work, since schedule and cost performance are good.",
+    "correct": false,
+    "why": "On time and on budget is not success if the result will not deliver the intended value."
+   },
+   {
+    "text": "Suspend the installation until the company has decided its strategy.",
+    "correct": false,
+    "why": "Stopping the project is beyond the project manager's authority; the decision belongs to the sponsor."
+   },
+   {
+    "text": "Reduce the line's capacity to lower the remaining investment.",
+    "correct": false,
+    "why": "This changes the project's objectives and scope without a decision from those who own them."
+   }
+  ],
+  "rules": [
+   "R23",
+   "R07"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "If the business case no longer holds, the project manager does not cancel the project but takes evidence and a recommendation to the sponsor.",
+  "trap": "Good schedule and cost figures make it easy to keep going, and bad news about value seems to be somebody else's subject. The project manager brings the evidence; the sponsor decides."
+ },
+ {
+  "id": "fx-31",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "An online grocer's team is midway through a sprint whose goal is integration with a delivery partner. The partner announces that it will cease trading next month. A developer suggests stopping the sprint. The product owner is at a trade fair but can be reached by phone. The sponsor asks the scrum master what will happen now. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Cancel the sprint, since its goal no longer has any value.",
+    "correct": false,
+    "why": "The reasoning about value may be right, but the scrum master does not have the authority to cancel."
+   },
+   {
+    "text": "Let the team finish the sprint and raise the news at the sprint review.",
+    "correct": false,
+    "why": "Waiting for the review is right for non-urgent feedback; here the team would knowingly spend the rest of the sprint on an obsolete goal."
+   },
+   {
+    "text": "Ask the sponsor to decide whether the sprint should continue.",
+    "correct": false,
+    "why": "A sponsor exists in agile projects too, but the decision on the sprint sits with the product owner."
+   },
+   {
+    "text": "Contact the product owner, who decides whether to cancel the sprint.",
+    "correct": true,
+    "why": "An external change has made the sprint goal obsolete, and cancelling a sprint is the product owner's decision alone."
+   }
+  ],
+  "rules": [
+   "R16",
+   "R25",
+   "R02"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "If the sprint goal becomes obsolete, the product owner is the one who can cancel the sprint.",
+  "trap": "The sponsor is in the conversation and senior, so handing over the decision feels natural, and finishing the sprint feels disciplined. Scrum gives this one decision to the product owner."
+ },
+ {
+  "id": "fx-32",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A logistics firm is automating a warehouse: conveyors are installed under a baselined plan and the routing software is built in iterations. The two teams have been working towards different throughput targets. The project manager has established the cause: the product vision was revised after a strategy workshop, and the revision reached the software team but not the conveyor team. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Share the revised vision with both teams and confirm understanding.",
+    "correct": true,
+    "why": "The cause is known, so the next step is to act on it: both teams need the same current vision."
+   },
+   {
+    "text": "Hold a workshop with both teams to find out why their targets differ.",
+    "correct": false,
+    "why": "The stem states that the cause has been established; investigating again delays the correction."
+   },
+   {
+    "text": "Ask each team lead to document the target that their team is using.",
+    "correct": false,
+    "why": "This collects information the project manager already has and aligns nobody."
+   },
+   {
+    "text": "Raise a change request to rebuild the conveyors for the new target.",
+    "correct": false,
+    "why": "Whether the baselined conveyors must change is not yet assessed; a change request needs that impact analysis first."
+   }
+  ],
+  "rules": [
+   "R05",
+   "R01"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "When the stem states the cause, root cause analysis is over: act on the cause.",
+  "trap": "Many candidates have learned that the investigating option is the safe one. Here the investigation is finished, so choosing it means doing the same work twice."
+ },
+ {
+  "id": "fx-33",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A university is fitting out a research laboratory under a predictive plan funded by a fixed grant; no further funds can be obtained. Schedule analysis shows that the critical path is two weeks behind. The team confirms that bench installation and services testing, planned in sequence, could partly overlap, and that a second installation crew could be hired. What should the project manager do?",
+  "options": [
+   {
+    "text": "Hire the second installation crew to shorten the critical activities.",
+    "correct": false,
+    "why": "Crashing needs money, and the stem says the grant is fixed and no further funds can be obtained."
+   },
+   {
+    "text": "Overlap bench installation with services testing and manage the risk.",
+    "correct": true,
+    "why": "With the budget fixed, the technique that costs little is fast tracking; its price is extra risk, which is then managed."
+   },
+   {
+    "text": "Ask the funding body to accept completion two weeks later than planned.",
+    "correct": false,
+    "why": "This accepts the delay although a recovery option within the project manager's authority exists."
+   },
+   {
+    "text": "Repeat the critical path analysis before choosing a recovery action.",
+    "correct": false,
+    "why": "The analysis is done and the options are confirmed; repeating it only postpones the choice."
+   }
+  ],
+  "rules": [
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "If the budget is fixed, do not buy time: fast track or re-sequence.",
+  "trap": "On many real projects a second crew is the natural answer to a late schedule. The stem fixes the budget, and that constraint selects the technique."
+ },
+ {
+  "id": "fx-34",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A public broadcaster's archive project is delivered in iterations. As the team's working agreement states, progress is shown on an online board that anyone can open, and the board is kept up to date. Even so, three department heads say they do not know the project's status and have started questioning developers directly. What should the project manager do?",
+  "options": [
+   {
+    "text": "Remind the department heads that the board is kept up to date.",
+    "correct": false,
+    "why": "Pointing again at an arrangement that is not working for them changes nothing."
+   },
+   {
+    "text": "Ask the department heads what they need and adapt the reporting.",
+    "correct": true,
+    "why": "The agreement was followed and still fails these stakeholders, so it is updated with the people affected."
+   },
+   {
+    "text": "Ask the developers to answer status questions as they come up.",
+    "correct": false,
+    "why": "This makes the interruptions permanent and costs the team its focus."
+   },
+   {
+    "text": "Send the department heads a link to the board each Monday morning.",
+    "correct": false,
+    "why": "This pushes the same channel harder without finding out why it does not serve them."
+   }
+  ],
+  "rules": [
+   "R14",
+   "R22"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "If the plan was followed and still fails, update the plan with the people affected.",
+  "trap": "When an agreed process exists, the instinct is to defend it. A plan that is followed and still leaves stakeholders uninformed is the thing to change."
+ },
+ {
+  "id": "fx-35",
+  "pool": "final",
+  "module": "final",
+  "type": "multi",
+  "stem": "A steel plant's hybrid project has installed furnace sensors under a baselined plan and delivered a maintenance-planning application in iterations. Three months before closure, usage data show that most shift supervisors still plan on paper, and several say the application was imposed on them. Which two actions should the project manager take? (Choose two)",
+  "options": [
+   {
+    "text": "Ask plant management to make use of the application mandatory.",
+    "correct": false,
+    "why": "A decree may produce logins but not real use, and it confirms the feeling of imposition."
+   },
+   {
+    "text": "Talk with the supervisors to understand why they are not using it.",
+    "correct": true,
+    "why": "The impact on the people affected is assessed first, with those people."
+   },
+   {
+    "text": "Leave adoption to operations, as the application has been delivered.",
+    "correct": false,
+    "why": "A deliverable that is not adopted delivers no value; the project still has three months to act."
+   },
+   {
+    "text": "Ask the team to add features until supervisors find it attractive.",
+    "correct": false,
+    "why": "This guesses at the cause; the supervisors' objection is about being imposed upon, not about missing features."
+   },
+   {
+    "text": "Plan communication, training and shift champions within the project.",
+    "correct": true,
+    "why": "The people side of the change is part of the project's work, not something that follows it."
+   }
+  ],
+  "rules": [
+   "R25"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Technically the application is finished and accepted, so adoption looks like operations' problem. Value comes from use, and the rulebook puts the people side of change inside the project."
+ },
+ {
+  "id": "fx-36",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A hospital is cutting over to a new laboratory system on a planned weekend under a predictive plan. The approved cutover plan names the project manager as the go/no-go decision-maker, and error counts now exceed its rollback criteria. The interface lead wants to roll back; the vendor lead insists on continuing. A facilitated discussion has failed, and the rollback window closes in thirty minutes. What should the project manager do?",
+  "options": [
+   {
+    "text": "Direct the rollback as the cutover plan's criteria require.",
+    "correct": true,
+    "why": "A decision is needed now, collaboration has failed, and the approved plan gives the project manager both the authority and the criteria."
+   },
+   {
+    "text": "Reconvene the two leads and keep seeking an agreed way forward.",
+    "correct": false,
+    "why": "Collaboration is the normal preference, but it has failed and the window closes in thirty minutes."
+   },
+   {
+    "text": "Call the sponsor and ask for a decision on whether to continue.",
+    "correct": false,
+    "why": "The approved plan makes this the project manager's decision; passing it upward wastes the remaining time."
+   },
+   {
+    "text": "Ask the cutover team to vote between rolling back and continuing.",
+    "correct": false,
+    "why": "A vote replaces the approved criteria with opinion and hands away a decision the plan assigns."
+   }
+  ],
+  "rules": [
+   "R12",
+   "R03"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Directing is reserved for emergencies: a decision is needed now and collaboration has failed.",
+  "trap": "Candidates learn that directing is the weakest way to resolve a conflict and avoid it everywhere. It is kept for cases like this one, where time has run out and the plan decides."
+ },
+ {
+  "id": "fx-37",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A tax agency's hybrid project has delivered a new filing service: data-centre work under a baselined plan, the citizen portal in sprints. All deliverables are accepted and operations has taken over. The business case expects processing costs to fall over the next two years. The sponsor suggests keeping the project open until the savings are confirmed. What is the best course of action?",
+  "options": [
+   {
+    "text": "Agree who will measure the savings and how, then close the project.",
+    "correct": true,
+    "why": "Closure does not wait for benefits that arrive later, but someone must own their measurement before the project ends."
+   },
+   {
+    "text": "Keep the project open with a small team until the savings are confirmed.",
+    "correct": false,
+    "why": "A project is temporary; holding it open for two years ties up people and budget after the work is done."
+   },
+   {
+    "text": "Close the project now, as the savings are a matter for operations.",
+    "correct": false,
+    "why": "Closing without an agreed owner and measure leaves nobody accountable for showing the benefits."
+   },
+   {
+    "text": "Record the forecast savings as the project's result in the final report.",
+    "correct": false,
+    "why": "A forecast is not a result; reporting it as achieved would mislead."
+   }
+  ],
+  "rules": [
+   "R15",
+   "R23"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Closure does not wait for benefits that arrive after the project; make sure someone owns tracking them.",
+  "trap": "The sponsor's wish to see the benefits is reasonable, so keeping the project open looks responsible. The need is met by handing benefit tracking to a named owner."
+ },
+ {
+  "id": "fx-38",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "An energy company is planning its second battery-storage installation under a predictive approach. Nobody on the newly formed team has built one, but the company completed a similar installation last year and its records are held in the PMO repository. The team must now estimate activity durations for the schedule. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Engage an external consultant to produce the duration estimates.",
+    "correct": false,
+    "why": "An outside expert is a later resort; the organisation's own experience has not yet been used."
+   },
+   {
+    "text": "Ask the team to estimate from its experience of other project types.",
+    "correct": false,
+    "why": "The team says it lacks this experience; guessing ignores actual durations the company already holds."
+   },
+   {
+    "text": "Add a general time allowance to each activity to cover the unknowns.",
+    "correct": false,
+    "why": "Padding hides uncertainty instead of reducing it with available historical data."
+   },
+   {
+    "text": "Review the earlier project's records and lessons with the team.",
+    "correct": true,
+    "why": "A similar past project exists, so its records and lessons learned are the first source for the estimates."
+   }
+  ],
+  "rules": [
+   "R21"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "A new team facing unfamiliar technology reaches for a consultant. The stem mentions a similar project last year, and that phrase points to the repository."
+ },
+ {
+  "id": "fx-39",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A software firm's hybrid project, with hardware integration under a baselined plan and firmware built in sprints, needs a contract test engineer for the hardware integration for three months. The project manager sits on the three-person selection panel. One of the five shortlisted candidates is her brother-in-law, which the other panel members do not know; she believes he is the best qualified. Interviews are tomorrow. What should the project manager do?",
+  "options": [
+   {
+    "text": "Score all candidates strictly against the published criteria.",
+    "correct": false,
+    "why": "Staying objective in private does not remove the conflict or its appearance; nobody else can judge it."
+   },
+   {
+    "text": "Disclose the relationship and step back from the selection.",
+    "correct": true,
+    "why": "A real or apparent conflict of interest is disclosed, and the person concerned stays out of the decision."
+   },
+   {
+    "text": "Ask her brother-in-law to withdraw his application.",
+    "correct": false,
+    "why": "This penalises a qualified candidate and still conceals the relationship from the panel."
+   },
+   {
+    "text": "Abstain from scoring him but take part in the other interviews.",
+    "correct": false,
+    "why": "Scoring his competitors still influences the outcome, and the panel remains unaware of the relationship."
+   }
+  ],
+  "rules": [
+   "R24"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "People trust their own fairness, especially when they believe the relative is the best candidate. The Code of Ethics asks for disclosure and stepping back, because appearance counts as well."
+ },
+ {
+  "id": "fx-40",
+  "pool": "final",
+  "module": "final",
+  "type": "single",
+  "stem": "A city council's records digitisation project follows a baselined plan. After reviewing the impact assessment, the change control board has rejected a department head's request for an additional search function. The department head, a strong supporter of the project, has not yet been told. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Meet the department head to explain the decision and reasons.",
+    "correct": true,
+    "why": "Unwelcome news for a key stakeholder is given in conversation, with the reasons, so that expectations and support are kept."
+   },
+   {
+    "text": "Email the board's minutes to the department head for information.",
+    "correct": false,
+    "why": "Minutes by email are a thin channel for a sensitive message and leave the stakeholder to interpret the refusal alone."
+   },
+   {
+    "text": "Ask the team to build a reduced version of the search function.",
+    "correct": false,
+    "why": "This implements part of a change that the change authority has just rejected."
+   },
+   {
+    "text": "Resubmit the request to the board with a stronger justification.",
+    "correct": false,
+    "why": "The board decided on a proper assessment and nothing has changed; overriding the outcome is not the project manager's role."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R22"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Nobody likes delivering a refusal, so the minutes get forwarded. A proper process can end in no; the project manager's job is then to manage the expectation in person."
+ }
+]

@@ -410,7 +410,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'Once a sprint starts, no changes' vs Scrum. Resolved in favour of the Scrum Guide: the goal is protected, not every backlog item.
 
-**Taught in.** m6
+**Taught in.** Module 6: Agile and hybrid governance
 
 ### R17 — Deliver in small increments and get feedback
 
@@ -430,7 +430,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** ECO Process Task 3. Correction: T1 places customer feedback in the retrospective; in Scrum it is the sprint review.
 
-**Taught in.** m6
+**Taught in.** Module 6: Agile and hybrid governance
 
 ### R18 — Hybrid: match the governance to the component
 
@@ -450,7 +450,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material refines (inference).** The ECO lists hybrid beside predictive and adaptive/agile and asks the PM to recommend a development approach; the Lexicon defines tailoring as deliberate adaptation of approach, governance and processes. 'Match governance to the component' is an inference from these, supported by the instructor notes: CHECK.
 
-**Taught in.** m6
+**Taught in.** Module 6: Agile and hybrid governance
 
 ### R19 — Introduce agile gradually
 
@@ -470,7 +470,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** ECO BE Task 7 and the Lexicon definition of organizational change management support a structured, assessed transition. The pilot-first advice is attributed to the Agile Practice Guide by instructors; not verified: CHECK.
 
-**Taught in.** m6
+**Taught in.** Module 6: Agile and hybrid governance
 
 ### R20 — Risk is future, issue is now
 

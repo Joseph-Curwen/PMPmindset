@@ -1,0 +1,296 @@
+[
+ {
+  "id": "m8-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "26% vs 8% and eight tasks match the 2026 ECO; topic list matches BE tasks 1-8."
+ },
+ {
+  "id": "m8-card-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R23 body consistent with ECO Process 3 and the ECO's value framing."
+ },
+ {
+  "id": "m8-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R24 body: 'may come = risk / in force = requirement' follows the rulebook; 'sustainability in four enablers, including compliance' is ECO-verified."
+ },
+ {
+  "id": "m8-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Ethics card matches Code 2.3.2/2.3.4, 4.3.1/4.3.2 and correctly says the Code has no gift rule."
+ },
+ {
+  "id": "m8-card-5",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R25 body consistent with ECO BE 7 and BE 8."
+ },
+ {
+  "id": "m8-worked-1",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key is correct (permit condition in force; refuse the illegal part, offer compliant alternative). The 'Approach' step lists 'sponsor' as a predictive signal, which contradicts R02 ('a sponsor exists in every approach') and rv-a-04."
+ },
+ {
+  "id": "m8-q01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Analysis done, business case no longer holds; decision is the sponsor's. No distractor defensible. Process 3 fits."
+ },
+ {
+  "id": "m8-q02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Facts checked, case holds, review already planned; flip against q01 is justified by the stated facts. Process 1 (continued business value) acceptable."
+ },
+ {
+  "id": "m8-q03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Origin unknown; Code 2.3.4 requires fact-based reports, policy speaks of confirmed breaches. Clarify first is best."
+ },
+ {
+  "id": "m8-q04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Breach confirmed by the developer; Code 2.3.2 and the stated policy require a report. Flip against q03 justified. (Keyed option carries a justifying clause 'as the company policy requires' - slight cue, lengths equal, acceptable.)"
+ },
+ {
+  "id": "m8-q05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "ECO BE 7: evaluate impact of organizational change first. Escalation without analysis and wait-to-be-told correctly rejected."
+ },
+ {
+  "id": "m8-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Impact assessed, chartered objectives and budget no longer fit, steering committee established in stem; governance decides. BE 1 fits."
+ },
+ {
+  "id": "m8-q07",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (draft rule = risk; ECO BE 5/BE 8). The keyed option introduces 'the plant's designer', a party not established in the case (the case names only the contractor)."
+ },
+ {
+  "id": "m8-q08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Assess effect on the promised benefit, then decide through the agreement's change control; component governance correct for the fixed-price part."
+ },
+ {
+  "id": "m8-q09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Cause unknown, benefit not realised; find the cause with users and product owner first. BE 7 fits."
+ },
+ {
+  "id": "m8-q10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Two keys follow the stated policy and Code 2.2.2/2.2.6 (accountability for AI, confidentiality); no third option defensible."
+ },
+ {
+  "id": "m8-q11",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (Code 4.3.1/4.3.2, appearance of conflict). Distractor 'Obtain the sister's written confirmation' does not say confirmation of what. Note: this question is not referenced in module_m8 practice/interleaved (same pattern in m3-m7, so presumably intentional)."
+ },
+ {
+  "id": "m8-q12",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "ECO People 7; transfer knowledge while the developer is still there. Distractors weaker for stated reasons."
+ },
+ {
+  "id": "m8-q13",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unclear, sensitive objection: understand it in conversation first. People 4 fits."
+ },
+ {
+  "id": "m8-q14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Identified risk occurred, approved and funded response exists; implement it. Reserve vocabulary matches the Lexicon. Near-duplicate of rv-a-15 (see there)."
+ },
+ {
+  "id": "rv-a-01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "First step is to understand the policy requirement with compliance and the product owner; PM does not order the backlog."
+ },
+ {
+  "id": "rv-a-02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "'Should have done' = earlier stakeholder identification/engagement (ECO People 4). Flip against rv-a-01 is the question word, which is the point of R01."
+ },
+ {
+  "id": "rv-a-03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Agile signals clear; with fixed date the lever is release scope with the product owner. Predictive distractors correctly mismatched."
+ },
+ {
+  "id": "rv-a-04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Sprint review is the inspection/feedback event (Scrum Guide); sponsor does not imply predictive."
+ },
+ {
+  "id": "rv-a-05",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (Code 4.3.1/4.3.2). Near-duplicate of m8-q11 in this batch: relative is sales director at a bidder, PM on the selection panel, same key. Suggest varying the conflict."
+ },
+ {
+  "id": "rv-a-06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Risk outside project scope/authority: escalation is the Lexicon-defined response; owner named in stem."
+ },
+ {
+  "id": "rv-a-07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unverified claim; review the data with the director and product owner first."
+ },
+ {
+  "id": "rv-a-08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Nonconformance confirmed and the agreement prescribes the step; apply it."
+ },
+ {
+  "id": "rv-a-09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Immediate danger with further tests this afternoon; make safe first (Code 2.2.1, ECO BE 2). Rulebook CHECK on literal 'stop work' already noted there."
+ },
+ {
+  "id": "rv-a-10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Recurring unexplained fault, disagreement on cause: root cause analysis with those involved."
+ },
+ {
+  "id": "rv-a-11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Cause traced and improvement agreed; act on it. Hybrid governance correctly applied (baseline not affected)."
+ },
+ {
+  "id": "rv-a-12",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Tag People 6 is a real task but the scenario is a scope-change request under a CCB: Business Environment 3 (manage and control changes) fits better."
+ },
+ {
+  "id": "rv-a-13",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Request to misreport breaches Code 5.3.1; refuse and offer honest alternative. People 8 fits."
+ },
+ {
+  "id": "rv-a-14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "CCB rejected after assessment, no new information; communicate and uphold (ECO BE 3 'communicate the status of proposed changes' / People 6)."
+ },
+ {
+  "id": "rv-a-15",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Near-duplicate of m8-q14 in this batch: both are 'rock found, approved response funded from contingency reserve', same key and same distractor set. Suggest a different risk."
+ },
+ {
+  "id": "rv-a-16",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key direction correct (unidentified event, funds exceed PM authority, sponsor decides). But the keyed option names 'management reserve' while the stem never mentions one and speaks of 'funds beyond the budget'; under the Lexicon management reserve is part of the project budget, outside the cost baseline. Align stem wording."
+ },
+ {
+  "id": "rv-a-17",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Matrix resource problem goes first to the functional manager; escalation premature. Process 4 fits."
+ },
+ {
+  "id": "rv-a-18",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Known impediment stopping work: remove it now with the owning unit (ECO BE 4)."
+ },
+ {
+  "id": "rv-a-19",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Non-urgent idea, review in three days, no option removes an impediment sooner; consistent with R08/R16."
+ },
+ {
+  "id": "rv-a-20",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Recovery shown impossible and milestone beyond PM authority: report honestly and raise change request."
+ },
+ {
+  "id": "rv-a-21",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Delay within float, no dependency on the float; no recovery needed."
+ },
+ {
+  "id": "rv-a-22",
+  "verdict": "FIX",
+  "severity": "substantive",
+  "reason": "Key (fast-track the second fix and joinery) only recovers the delay if those two activities lie on the critical path; the stem says only that they 'could be done in parallel'. Add the fact. Flip against rv-a-21 is otherwise justified."
+ },
+ {
+  "id": "rv-a-23",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Private support plus blameless cause-finding with the team; the three distractors punish or expose."
+ },
+ {
+  "id": "rv-a-24",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Coaching tried twice, violation repeated: organisation's formal process (ECO People 2 'manage and rectify ground rule violations')."
+ },
+ {
+  "id": "rv-a-25",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "ECO People 3 'determine an appropriate leadership style'; temporary direction plus coaching for a first-sprint team."
+ },
+ {
+  "id": "rv-a-26",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Team is self-organising and meeting goals; developers decide allocation (Scrum Guide)."
+ },
+ {
+  "id": "rv-a-27",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Product owner orders the backlog; developers supply input. PM does not prioritise."
+ },
+ {
+  "id": "rv-a-28",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Professional disagreement, progress intact, sign-off six weeks away: observe."
+ },
+ {
+  "id": "rv-a-29",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Conflict persists, has turned personal, goal missed, go-live at risk: facilitate collaborative resolution. Flip justified by stated facts."
+ }
+]

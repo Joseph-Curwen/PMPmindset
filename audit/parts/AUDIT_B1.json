@@ -1,0 +1,230 @@
+[
+ {
+  "id": "m2-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R04 card: body consistent with rulebook and ECO 'analyze before implement'; no overstatement."
+ },
+ {
+  "id": "m2-card-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Three limits of assess-first match the R04 exceptions exactly."
+ },
+ {
+  "id": "m2-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R05 card: repetition signal; consistent with rulebook."
+ },
+ {
+  "id": "m2-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R06 card: both reflexes and the refusal exception as in the rulebook."
+ },
+ {
+  "id": "m2-card-5",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Impact assessment vs root cause analysis distinction is correct and matches the R05 exception."
+ },
+ {
+  "id": "m2-worked-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Key (review the clash on site) is the only assess-first option; change request premature, replacement and reroute are reflex/guess. Predictive identifiable. Option letters not used."
+ },
+ {
+  "id": "m2-q01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unidentified event, no planned response: analyse schedule effect first. Hiring a crane (workaround) is arguable but premature before float/critical-path check; no second best. Process 8 fits."
+ },
+ {
+  "id": "m2-q02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Recurring unexplained overrun: root cause with site team and contractor. Other options act on the symptom. Process 6 fits."
+ },
+ {
+  "id": "m2-q03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Identified risk occurred, approved response and contingency funding stated in stem: execute. Flip against m2-q01 is justified by the register entry. BE 5 fits."
+ },
+ {
+  "id": "m2-q04",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (retrospective is tomorrow, no option removes a known impediment sooner). Trap says 'three explanations' but the stem only says explanations differ and names two."
+ },
+ {
+  "id": "m2-q05",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (unchecked claim, nothing is sent until end of week). Stem pronoun 'They' is ambiguous (team or drafts). People 6 tag acceptable (BE 4 equally possible)."
+ },
+ {
+  "id": "m2-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Cause established in stem, so act on it; keyed action leaves criteria with the product owner and team, scrum master only helps. Flip against m2-q04 justified."
+ },
+ {
+  "id": "m2-q07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Assess impact before the request goes to the CCB; CCB option is second-best but lacks impact. Tag People 6 acceptable under R06; Business Environment 3 would fit at least as well (note only)."
+ },
+ {
+  "id": "m2-q08",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct: ongoing legal breach stated in stem, contain first. Tag Process 7 is weak; the scenario is a compliance breach, Business Environment 2 fits better."
+ },
+ {
+  "id": "m2-q09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unsafe request refused with compliant alternative; the safety rule is in the stem. CCB cannot approve a safety-rule breach. Flip against m2-q07 justified. BE 2 fits."
+ },
+ {
+  "id": "m2-q10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "First unexplained shortfall: understand with the contractor before notice or change request. Hybrid component and governance stated in the case. Process 5 fits."
+ },
+ {
+  "id": "m2-q11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Same complaint three times after the same fix: root cause with curators, product owner, team. Backlog-top option leaves ordering issue and cause; CCB wrong component. People 1 acceptable."
+ },
+ {
+  "id": "m2-q12",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Two understand-first actions (hear agents, check the record) are clearly the pair; others act on a second-hand claim or press the product owner. People 4 fits."
+ },
+ {
+  "id": "m3-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R07 card consistent with rulebook; escalation framed as inference, not a PMI quote."
+ },
+ {
+  "id": "m3-card-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Contingency vs management reserve matches Lexicon v5 (inside/outside baseline; identified risks; management control)."
+ },
+ {
+  "id": "m3-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R08 test for a legitimate wait matches the exceptions."
+ },
+ {
+  "id": "m3-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R09 rule card without body; nothing to check beyond the rulebook."
+ },
+ {
+  "id": "m3-card-5",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Says explicitly that PMI states no preference; cost/risk characterisation is the rulebook's (PMBOK 6-era teaching, already flagged CHECK there)."
+ },
+ {
+  "id": "m3-worked-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Impact analysed, funds beyond approved budget, charter names sponsor: escalate with recommendation. Steps use option letters, which is the house style for worked examples (same as module 1) and options there are not shuffled."
+ },
+ {
+  "id": "m3-q01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Identified risk, planned response, cost below the amount set aside, authority stated in stem: implement. No second best. Process 6 fits."
+ },
+ {
+  "id": "m3-q02",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (unidentified event, analysis done, cost above remaining contingency, sponsor releases management reserve). One 'why' says 'beyond the approved budget'; per Lexicon management reserve is part of the project budget but outside the cost baseline."
+ },
+ {
+  "id": "m3-q03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Possible gas leak with crews present: stop affected work first (R08/R24; Code 2.2.1). Fit-out component stated. BE 2 fits. Review-pool item, not in the module lists (intended)."
+ },
+ {
+  "id": "m3-q04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Non-urgent feedback, review in two days with product owner present; no option removes an impediment sooner. Top-of-backlog option has the PM ordering the backlog. People 8 fits."
+ },
+ {
+  "id": "m3-q05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Blocker today: remove it with the unit that controls the scanners. Flip against m3-q04 (urgent impediment vs non-urgent feedback) is justified. BE 4 fits."
+ },
+ {
+  "id": "m3-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Delay 10 days < 18 days total float, no other activity affected (both in stem): no recovery, monitor float. Process 8 fits."
+ },
+ {
+  "id": "m3-q07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Budget fixed in stem, both options analysed: fast track. Date extension and cutting tests are clearly worse. Key is not the longest."
+ },
+ {
+  "id": "m3-q08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Funds approved and rework risk excluded in stem: crash. Flip against m3-q07 justified by both changed facts. Stem is quite directive for difficulty 3, but not wrong."
+ },
+ {
+  "id": "m3-q09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Critical-path delay with a fixed date: act now with the team; waiting, announcing the delay and suspending are all premature. Process 8 fits."
+ },
+ {
+  "id": "m3-q10",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (cost above remaining contingency, unidentified event, sponsor controls management reserve per case). One 'why' says 'beyond the budget'; should say beyond the contingency reserve / cost baseline."
+ },
+ {
+  "id": "m3-q11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Charter change and management reserve are reserved for the steering committee in the stem; the other three sit with the team, product owner and PM. BE 1 fits."
+ },
+ {
+  "id": "m3-q12",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Trap says 'three different explanations' but the stem gives no number. Also a near-duplicate of m2-q04 (third iteration in a row, differing explanations, find the cause) - acceptable as an interleaved R05 item, flagged for awareness."
+ },
+ {
+  "id": "m3-q13",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Request touches the baselined contractual layout: assess effect first; backlog is the wrong component. No CCB is named but the key does not depend on one. People 6 acceptable; BE 3 would fit at least as well (note only)."
+ },
+ {
+  "id": "m3-q14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "One second-hand account, developer not yet heard: talk privately first (Code 3.2.7, 2.3.4 fact-based). People 2 fits."
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "id": "m6-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R16 card body matches Scrum Guide 2020 (goal protected, PO orders, scope renegotiable)."
+ },
+ {
+  "id": "m6-card-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Roles card correct: PO orders/cancels, developers own how and estimates, SM/PM does not order, CCB for baselined component."
+ },
+ {
+  "id": "m6-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R17 rule card, no body."
+ },
+ {
+  "id": "m6-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Events card correct (review = product feedback, retrospective = way of working). 'Daily stand-up' is generic agile wording (Scrum Guide: Daily Scrum); acceptable."
+ },
+ {
+  "id": "m6-card-5",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R18 card consistent with rulebook; flagged CHECK in rulebook as inference, not restated as PMI fact."
+ },
+ {
+  "id": "m6-card-6",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R19 rule card, no body."
+ },
+ {
+  "id": "m6-worked-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Obsolete sprint goal -> only the product owner can cancel (Scrum Guide). Key is best; no second defensible option."
+ },
+ {
+  "id": "m6-worked-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Hybrid; stem states the feature alters the certified design and that a CCB exists. Key correct. Note: key is the only two-part action; m7-q14 is a near-copy of this scenario."
+ },
+ {
+  "id": "m6-q01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Coach the product owner; SM does not order. Scrum Guide allows delegation of the work, but coaching a new PO is still the best answer and planning is not delayed."
+ },
+ {
+  "id": "m6-q02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states the sprint goal is not endangered; renegotiation between developers and PO is the Scrum Guide position."
+ },
+ {
+  "id": "m6-q03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Flipped fact (swap costs the goal; goal still valid) genuinely justifies the flip to the backlog."
+ },
+ {
+  "id": "m6-q04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Prototype + feedback for vague requirements (ECO Process 3). Process 2 tag acceptable (define scope); Process 3 would fit equally. Near-duplicate of m7-q13 (see that item)."
+ },
+ {
+  "id": "m6-q05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states only the app is affected; backlog governance is right. Tags fit."
+ },
+ {
+  "id": "m6-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states the contract specifies daily totals; formal contract change is required. Contract change process is not named in the stem but is inherent to a fixed-price contract; acceptable."
+ },
+ {
+  "id": "m6-q07",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (no training, first agile project -> assess readiness, train). Trap overstates: 'mostly learns that the new way does not work' is an unsupported generalisation. Key is the only two-part option (tolerable)."
+ },
+ {
+  "id": "m6-q08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Flip justified: piloted, decided, trained -> coach and start. Matches R19 exception."
+ },
+ {
+  "id": "m6-q09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Do not force one method; engage and explain. BE 1 tag acceptable; Process 1 (recommend a development approach) fits equally well."
+ },
+ {
+  "id": "m6-q10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Product feedback at the sprint review; PO agreement stated in stem. Retrospective distractor correctly wrong."
+ },
+ {
+  "id": "m6-q11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Both keyed actions (understand need, educate) are best; no third defensible. 'Release roadmap' is not in the stem but is a normal agile artifact."
+ },
+ {
+  "id": "m6-q12",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "People who do the work estimate; Process 8 tag fits (estimate, story points)."
+ },
+ {
+  "id": "m6-q13",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Cause given in stem (no shared purpose); People 1 fits exactly."
+ },
+ {
+  "id": "m6-q14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Shared functional resources -> negotiate with their manager before sponsor. Key best."
+ },
+ {
+  "id": "m7-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R20 body correct (has it happened?)."
+ },
+ {
+  "id": "m7-card-2",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "'Unforeseen cost: management reserve' is looser than the Lexicon: management reserve is for unforeseen work that is within project scope. Out-of-scope work needs a change request."
+ },
+ {
+  "id": "m7-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R21 body consistent with rulebook."
+ },
+ {
+  "id": "m7-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R22 rule card, no body."
+ },
+ {
+  "id": "m7-card-5",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Channels card consistent with R22 and its exceptions."
+ },
+ {
+  "id": "m7-worked-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Identified risk occurred, approved funded response -> execute and update. Correct use of contingency vs management reserve."
+ },
+ {
+  "id": "m7-q01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Future uncertain event not in register -> record and analyse first. BE 5 fits."
+ },
+ {
+  "id": "m7-q02",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct, but 'due to ship in two weeks' lets a candidate argue for re-assessing (the strike may end before shipment), and the trap says the shipment 'does not have' days although the stem gives two weeks. Tighten the stem."
+ },
+ {
+  "id": "m7-q03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Realised, unplanned event blocking the sprint goal -> workaround and issue log (Lexicon workaround definition). App component identified in stem."
+ },
+ {
+  "id": "m7-q04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Similar past project named -> lessons learned first. BE 6 fits."
+ },
+ {
+  "id": "m7-q05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states nobody knows and no comparable feature -> SME. Flip justified. People 7 acceptable (BE 4 would also fit)."
+ },
+ {
+  "id": "m7-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Knowledge transfer before departure; capacity agreed with PO. Both keys best."
+ },
+ {
+  "id": "m7-q07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Sensitive misunderstanding -> conversation by video, time zones respected. Key best."
+ },
+ {
+  "id": "m7-q08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Conversation already held; contract requires written notice (stated in stem). People 8 acceptable; Process 5 (manage suppliers and contracts) would fit at least as well."
+ },
+ {
+  "id": "m7-q09",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Case text says 'monthly phase-gate reporting': phase gates are not a monthly report; wording conflates two things."
+ },
+ {
+  "id": "m7-q10",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Same case-text wording issue as m7-q09 (case text must stay identical on both)."
+ },
+ {
+  "id": "m7-q11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unforeseen, in-scope, cost assessed, workaround done -> request management reserve from sponsor. Matches Lexicon; all deciding facts in stem."
+ },
+ {
+  "id": "m7-q12",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key is best, but the explanation relies on 'no conversation has yet taken place', which the stem does not state; and the exception misquotes the rulebook ('repeated breaches are addressed privately first' vs R10: first conversation private, repeated breaches after coaching go to the organisation's process)."
+ },
+ {
+  "id": "m7-q13",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Near-duplicate of m6-q04 (same structure, same four option types) and the trap's second sentence is almost word-for-word the same; reword the trap so the two items do not echo each other."
+ },
+ {
+  "id": "m7-q14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Change raised in adaptive part alters certified baselined design; CCB in stem; formal change control. Note: near-copy of m6 worked example 2 (same skeleton and option types); acceptable as interleaved retrieval but it tests recall of that example more than the rule."
+ }
+]

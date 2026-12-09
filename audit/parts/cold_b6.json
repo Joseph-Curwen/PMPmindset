@@ -1,0 +1,282 @@
+[
+ {
+  "id": "fx-01",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R05: the drop is unexplained, so understand the cause with the cost controller before forecasting, cutting or drawing reserve."
+ },
+ {
+  "id": "fx-02",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16 exception: sprint scope may be renegotiated between developers and Product Owner while the sprint goal is not endangered."
+ },
+ {
+  "id": "fx-03",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: repeated violations after private coaching follow the organisation's performance process."
+ },
+ {
+  "id": "fx-04",
+  "answer": "BD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24/R08/R04 exceptions: immediate danger - stop the affected work first and report the violation; schedule is not traded against safety."
+ },
+ {
+  "id": "fx-05",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09 exception: a delay on an activity with float (6 days against 14, non-critical crew) needs no recovery action; just monitor."
+ },
+ {
+  "id": "fx-06",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R19 exception and R22: organisation already decided and trained; a resisting stakeholder is engaged and educated in conversation, not obeyed or bypassed."
+ },
+ {
+  "id": "fx-07",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14: the risk management plan describes how risk is managed (scales, review frequency); the register only lists risks."
+ },
+ {
+  "id": "fx-08",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring, unexplained defects - find the root cause with the people doing the work; the retrospective (R21) is the forum."
+ },
+ {
+  "id": "fx-09",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22 exception and R14: formal contract matters need a written record after the conversation; the contract governs."
+ },
+ {
+  "id": "fx-10",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R04 exception: an identified risk has occurred and has an agreed response funded by contingency - execute it without re-analysis."
+ },
+ {
+  "id": "fx-11",
+  "answer": "B",
+  "confidence": "medium",
+  "also": null,
+  "reason": "R20/R07: an unidentified event already realised is covered by management reserve, released by the sponsor; analysis (estimate) is done. D treats an event that has already happened as a future risk, so not defensible."
+ },
+ {
+  "id": "fx-12",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12 exception: healthy disagreement with progress intact - do not intervene, observe."
+ },
+ {
+  "id": "fx-13",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17 exception and R08 exception: non-urgent product feedback belongs in the sprint review, not the retrospective."
+ },
+ {
+  "id": "fx-14",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06 exception / R24: a request breaching policy and fair procurement is refused with an explanation and compliant alternative; not assessed against delivery risk."
+ },
+ {
+  "id": "fx-15",
+  "answer": "AD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception: PM stays accountable for AI output - verify it and protect confidential data per policy."
+ },
+ {
+  "id": "fx-16",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08 exception: analysis done and recovery impossible within authority - report the delay honestly now and raise a change request."
+ },
+ {
+  "id": "fx-17",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R01 (should have done = prevention) and R22: identify and engage stakeholders continuously; the register was never revisited."
+ },
+ {
+  "id": "fx-18",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17 exception: where rework is very expensive/regulated, use prototypes or mock-ups for feedback instead of incremental change to the validated line."
+ },
+ {
+  "id": "fx-19",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15 exception: cannot close or release resources while formal acceptance is missing; obtain it first."
+ },
+ {
+  "id": "fx-20",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: a team new to agile may need more direction for a while; style adapts and relaxes as it matures."
+ },
+ {
+  "id": "fx-21",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13/R04 exception: impact already assessed, so next is the change request to the CCB; no reflex yes or no (R06)."
+ },
+ {
+  "id": "fx-22",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception/R20: a regulation that may change is a risk - record and analyse before responding; it is not an issue and waiting passively is wrong."
+ },
+ {
+  "id": "fx-23",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07 exception: a matrix resource problem goes to the functional manager by negotiation; impact is already confirmed."
+ },
+ {
+  "id": "fx-24",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11/R16: developers own estimates, Product Owner owns scope and order; the lever is release scope (R09 agile exception), decided between director and PO."
+ },
+ {
+  "id": "fx-25",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18 exception: an agile-side change touching the contractual baseline needs assessment and formal contract change control as well."
+ },
+ {
+  "id": "fx-26",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18: apply each component's own governance; do not force one method for consistency, and engage rather than flatly refuse."
+ },
+ {
+  "id": "fx-27",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21 exception: a member leaving - arrange knowledge transfer before departure, done with the team (R11)."
+ },
+ {
+  "id": "fx-28",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 exception and R05/R14: corrective work to spec within the baseline is not a scope change; cause is known and the quality plan prescribes rework and reinspection."
+ },
+ {
+  "id": "fx-29",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10: support and keep it safe to speak up; handle privately, no blame or punishment."
+ },
+ {
+  "id": "fx-30",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R23 exception/R07: business case no longer holds and analysis is done - bring evidence and a recommendation to the sponsor; PM does not stop or re-scope alone."
+ },
+ {
+  "id": "fx-31",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16 exception: if the sprint goal becomes obsolete only the Product Owner can cancel the sprint; PO is reachable."
+ },
+ {
+  "id": "fx-32",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05 exception: cause is stated, so act on it rather than investigate again; R22 confirm understanding. A rebuild change request is premature before impact is assessed."
+ },
+ {
+  "id": "fx-33",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09 exception: budget fixed so do not buy time (no crashing); analysis is done, so fast track and manage the risk."
+ },
+ {
+  "id": "fx-34",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14 exception and R22: the plan was followed and still fails - update it with the people affected, tailoring communication to their needs."
+ },
+ {
+  "id": "fx-35",
+  "answer": "BE",
+  "confidence": "high",
+  "also": null,
+  "reason": "R25 exception and R04/R05: understand why supervisors do not adopt, then plan the people side of change (communication, training, champions) inside the project."
+ },
+ {
+  "id": "fx-36",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12 exception and R04 exception: approved plan gives the PM the decision and criteria are met; collaboration failed and a decision is needed now, so directing is right (R07: within own authority)."
+ },
+ {
+  "id": "fx-37",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15/R23 exceptions: closure does not wait for post-project benefits; agree who measures them and how before closing."
+ },
+ {
+  "id": "fx-38",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21: a similar past project exists - use its records and lessons learned first, with the team (R11), before an outside expert."
+ },
+ {
+  "id": "fx-39",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception: a conflict of interest is disclosed and you step back from the decision; quietly staying objective or partial abstention is not enough."
+ },
+ {
+  "id": "fx-40",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 (tell stakeholders after the decision) and R22: sensitive news is handled in conversation, not by forwarding minutes; R06: a proper assessment may end in no."
+ }
+]

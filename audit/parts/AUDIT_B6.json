@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fx-01",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Unexplained CPI drop: analyse before forecasting or acting; no rival option. Process 9 fits."
+  },
+  {
+    "id": "fx-02",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Matches Scrum Guide 2020 (scope renegotiated with product owner, sprint goal intact); all deciding facts in stem. Tag Process 2 acceptable (BE 3 equally possible)."
+  },
+  {
+    "id": "fx-03",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Two documented private coaching conversations stated; repeated breach goes to the organisation's process (ECO People 2 'manage and rectify ground rule violations'). No rival option."
+  },
+  {
+    "id": "fx-04",
+    "verdict": "FIX",
+    "severity": "minor",
+    "reason": "Key (stop the affected work; report under the safety procedure) is sound. Trap overstates: 'the one stop PMI expects without analysis' attributes to PMI a rule no PMI document read states (research marks it CHECK) and ignores the legal-breach case."
+  },
+  {
+    "id": "fx-05",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Float (14 days) and crew independence stated; no recovery needed. Express delivery, baseline change and fast tracking are all unjustified."
+  },
+  {
+    "id": "fx-06",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Organisation already trained; resisting stakeholder is engaged, not obeyed or bypassed. Note: key is the only two-part action and near-longest (70 vs 71), not misleading. People 5 fits."
+  },
+  {
+    "id": "fx-07",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Risk management plan vs risk register distinction is correct per Lexicon/ECO BE 5; no rival option."
+  },
+  {
+    "id": "fx-08",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Recurring problem with disputed cause, retrospective tomorrow; root cause with the team. No option removes a known impediment sooner. Process 7 fits."
+  },
+  {
+    "id": "fx-09",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Contract's written-notice requirement stated in stem; written confirmation is the only compliant next step. Process 5 fits."
+  },
+  {
+    "id": "fx-10",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Identified risk has occurred, agreed response and funding stated in case; execute the response. Management-reserve and change-request distractors correctly excluded (Lexicon)."
+  },
+  {
+    "id": "fx-11",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Unforeseen in-scope work, contingency fully allocated, sponsor controls management reserve (case): matches Lexicon definition. Process 6 fits."
+  },
+  {
+    "id": "fx-12",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Three stated signs of healthy disagreement; observing is the keyed exception. 'Find the source' distractor argued seriously but nothing is threatened. Ranking of conflict techniques rests on secondary sources, but the key does not depend on it."
+  },
+  {
+    "id": "fx-13",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Product feedback at the sprint review, event imminent and comments non-urgent as stem states. People 8 (feedback loop) fits."
+  },
+  {
+    "id": "fx-14",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Policy in force forbids disclosure (stem); refuse and explain. Consistent with Code 2.3.1, 4.3.5 and equal access to information for bidders. Forwarding distractor is abdication as worded."
+  },
+  {
+    "id": "fx-15",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Exactly two correct; consistent with Code 2.2.2/2.2.6 and stated policy. Other three clearly inferior. No PMI AI rule is invented."
+  },
+  {
+    "id": "fx-16",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Compression analysed and insufficient (stem); honest report plus change request. Note: key is the only two-part action but the shortest option."
+  },
+  {
+    "id": "fx-17",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "'Should have done' asks for prevention; stem states register never revisited. ECO People 4 fits."
+  },
+  {
+    "id": "fx-18",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Costly revalidation stated; prototypes/mock-ups for feedback. Hybrid identifiable. Process 3 fits."
+  },
+  {
+    "id": "fx-19",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Formal acceptance missing; ECO Process 10 'obtain stakeholder approval of project completion'. Distractors all premature."
+  },
+  {
+    "id": "fx-20",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Team new to agile, trained, asking for help: more guidance for now (ECO People 3 'determine an appropriate leadership style'). Hands-off and command distractors clearly weaker."
+  },
+  {
+    "id": "fx-21",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Impact already assessed, baseline and CCB in stem; submit change request. BE 3 fits."
+  },
+  {
+    "id": "fx-22",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Draft rule = uncertain future event: record and analyse; risk register and product owner established in stem. BE 8 fits."
+  },
+  {
+    "id": "fx-23",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Matrix organisation stated; negotiate with the functional manager before escalating. Process 4 fits."
+  },
+  {
+    "id": "fx-24",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Developers own estimates; release content is the product owner's lever. Product owner established in stem. No rival option."
+  },
+  {
+    "id": "fx-25",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Backlog item touches the contractual specification, impact unknown (stem): assess and use contract change control. Case establishes the CCB. BE 3 fits."
+  },
+  {
+    "id": "fx-26",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Stem states app changes have not touched the contract; keep each component's governance and engage the PMO. Note: BE 1 (define and establish project governance) fits at least as well as Process 1; acceptable."
+  },
+  {
+    "id": "fx-27",
+    "verdict": "FIX",
+    "severity": "minor",
+    "reason": "Keys are right (ECO People 7: identify critical knowledge, foster transfer). One keyed option is the longest of the five (74 characters vs 65-68), against the authoring standard."
+  },
+  {
+    "id": "fx-28",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Cause stated, quality plan prescribes rework, float absorbs it: corrective work within baseline. Note: older PMBOK editions listed defect repair as a change-request type; PMBOK 8 wording unverifiable, but the stem's quality-plan fact makes the key best."
+  },
+  {
+    "id": "fx-29",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Private support and understanding first; distractors punish, expose or abandon. People 3 fits."
+  },
+  {
+    "id": "fx-30",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Business case no longer holds (analysis done, stated); evidence and recommendation to sponsor. Process 1 ('continued business value') fits."
+  },
+  {
+    "id": "fx-31",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Scrum Guide 2020: only the product owner may cancel a sprint; product owner reachable (stem). No rival option."
+  },
+  {
+    "id": "fx-32",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Cause established in stem; act on it. People 1 (root cause of a misunderstanding of the vision) fits exactly. Change-request distractor correctly premature."
+  },
+  {
+    "id": "fx-33",
+    "verdict": "FIX",
+    "severity": "minor",
+    "reason": "Key (fast track under a fixed budget) is the best option, but the stem never says the two overlappable activities are on the critical path, which the key needs for the overlap to recover the delay. One phrase fixes it. No other option becomes defensible, hence minor."
+  },
+  {
+    "id": "fx-34",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Agreement followed and still failing these stakeholders (stem); adapt reporting with them. People 8 fits."
+  },
+  {
+    "id": "fx-35",
+    "verdict": "FIX",
+    "severity": "minor",
+    "reason": "Keys are right (ECO BE 7). Trap says the application is 'finished and accepted' although the stem only says delivered, and refers to 'the rulebook', which is app-internal and not a PMI source."
+  },
+  {
+    "id": "fx-36",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Approved cutover plan gives the PM the decision and the criteria; collaboration failed, 30 minutes left: directing is justified by stated facts, not by a ranking of techniques."
+  },
+  {
+    "id": "fx-37",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Closure does not wait for later benefits; ECO Process 3 'verify a measurement system is in place to track benefits'. 'Close now' distractor is weaker because no owner/measure is stated to exist."
+  },
+  {
+    "id": "fx-38",
+    "verdict": "FIX",
+    "severity": "minor",
+    "reason": "Key correct (ECO BE 6 'utilize lessons learned'; Process 8 'use benchmarks and historical data'). The 'why' of one distractor says 'The team says it lacks this experience'; the stem states it as fact, the team says nothing."
+  },
+  {
+    "id": "fx-39",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "Code of Ethics 4.3.1-4.3.2 and the comment on appearance: disclose and refrain. Partial-abstention distractor still conceals the relationship."
+  },
+  {
+    "id": "fx-40",
+    "verdict": "PASS",
+    "severity": "none",
+    "reason": "CCB rejection after assessment stands; sensitive news delivered in conversation (ECO People 6; BE 3 'communicate the status of proposed changes'). No rival option."
+  }
+]

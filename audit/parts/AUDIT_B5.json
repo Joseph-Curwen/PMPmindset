@@ -1,0 +1,188 @@
+[
+ {
+  "id": "rv-b-01",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Tag: scenario is a change request against a baseline; ECO Business Environment 3 (manage and control changes) fits better than Process 2 and matches the sibling item rv-b-02. Key and explanations are sound."
+ },
+ {
+  "id": "rv-b-02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Key follows the stated threshold in the change management plan; no rival option. Note: key is a two-part action but is the shortest option."
+ },
+ {
+  "id": "rv-b-03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Corrective rework to specification within baseline; cause stated so root cause analysis is correctly excluded; change-request distractor is wrong as worded ('add to the scope'). Note: older PMBOK editions treated defect repair as a change-request type; PMBOK 8 wording unverifiable, key still best."
+ },
+ {
+  "id": "rv-b-04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Governing artifact first; cause of non-receipt unknown in stem. Tag People 8 fits."
+ },
+ {
+  "id": "rv-b-05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states the plan was followed, so revising with the stakeholders is the only defensible option. Tag People 4 fits."
+ },
+ {
+  "id": "rv-b-06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Agreement vs procurement management plan distinction is correct; PM's view stated as a belief. Process 5 fits."
+ },
+ {
+  "id": "rv-b-07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Formal closure of a cancelled project (ECO Process 10); partial-closure distractors are clearly incomplete."
+ },
+ {
+  "id": "rv-b-08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Contractual written acceptance stated in stem; closure cannot precede it. Process 10 fits."
+ },
+ {
+  "id": "rv-b-09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Product owner established in stem; scrum master does not order the backlog. Tag acceptable (Process 3; BE 3 equally possible)."
+ },
+ {
+  "id": "rv-b-10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Matches Scrum Guide 2020 on renegotiating sprint scope; all deciding facts (goal still achievable, PO available) in stem."
+ },
+ {
+  "id": "rv-b-11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Coaching the product owner; scrum master does not prioritise. No rival option."
+ },
+ {
+  "id": "rv-b-12",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Smaller increments with feedback (ECO Process 3); distractors plausible but inferior. Tag People 6 acceptable."
+ },
+ {
+  "id": "rv-b-13",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Approach tag 'hybrid' is not supported by the stem: baselined design, validation, no adaptive component. Should be 'predictive'. Key (mock-up before design freeze) is sound."
+ },
+ {
+  "id": "rv-b-14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Feature wholly in adaptive component, stem says hardware already provides the data; backlog governance. Pair flip with rv-b-15 is real."
+ },
+ {
+  "id": "rv-b-15",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key is the best option, but the stem never says the sensors would be added to the contractor's baselined scope (only that they are 'not in' it), and no impact assessment is stated although rv-b-01 teaches that a request is not submitted before assessment. Tighten the stem so the key follows from stated facts."
+ },
+ {
+  "id": "rv-b-16",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Readiness assessment and training before first sprint (ECO BE 7); stem states no training."
+ },
+ {
+  "id": "rv-b-17",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Decision, pilot and training all stated as done; coaching is the remaining step."
+ },
+ {
+  "id": "rv-b-18",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "'Why' of the management-reserve distractor says management reserve is 'for work outside the plan'; Lexicon v5: outside the baseline, for unforeseen in-scope work. Wording could be read as out-of-scope work."
+ },
+ {
+  "id": "rv-b-19",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unidentified event has occurred with no planned response: workaround (Lexicon). Pair flip with rv-b-18 justified. BE 4 fits."
+ },
+ {
+  "id": "rv-b-20",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Uncertain future event: record and analyse. Exactly two correct; other three clearly wrong."
+ },
+ {
+  "id": "rv-b-21",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem excludes team knowledge and organisational records; SME is the only route. Pair flip with rv-b-22 justified."
+ },
+ {
+  "id": "rv-b-22",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Expertise exists in the team and has not been asked; team first."
+ },
+ {
+  "id": "rv-b-23",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Sensitive disagreement escalating by email; video conversation. Nothing exceeds PM authority, so sponsor option is correctly wrong."
+ },
+ {
+  "id": "rv-b-24",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Call then written confirmation; formal matter justifies the record. Two correct, three clearly wrong."
+ },
+ {
+  "id": "rv-b-25",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Value against the business case decides; stem gives the benefit. Tag Process 1 acceptable (Process 3 also fits)."
+ },
+ {
+  "id": "rv-b-26",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Business case void, confirmed in stem; termination decision is the sponsor's. Tag Process 3 acceptable (BE 8 also fits). Key wording resembles rv-b-31 but scenario differs."
+ },
+ {
+  "id": "rv-b-27",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Benefits measurement ownership before handover (ECO Process 3 enabler); key does not assert who owns benefits, so no unverified claim."
+ },
+ {
+  "id": "rv-b-28",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Regulatory inspection in force; cannot be waived by client. Process 7 (regulatory compliance) fits; BE 2 equally."
+ },
+ {
+  "id": "rv-b-29",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "'Why' of 'disclose and continue to chair' overstates: Code 4.3.2 requires refraining until disclosure is made, a mitigation plan is approved and stakeholders consent, not unconditionally. Key is correct."
+ },
+ {
+  "id": "rv-b-30",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Organisational change announced; assess impact with the product owner first (ECO BE 7)."
+ },
+ {
+  "id": "rv-b-31",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Impact already assessed in stem; charter objective approved by steering committee, so governance decides. BE 8 fits."
+ }
+]

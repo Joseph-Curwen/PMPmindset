@@ -1,0 +1,242 @@
+[
+ {
+  "id": "m4-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R10 card body consistent with Lexicon servant leadership and ECO People 3; no overstatement."
+ },
+ {
+  "id": "m4-card-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R11 rule card, no body."
+ },
+ {
+  "id": "m4-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "'Who decides' card matches Scrum Guide/Lexicon (product owner orders, developers own how) and R11 predictive exception."
+ },
+ {
+  "id": "m4-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R12 rule card, no body."
+ },
+ {
+  "id": "m4-card-5",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Conflict ladder says 'Climb one rung at a time ... Do not skip one', but its own last rung (safety/legal emergency) is reached directly, as R12 and the Code 2.2.1 require. Overstated absolute."
+ },
+ {
+  "id": "m4-worked-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Key (direct on the safe side after two failed facilitations, decision due in 30 min) follows R12 emergency exception; no distractor defensible. Note: keyed option is the only two-part action (lengths are level)."
+ },
+ {
+  "id": "m4-q01",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct. Tag: a breach of the working agreement is ECO People 2 ('manage and rectify ground rule violations'), as its pair m4-q03 is already tagged; People 3 is weaker."
+ },
+ {
+  "id": "m4-q02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Observe is best: professional tone, progress intact, design improving. Tags fit (People 2)."
+ },
+ {
+  "id": "m4-q03",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct and stem carries all deciding facts. Trap miscounts: coaching happened three times, so the temptation is a fourth time, not a fifth."
+ },
+ {
+  "id": "m4-q04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Flip from q02 justified by four days, blocked stories and sprint goal at risk; facilitation not yet tried so imposing is premature."
+ },
+ {
+  "id": "m4-q05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Self-organising team decides who takes each story; 'propose and confirm' is correctly the near miss."
+ },
+ {
+  "id": "m4-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states the resource management plan gives assignment to the PM; flip from q05 is justified. Process 4 fits."
+ },
+ {
+  "id": "m4-q07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Adapted leadership style for a team new to agile (ECO People 3 'determine an appropriate leadership style'). Key combines direction and coaching (only two-part option) but lengths are level and stepping back is clearly worse given the team's own statement."
+ },
+ {
+  "id": "m4-q08",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key is the best option, but the 'why' of the sponsor distractor relies on 'the project manager has not yet spoken to the unit', which the stem does not say. State it in the stem so escalation is clearly premature."
+ },
+ {
+  "id": "m4-q09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Stem states both designs satisfy the backlog items and nothing baselined is touched; how belongs to the team. No second defensible option."
+ },
+ {
+  "id": "m4-q10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "SME works with the team on the estimate; Process 1 (estimate work effort) fits. Note: item is not referenced in module_m4 practice/interleaved (orphan after the time-budget trim)."
+ },
+ {
+  "id": "m4-q11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Two correct options (process review with team; explain cause and fix on behalf of team) are the only defensible pair; consistent with Code honesty and ECO People 3 'represent the voice of the team'."
+ },
+ {
+  "id": "m4-q12",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Check float first; stem says the schedule relation has not been examined. Process 8 fits. See m5-q13 (near-duplicate)."
+ },
+ {
+  "id": "m4-q13",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Root cause stated in stem (different reading of product goal); People 1 is the exact ECO enabler."
+ },
+ {
+  "id": "m4-q14",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct (assess before submitting; order is instructor sequence, CHECK in rulebook). Tag: scenario is a change request against a baseline with a CCB -> Business Environment 3 fits better than People 6. Same decision point as m5-q01 (intended interleave)."
+ },
+ {
+  "id": "m5-card-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R13 body restates the sequence and threshold exception correctly."
+ },
+ {
+  "id": "m5-card-2",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R14 body (not followed vs followed and failing) matches rulebook."
+ },
+ {
+  "id": "m5-card-3",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Artefact mapping uses current ECO/Lexicon names; no invented content."
+ },
+ {
+  "id": "m5-card-4",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Plan vs register/log distinctions correct and current."
+ },
+ {
+  "id": "m5-card-5",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "R15 body consistent with ECO Process 10; no overstatement."
+ },
+ {
+  "id": "m5-worked-1",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unapproved change already built: assess and regularise via CCB (R13 exception). Option letters in steps match the fixed-order worked display used in module_m1."
+ },
+ {
+  "id": "m5-q01",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Assess first; stem says nobody has looked at the addition. BE 3 fits."
+ },
+ {
+  "id": "m5-q02",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Approved: update baselines/plans and communicate. Flip from q01 justified by 'assessed, submitted, approved'."
+ },
+ {
+  "id": "m5-q03",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Both threshold conditions met and stated in stem; PM approves and logs. No second defensible option."
+ },
+ {
+  "id": "m5-q04",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Cost above limit, assessment done: CCB decides. Splitting and declining correctly wrong."
+ },
+ {
+  "id": "m5-q05",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Plan not followed (stem states cause): carry it out. People 8 fits."
+ },
+ {
+  "id": "m5-q06",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Plan followed and failing: update with the stakeholder. Flip justified."
+ },
+ {
+  "id": "m5-q07",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Signed certificate is a stated closure criterion; obtain acceptance before releasing resources. Process 10 fits."
+ },
+ {
+  "id": "m5-q08",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Close with a named owner for benefit tracking; matches ECO Process 3 measurement enabler and R15/R23."
+ },
+ {
+  "id": "m5-q09",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Two recollections differ; check the approved scope documents first. Process 2 fits."
+ },
+ {
+  "id": "m5-q10",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Vendor dispute: read the agreement first. Process 5 fits. Note: not referenced in module_m5 practice/interleaved (orphan)."
+ },
+ {
+  "id": "m5-q11",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Formal closure of a terminated project: document status/reason and close the agreement per its terms; the three distractors are clearly wrong."
+ },
+ {
+  "id": "m5-q12",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Developers self-organise; task board gives visibility. Key is the only two-part action but not the longest; task board is a normal agile artefact."
+ },
+ {
+  "id": "m5-q13",
+  "verdict": "FIX",
+  "severity": "minor",
+  "reason": "Key correct, but the item is a near-duplicate of m4-q12 (ten-day late delivery, unchecked schedule, express-delivery and 'ten days later' distractors, same key). The hybrid angle is carried only by one distractor."
+ },
+ {
+  "id": "m5-q14",
+  "verdict": "PASS",
+  "severity": "none",
+  "reason": "Unidentified event, analysis done, sponsor controls management reserve (Lexicon; R07/R20). Process 6 fits."
+ }
+]

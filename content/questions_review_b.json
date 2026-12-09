@@ -32,8 +32,8 @@
    "R04"
   ],
   "approach": "predictive",
-  "domain": "Process",
-  "task": 2,
+  "domain": "Business Environment",
+  "task": 3,
   "pmbok8": "CHECK",
   "difficulty": 1,
   "pair": null,
@@ -513,7 +513,7 @@
   "rules": [
    "R17"
   ],
-  "approach": "hybrid",
+  "approach": "predictive",
   "domain": "Process",
   "task": 3,
   "pmbok8": "CHECK",
@@ -567,7 +567,7 @@
   "pool": "review",
   "module": "review",
   "type": "single",
-  "stem": "A water utility is upgrading a pumping station. A contractor supplies the pumps and control hardware under a fixed-price agreement with a baselined scope, which is changed only through a change control board. The utility's own team develops the operator dashboard in sprints, with the operations manager as product owner. The operations manager now wants the dashboard to show flow per pump, which requires additional flow sensors that are not in the contractor's scope. What should the project manager do?",
+  "stem": "A water utility is upgrading a pumping station. A contractor supplies the pumps and control hardware under a fixed-price agreement with a baselined scope, which is changed only through a change control board. The utility's own team develops the operator dashboard in sprints, with the operations manager as product owner. The operations manager now wants the dashboard to show flow per pump. This requires flow sensors that would have to be added to the contractor's scope, and the team has assessed the impact. What should the project manager do next?",
   "options": [
    {
     "text": "Treat the sensors as a backlog item for the operations manager to order.",
@@ -577,7 +577,7 @@
    {
     "text": "Raise a change request for the sensors through the change control board.",
     "correct": true,
-    "why": "The sensors alter the fixed-price, baselined scope, so formal change control applies even though the wish arose in the adaptive component."
+    "why": "The sensors would alter the fixed-price, baselined scope and the impact is assessed, so formal change control applies even though the wish arose in the adaptive component."
    },
    {
     "text": "Ask the contractor to install the sensors and agree the price afterwards.",
@@ -698,7 +698,7 @@
    {
     "text": "Request management reserve from the sponsor for the hire.",
     "correct": false,
-    "why": "Management reserve is for work outside the plan; this response is already costed in the contingency reserve."
+    "why": "Management reserve is for unforeseen work that was never identified as a risk; this response is already costed in the contingency reserve."
    },
    {
     "text": "Analyse the probability and impact of the late delivery.",
@@ -1160,7 +1160,7 @@
    {
     "text": "Disclose the relationship and continue to chair the evaluation.",
     "correct": false,
-    "why": "Disclosure is half of the duty; she also refrains from the decision in which she has the interest."
+    "why": "Disclosure is half of the duty; she also refrains from the decision unless the stakeholders approve a mitigation plan and consent."
    }
   ],
   "rules": [

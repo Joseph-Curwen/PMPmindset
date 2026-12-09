@@ -1,0 +1,39 @@
+[
+ {
+  "id": "rv-b-01",
+  "changed": [
+   "domain",
+   "task"
+  ],
+  "note": "Retagged from Process 2 to Business Environment 3 (manage and control changes)."
+ },
+ {
+  "id": "rv-b-13",
+  "changed": [
+   "approach"
+  ],
+  "note": "Approach changed from hybrid to predictive; stem has no adaptive component."
+ },
+ {
+  "id": "rv-b-15",
+  "changed": [
+   "stem",
+   "options[1].why"
+  ],
+  "note": "Stem now states the sensors would be added to the contractor's scope and that the impact is assessed; question ends 'do next?'; key why updated."
+ },
+ {
+  "id": "rv-b-18",
+  "changed": [
+   "options[1].why"
+  ],
+  "note": "Management reserve distractor why reworded: unforeseen work never identified as a risk, not 'work outside the plan'."
+ },
+ {
+  "id": "rv-b-29",
+  "changed": [
+   "options[3].why"
+  ],
+  "note": "'Disclose and continue' why now reflects Code 4.3.2: refrain unless stakeholders approve a mitigation plan and consent."
+ }
+]
