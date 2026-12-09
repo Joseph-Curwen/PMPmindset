@@ -9,8 +9,8 @@ Every item below is marked `"CHECK"` in the content JSON. If you own the PMBOK G
 | What | Where it is used | Status |
 |---|---|---|
 | Any PMBOK 8 section or page number | Not used anywhere. Every question has `"pmbok8": "CHECK"`. | Not cited at all, on purpose |
-| Names of the seven performance domains (Governance, Scope, Schedule, Finance, Stakeholders, Resources, Risk) | `pmbok8` field of rules R04, R06–R10, R12–R16, R20–R22 | From secondary sources only |
-| Titles of the six principles (e.g. "Focus on Value", "Be an Accountable Leader", "Build an Empowered Culture", "Embed Quality Into Processes and Deliverables", "Adopt a Holistic View", "Integrate Sustainability Within All Project Areas") | `pmbok8` field of rules R05, R07, R10, R11, R17, R23–R25 | Secondary sources; two sources disagree on the exact wording of some titles |
+| Names of the seven performance domains (Governance, Scope, Schedule, Finance, Stakeholders, Resources, Risk) | `pmbok8` field of rules R04, R06–R10, R12–R16, R20–R22 | From an excerpt of PMI's web page and secondary sources that agree; not read in the Guide itself |
+| Titles of the six principles (e.g. "Focus on Value", "Be an Accountable Leader", "Build an Empowered Culture", "Embed Quality Into Processes and Deliverables", "Adopt a Holistic View", "Integrate Sustainability Within All Project Areas") | `pmbok8` field of rules R05, R07, R10, R11, R17, R23–R25 | Full titles from one secondary source; PMI's own web page uses shorter forms for some, so exact titles are unconfirmed |
 | Process names reported for PMBOK 8 ("Assess and Implement Changes", "Close Project or Phase", "Manage Project Knowledge") | `pmbok8` field of rules R13, R15, R21 | Secondary source only |
 | Whether PMBOK 8 itself still uses the term "change control board" | R13 and questions that mention a change control board | The term is in the PMI Lexicon v5.0; its use in PMBOK 8 is unconfirmed |
 

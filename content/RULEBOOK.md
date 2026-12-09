@@ -10,7 +10,7 @@
 | **PMI Code of Ethics and Professional Conduct** (2025 edition) | Read in full. |
 | **PMI Lexicon of Project Management Terms v5.0** (January 2026) | Read in full; used to confirm that terms are current PMI vocabulary. |
 | **Scrum Guide 2020** | Read in full. Not a PMI document. |
-| **PMBOK Guide, 8th edition** | **Not read** (paid publication, not supplied). Principle and performance-domain names come from secondary sources; two of them give the same six full principle titles, while PMI's own web page uses shorter forms for some, so exact titles are unconfirmed. Every PMBOK 8 reference is therefore marked **CHECK**. No section or page numbers are cited anywhere. |
+| **PMBOK Guide, 8th edition** | **Not read** (paid publication, not supplied). Performance-domain names come from an excerpt of PMI's web page and from secondary sources that agree. Full principle titles come from a secondary source; PMI's own web page uses shorter forms for some, so exact titles are unconfirmed. Every PMBOK 8 reference is therefore marked **CHECK**. No section or page numbers are cited anywhere. |
 | **Agile Practice Guide** | **Not read.** Positions attributed to it are marked CHECK. |
 | Instructor sources: transcript 1 (Rahman, "T1"), transcript 2 (Ramdayal, "T2"), the owner's compiled notes ("notes"), and a purchased 2026 study guide used only for cross-checking | Read. Paraphrased, never copied. Digests are in `research/`. |
 

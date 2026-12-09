@@ -94,7 +94,7 @@
   "pool": "module",
   "module": "m1",
   "type": "single",
-  "stem": "A government agency is replacing its permit-processing system using a predictive approach. A new privacy rule requires an additional consent screen. The project manager and the team have assessed the work: three weeks of effort and a change to two interfaces, documented with options. What should the project manager do next?",
+  "stem": "A government agency is replacing its permit-processing system under a baselined plan; changes are decided by a change control board. A new privacy rule requires an additional consent screen. The project manager and the team have assessed the work: three weeks of effort and a change to two interfaces, documented with options. What should the project manager do next?",
   "options": [
    {
     "text": "Meet the legal department to confirm how the rule should be interpreted.",
@@ -427,7 +427,7 @@
   "pool": "module",
   "module": "m1",
   "type": "single",
-  "stem": "An agile team building a claims-handling product has missed its iteration forecast three times in a row. Team members give different explanations: some point to incomplete handoffs from the design group, others to interruptions or to optimistic estimates. The retrospective is tomorrow. What should the team lead do?",
+  "stem": "An agile team building a claims-handling product has missed its iteration forecast three times in a row. Team members give different explanations: some point to incomplete handoffs from the design group, others to interruptions or to optimistic estimates. The iteration ends tomorrow. What should the team lead do?",
   "options": [
    {
     "text": "Ask the design group's manager to make sure handoffs are complete.",
