@@ -15,11 +15,13 @@
 - [x] Step 6: re-audit (`audit/parts/REAUDIT.md`) and UX review (`audit/UX_REVIEW.md`) done and fixes applied; `audit/AUDIT_REPORT.md`, `audit/CONTENT_CHECKS.md` written; version 1.0.0.
 - [x] Step 7 (partly): `HANDOVER.md` written.
 
+- [x] UX follow-up check done and fixes applied; final build green (build + emulator smoke test); APK in Release "latest"; `HANDOVER.md` complete.
+
 ## In progress
-- [ ] UX follow-up check (appended to `audit/UX_REVIEW.md`); fix anything it reports.
+- Nothing. The build brief is complete.
 
 ## Next
-- Confirm the last Actions run is green (build + smoke) and the APK is in Release "latest"; fill in section 9 of `HANDOVER.md`.
+- Optional, for the owner: check the items in `content/CHECK_LIST.md` against the PMBOK Guide 8th edition.
 
 ## How to work on this repo
 - `npm run build` assembles `www/` from `app/` + `content/*.json`; `npm run validate` checks content; `node scripts/build-rulebook.mjs` regenerates RULEBOOK.md.

@@ -91,7 +91,7 @@ Remaining CHECK items from the audit: rules **R09**, **R12** and **R19** (they d
 
 Every push to the branch builds the APK with GitHub Actions, publishes it to the Release called **latest**, then installs it on an Android emulator and checks three things: the app starts, its content loads with no network, and the APK has no internet permission.
 
-Status of the final build: see section 9 at the end of this file.
+Status of the final build: green — details in section 9 at the end of this file.
 
 The APK is signed with a key stored in this repository (`android-keystore/`). That is fine for a private app, but it means: **only install APKs from this repository's Releases page.**
 
@@ -108,4 +108,15 @@ The APK is signed with a key stored in this repository (`android-keystore/`). Th
 
 ## 9. Final build status
 
-_Filled in after the last build — see below._
+Checked on 9 December 2026, 22:17 UTC, GitHub Actions run 48418317074 (app version 1.0.0, build 22):
+
+| Step | Result |
+|---|---|
+| Content validation | passed |
+| Signed APK built | passed |
+| Release "latest" published with `PMPMindset.apk` (3.3 MB) | passed |
+| Emulator: app process started | passed |
+| Emulator: content loaded with no network | passed |
+| APK has no internet permission | passed |
+
+The commit that added this table changes only this file. It triggers one more automatic build of the same app, so the build number on the Release page will be one higher than 22.
