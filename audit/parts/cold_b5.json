@@ -1,0 +1,219 @@
+[
+ {
+  "id": "rv-b-01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R13: nobody has assessed the request yet, so impact assessment precedes the change request; C and D are reflex accept/refuse (R06)."
+ },
+ {
+  "id": "rv-b-02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 exception: change is assessed and below the PM's threshold in the change management plan, so the PM approves and records it."
+ },
+ {
+  "id": "rv-b-03",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 exception and R05 exception: cause is known and rework to spec stays within the baseline, so it is corrective work, not a scope change."
+ },
+ {
+  "id": "rv-b-04",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14: a reporting gap is checked first against the communications management plan before acting."
+ },
+ {
+  "id": "rv-b-05",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14 exception: the plan was followed and still fails, so update the approach with the people affected (R22) rather than re-read or repeat it."
+ },
+ {
+  "id": "rv-b-06",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14: a vendor dispute is governed by the contract/agreement, not the procurement management plan; D is a reflex refusal (R06)."
+ },
+ {
+  "id": "rv-b-07",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15: a cancelled project still gets formal closure including contract closure and lessons learned."
+ },
+ {
+  "id": "rv-b-08",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15 exception: cannot close while formal acceptance is missing; obtain it first, and resources are not released before closing."
+ },
+ {
+  "id": "rv-b-09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16: new requests go to the Product Owner who owns backlog content and order; B is a reflex refusal and C has the scrum master prioritising."
+ },
+ {
+  "id": "rv-b-10",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16 exception: sprint scope may be renegotiated with the Product Owner when the sprint goal is not endangered; cancelling is unwarranted and D bypasses the PO."
+ },
+ {
+  "id": "rv-b-11",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16 exception: the Scrum Master does not prioritise for an indecisive Product Owner but coaches them."
+ },
+ {
+  "id": "rv-b-12",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17: customer says 'not what we expected' after a big-bang reveal, so deliver smaller increments and review each."
+ },
+ {
+  "id": "rv-b-13",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17 exception: a validated line makes rework costly, so use a mock-up/prototype for feedback before the design is final instead of incremental delivery."
+ },
+ {
+  "id": "rv-b-14",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18/R16: the feature uses existing hardware data and stays in the adaptive component, so it is a backlog item for the Product Owner."
+ },
+ {
+  "id": "rv-b-15",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18 exception: the feature touches the contractor's fixed-price baselined scope, so formal change control is needed."
+ },
+ {
+  "id": "rv-b-16",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R19: first agile project with untrained staff - assess readiness, train and coach rather than decree or revert."
+ },
+ {
+  "id": "rv-b-17",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R19 exception: organisation has already decided, piloted and trained, so coach and support (R10) rather than re-pilot or revert."
+ },
+ {
+  "id": "rv-b-18",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20: identified risk has occurred with an agreed response funded by contingency reserve, which the PM uses without further approval."
+ },
+ {
+  "id": "rv-b-19",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20 exception: realised unidentified risk with no planned response needs a workaround; R08 rules out simply announcing the delay."
+ },
+ {
+  "id": "rv-b-20",
+  "answer": "AD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20 exception: a newly spotted future risk is recorded and analysed before any response; it has not happened so it is not an impediment."
+ },
+ {
+  "id": "rv-b-21",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21/R11 exception: nobody on the team knows and no past records exist, so consult a subject matter expert."
+ },
+ {
+  "id": "rv-b-22",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21 exception/R11: the team has the expertise, so ask the experienced team members before bringing in an outside specialist."
+ },
+ {
+  "id": "rv-b-23",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22: a sensitive, escalating email exchange is moved to conversation, by video for distributed parties; D hands the problem upward (R07)."
+ },
+ {
+  "id": "rv-b-24",
+  "answer": "BD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22 and its exception: clarify a misunderstood, sensitive matter by conversation, then confirm the formal contract matter in writing."
+ },
+ {
+  "id": "rv-b-25",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R23: judge the options by their contribution to the business case (payment time), and R04 assess before recommending."
+ },
+ {
+  "id": "rv-b-26",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R23 exception/R07: the business case no longer holds and analysis is done, so bring evidence and a recommendation to the sponsor rather than stop or continue."
+ },
+ {
+  "id": "rv-b-27",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R23/R15 exceptions: benefits arrive after closure, so agree who measures them and how before handover; closure does not wait for them."
+ },
+ {
+  "id": "rv-b-28",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24: a regulatory inspection is mandatory and not traded against schedule or a client's wishes."
+ },
+ {
+  "id": "rv-b-29",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception: disclose the conflict of interest and step back from the decision, not stay objective or continue chairing."
+ },
+ {
+  "id": "rv-b-30",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R25: assess the impact of the organisational change on the backlog and people with the Product Owner before acting."
+ },
+ {
+  "id": "rv-b-31",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R25/R07 exceptions: assessment is done and changing the chartered objective is governance's decision, so take analysis and a recommendation to the steering committee."
+ }
+]

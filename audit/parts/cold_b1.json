@@ -1,0 +1,184 @@
+[
+ {
+  "id": "m2-q01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R09: unplanned event with no register entry and no stated danger; understand the effect on the schedule (critical path) before hiring, requesting a change or reporting."
+ },
+ {
+  "id": "m2-q02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring, unexplained variance; find the root cause with the people involved before any fix. A/B/C treat the symptom."
+ },
+ {
+  "id": "m2-q03",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04 exception and R20: an identified risk has occurred and an approved response funded by contingency exists; execute it rather than re-analyse."
+ },
+ {
+  "id": "m2-q04",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring problem with differing explanations; cause unknown, so find the root cause with the team, and the retrospective is the event for it (R03: normal artifact)."
+ },
+ {
+  "id": "m2-q05",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R06: do not accept the rollback by reflex or defend by reflex; nobody has looked at the drafts and nothing goes out until week end, so assess first with the people involved."
+ },
+ {
+  "id": "m2-q06",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05 exception/R01: cause already established, so act on it rather than re-investigate; D addresses the stated cause."
+ },
+ {
+  "id": "m2-q07",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06/R13: neither refuse nor agree by reflex; assess impact first, then change request to the CCB."
+ },
+ {
+  "id": "m2-q08",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04 exception, R08, R24: a legal breach is in progress; stop the exposure first, analyse afterwards."
+ },
+ {
+  "id": "m2-q09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06 exception and R24: an unsafe request breaching safety rules is refused with a compliant alternative; safety is not a matter for assessment or the CCB."
+ },
+ {
+  "id": "m2-q10",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R05/R22: first unexplained shortfall; understand it in conversation before formal notice, change request or downstream replanning."
+ },
+ {
+  "id": "m2-q11",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring complaint after repeated symptom fixes; find the root cause with the people involved."
+ },
+ {
+  "id": "m2-q12",
+  "answer": "BE",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R05/R22: a second-hand claim; hear the agents directly and review how the feedback was actually handled before acting, escalating or reprioritising (R16: PM does not order the backlog)."
+ },
+ {
+  "id": "m3-q01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R04 exception: identified risk occurred, planned response exists and PM is authorised to use contingency; no sponsor approval or change request needed."
+ },
+ {
+  "id": "m3-q02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07/R20/R01: analysis done, cost exceeds contingency, management reserve is the sponsor's; escalate with analysis and recommendation."
+ },
+ {
+  "id": "m3-q03",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08/R24/R04 exception: immediate danger to people; stop the affected work and make it safe before anything else."
+ },
+ {
+  "id": "m3-q04",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08 exception, R16/R17: non-urgent product feedback waits for the sprint review where the Product Owner hears it; the PM does not order the backlog (C) or inject work mid-sprint (B)."
+ },
+ {
+  "id": "m3-q05",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08/R10: an impediment that blocks the sprint now is removed proactively by working with the unit that owns it; waiting for the review is avoidance here."
+ },
+ {
+  "id": "m3-q06",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09 exception: delay of 10 days on an activity with 18 days float and no other effect needs no recovery action; record and monitor."
+ },
+ {
+  "id": "m3-q07",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: analysis done, no extra funds available, so fast track (parallel training) rather than crash; D cuts quality, A accepts the delay."
+ },
+ {
+  "id": "m3-q08",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: funds available and rework risk ruled out, so crash by adding testers."
+ },
+ {
+  "id": "m3-q09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08/R09: do not wait and see on a critical-path delay with a fixed date; work on recovery options now."
+ },
+ {
+  "id": "m3-q10",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07/R20/R01: analysis documented, cost exceeds contingency, sponsor controls management reserve; escalate with a recommendation."
+ },
+ {
+  "id": "m3-q11",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07: charter changes and management reserve are reserved for governance; B is the team's/PM's (R12), D the Product Owner's (R16), E within PM authority (R20)."
+ },
+ {
+  "id": "m3-q12",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring defects with differing explanations; find the root cause with the team before choosing a fix."
+ },
+ {
+  "id": "m3-q13",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06/R13/R18: the baselined, contractual component; neither do it nor refuse by reflex, assess the impact first; the backlog is the wrong governance for it."
+ },
+ {
+  "id": "m3-q14",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R10/R12: second-hand report of a first breach; hear the developer privately before any removal, public reminder or report to the line manager."
+ }
+]

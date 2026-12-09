@@ -1,0 +1,198 @@
+[
+ {
+  "id": "m4-q01",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10/R12: first breach of a working agreement is handled in a private conversation; public explanation, sanctions or line-manager report are not first steps."
+ },
+ {
+  "id": "m4-q02",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12 exception: healthy, professional disagreement with progress intact - do not intervene, observe."
+ },
+ {
+  "id": "m4-q03",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: repeated violations after coaching follow the organisation's performance process with the line manager; the lead does not remove people alone."
+ },
+ {
+  "id": "m4-q04",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12: conflict now threatens the sprint goal, so the scrum master steps in and facilitates a collaborative resolution; forcing (C) is for emergencies."
+ },
+ {
+  "id": "m4-q05",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11: in agile the team self-organises and owns how the work is done; the Product Owner owns only the order."
+ },
+ {
+  "id": "m4-q06",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11 exception: in predictive the PM assigns work and owns the plan, using the team's input; the plan makes the PM responsible."
+ },
+ {
+  "id": "m4-q07",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: a team new to agile may need more direction for a while, combined with coaching; C makes it permanent, A abandons them."
+ },
+ {
+  "id": "m4-q08",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: an impediment only another unit can remove means working with that unit; R24 rules out the unapproved hotspot; R08 rules out waiting; R07 rules out sponsor first."
+ },
+ {
+  "id": "m4-q09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11 exception: the Product Owner owns what, the team owns how; no baseline is touched so no CCB (R18)."
+ },
+ {
+  "id": "m4-q10",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21/R11: nobody on the team has the knowledge, so bring in the subject matter expert to estimate with the team."
+ },
+ {
+  "id": "m4-q11",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: find the root cause with the people who do the work (A); R10: protect the team and keep it safe to speak up, no blame, own the answer as a team (C)."
+ },
+ {
+  "id": "m4-q12",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: analyse float/critical path first; a delay on an activity with float may need no recovery action; R04 assess before acting."
+ },
+ {
+  "id": "m4-q13",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: stated root cause is differing understanding of the product goal, so act on that cause (ECO People 1); other options treat symptoms."
+ },
+ {
+  "id": "m4-q14",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13/R06: assess impact first, then the change request to the CCB; no reflex refusal or acceptance."
+ },
+ {
+  "id": "m5-q01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13: nobody has assessed it yet, so assess impact before submitting the change request (R04, R06)."
+ },
+ {
+  "id": "m5-q02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 exception: already approved - update baselines and plans, communicate, then implement; do not re-analyse."
+ },
+ {
+  "id": "m5-q03",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 exception: the change management plan lets the PM approve below the threshold, and the change is still recorded in the change log."
+ },
+ {
+  "id": "m5-q04",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13: cost exceeds the PM's threshold so the decision belongs to the CCB; no reflex refusal (R06), no splitting to evade the limit (R24)."
+ },
+ {
+  "id": "m5-q05",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14: the plan governs and was not followed, so follow it; no need to rewrite the plan or escalate (R07)."
+ },
+ {
+  "id": "m5-q06",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14 exception: plan was followed and still fails - update the plan with the person affected; R22 tailor communication."
+ },
+ {
+  "id": "m5-q07",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15 exception: cannot close without formal acceptance; resources are released as part of closing, not before."
+ },
+ {
+  "id": "m5-q08",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15 exception / R23: closure does not wait for benefits arriving later; ensure someone owns tracking them."
+ },
+ {
+  "id": "m5-q09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14: disputed scope - go to the scope statement and acceptance criteria first (R04) before a change request or a refusal."
+ },
+ {
+  "id": "m5-q10",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R14: a contract governs vendor disputes; review the agreement first before escalating or withholding payment."
+ },
+ {
+  "id": "m5-q11",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R15: cancelled projects are closed formally - document status and reason for termination, close the contract per its terms; lessons learned are still captured."
+ },
+ {
+  "id": "m5-q12",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11: agile team self-organises; R22: meet the stakeholder's information need with an information radiator rather than changing the process."
+ },
+ {
+  "id": "m5-q13",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09/R18: racks are in the baselined predictive part, so check float/critical path first; backlog reordering does not govern that component."
+ },
+ {
+  "id": "m5-q14",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R07: unidentified event is not covered by contingency reserve; management reserve is released by the sponsor, requested with analysis."
+ }
+]

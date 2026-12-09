@@ -1,0 +1,198 @@
+[
+ {
+  "id": "m6-q01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16 exception: the scrum master does not prioritise for the Product Owner; coach her (R10)."
+ },
+ {
+  "id": "m6-q02",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16 exception: sprint scope can be renegotiated between developers and PO while the sprint goal is not endangered."
+ },
+ {
+  "id": "m6-q03",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16: the swap endangers a still-valid sprint goal, so the item goes to the backlog for ordering; cancel only if goal obsolete; overtime violates R10."
+ },
+ {
+  "id": "m6-q04",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17: unclear requirements -> prototype/small increment and feedback; R08 rejects pausing."
+ },
+ {
+  "id": "m6-q05",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18/R16: only the adaptive component is affected, so backlog and PO ordering; no contractual baseline touched."
+ },
+ {
+  "id": "m6-q06",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18 exception: agile change touching a fixed-price contractual scope needs formal change control (R13) before work."
+ },
+ {
+  "id": "m6-q07",
+  "answer": "B",
+  "confidence": "medium",
+  "also": null,
+  "reason": "R19: first agile project, untrained team -> assess readiness and train before starting; R10 notes a new team needs more support. A is weaker because no training has happened."
+ },
+ {
+  "id": "m6-q08",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R19 exception: organisation already decided and trained -> coach and support, do not re-run a pilot or switch back."
+ },
+ {
+  "id": "m6-q09",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18 exception: do not force one method for consistency; R19/R22 engage and educate the stakeholder."
+ },
+ {
+  "id": "m6-q10",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17: product feedback from users belongs in the sprint review, not the retrospective; adaptive part so no change request (R18)."
+ },
+ {
+  "id": "m6-q11",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R19 exception and R22: a resisting stakeholder is engaged and educated in conversation, not obeyed or bypassed; R04 understand his needs first."
+ },
+ {
+  "id": "m6-q12",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11: the people who do the work estimate it; cause is stated (R05), so act on it."
+ },
+ {
+  "id": "m6-q13",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05/R22: root cause is stated (no shared purpose), so facilitate agreement on the vision with team and stakeholders (R11) rather than dictate or re-analyse."
+ },
+ {
+  "id": "m6-q14",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07 exception: matrix resource problem goes to the functional manager as negotiation, not sponsor escalation; R10 work with the owning unit."
+ },
+ {
+  "id": "m7-q01",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20: not yet happened -> new risk, record and analyse before responding."
+ },
+ {
+  "id": "m7-q02",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20: identified risk occurred with approved response -> execute it using contingency reserve without further approval; update register/issue log."
+ },
+ {
+  "id": "m7-q03",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20 exception: realised unidentified event with no planned response -> workaround, log as issue, then update risk register; it has happened so not probability analysis."
+ },
+ {
+  "id": "m7-q04",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21: similar past project mentioned -> use its lessons learned first."
+ },
+ {
+  "id": "m7-q05",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21/R11: nobody on the team has the knowledge and no comparable past feature -> bring in the subject matter expert."
+ },
+ {
+  "id": "m7-q06",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21 exception: member leaving -> arrange knowledge transfer before departure; capacity for it agreed with team and PO (R11, R16)."
+ },
+ {
+  "id": "m7-q07",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22: sensitive/misunderstood matter handled in conversation; distributed means video with time zones respected, not email or travel."
+ },
+ {
+  "id": "m7-q08",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22 exception and R14: formal contract matters need the written notice the contract requires after the conversation."
+ },
+ {
+  "id": "m7-q09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22 exception: new stakeholder is first added to the register and analysed, then plans are updated."
+ },
+ {
+  "id": "m7-q10",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22/R14: tailor communication to the stakeholder; plan was followed and failed, so update it with her."
+ },
+ {
+  "id": "m7-q11",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R07: unidentified event, assessment and workaround done (R01), so request management reserve from the sponsor with the analysis; contingency is for identified risks."
+ },
+ {
+  "id": "m7-q12",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10/R12: first handling of a ground-rule breach is a private conversation referring to the team charter."
+ },
+ {
+  "id": "m7-q13",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17: unclear/conflicting requirements -> small increment and feedback; R08 against postponing."
+ },
+ {
+  "id": "m7-q14",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18 exception/R13/R06: change touching a certified baselined design needs impact assessment and formal change control; neither refuse nor accept by reflex."
+ }
+]
