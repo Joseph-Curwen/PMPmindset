@@ -12,7 +12,7 @@
     "why": "This picks a fix before anyone knows what the policy requires, and it sets sprint content, which is not the project manager's call."
    },
    {
-    "text": "Clarify with the compliance officer and product owner what the policy requires.",
+    "text": "Clarify the policy requirement with compliance and the product owner.",
     "correct": true,
     "why": "The stem asks for the first step: the requirement is not yet understood, so understanding it with the people concerned comes before any fix."
    },
@@ -211,7 +211,7 @@
   "stem": "A rail operator is upgrading station signalling under a baselined plan. A project engineer learns that the corporate data centre, which is managed by the IT operations department and serves many projects, has had two cooling faults this year. A further fault could interrupt the project's test environment. The data centre is outside the project's scope and authority. What should the project manager do?",
   "options": [
    {
-    "text": "Escalate the risk to the IT operations manager, with the project's analysis.",
+    "text": "Escalate the risk to the IT operations manager with an analysis.",
     "correct": true,
     "why": "A risk outside the project's scope and authority goes to whoever owns it, together with the project's analysis."
    },
@@ -291,12 +291,12 @@
   "stem": "A seller on a predictive data-centre fit-out has delivered cable trays. The project manager and the quality engineer have inspected the batch and confirmed that the coating is thinner than the agreement specifies. The agreement states that nonconforming goods are rejected in writing and replaced at the seller's cost. What should the project manager do next?",
   "options": [
    {
-    "text": "Inspect a further sample to confirm the measurements.",
+    "text": "Inspect a further sample of trays to confirm the measurements.",
     "correct": false,
     "why": "The nonconformance is already confirmed; repeating the inspection delays the step the agreement prescribes."
    },
    {
-    "text": "Raise a change request to accept the thinner coating.",
+    "text": "Raise a change request to accept the thinner coating as delivered.",
     "correct": false,
     "why": "Nothing suggests the specification should be relaxed; this moves the seller's problem into the project's baseline."
    },
@@ -306,7 +306,7 @@
     "why": "The assessment is done and the agreement says what follows, so the next step is to apply it."
    },
    {
-    "text": "Ask the installers to recoat the trays on site.",
+    "text": "Ask the installers to recoat the delivered trays on site.",
     "correct": false,
     "why": "The project would absorb a cost and a risk that the agreement places on the seller."
    }
@@ -867,7 +867,7 @@
   "stem": "A school extension is being built under a baselined schedule. The budget is fixed and no reserve remains. Delivery of the window frames will be four days late. The scheduler confirms that window installation is on the critical path, and that the electrical second fix and the joinery, planned in sequence, could be done in parallel. The site manager proposes paying overtime to recover the four days. What should the project manager do?",
   "options": [
    {
-    "text": "Fast-track by overlapping the electrical second fix and the joinery.",
+    "text": "Fast-track by overlapping the second fix and the joinery.",
     "correct": true,
     "why": "The delay is on the critical path and the budget is fixed, so the technique that fits is the one that does not buy time."
    },
@@ -1115,7 +1115,7 @@
   "stem": "A hospital is introducing electronic prescribing: go-live follows a baselined plan, and alert rules are configured in iterations. Two clinical leads have argued for a week about dose-alert thresholds. The debate is lively but professional, each iteration has met its goal, and the configuration sign-off is not due for six weeks. A nurse asks the project manager to settle it. What should the project manager do?",
   "options": [
    {
-    "text": "Facilitate a session in which the two leads work out a joint solution.",
+    "text": "Facilitate a session in which the leads work out a joint solution.",
     "correct": false,
     "why": "Facilitation is for a conflict that persists or threatens objectives; here the experts are still making progress on their own."
    },
@@ -1160,7 +1160,7 @@
     "why": "The conflict has persisted, turned personal and now threatens the go-live; observing is no longer enough."
    },
    {
-    "text": "Facilitate a session in which the two leads work out a joint solution.",
+    "text": "Facilitate a session in which the leads work out a joint solution.",
     "correct": true,
     "why": "The conflict now threatens a project objective, so the project manager steps in and facilitates a collaborative resolution."
    },
