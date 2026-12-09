@@ -149,7 +149,10 @@ details.rule .rb > * + * { margin-top: 10px; }
 .hintbox { padding: 12px 14px; } .hintbox > * + * { margin-top: 4px; }
 .btn.warnfill { background: var(--bad); border-color: var(--bad); color: var(--surface); }
 .row.nav { margin-top: 4px; } .row.nav .btn { min-height: 48px; padding: 4px 6px; font-size: 0.9375rem; }
-.mod[disabled] { opacity: .6; cursor: default; }
+.mod[disabled] { cursor: default; background: transparent; border-style: dashed; color: var(--muted); }
+div.opt { border-style: dashed; cursor: default; }
+.card > .rrow + .rrow { margin-top: 0; }
+.tile span { white-space: nowrap; font-size: 0.75rem; }
 .mod.next { border: 2px solid var(--accent); }
 .card.rules .rl + .rl { border-top: 1px solid var(--border); padding-top: 12px; }
 details.recap summary { list-style: none; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; color: var(--accent); font-weight: 600; font-size: 0.9375rem; cursor: pointer; }

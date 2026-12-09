@@ -125,8 +125,8 @@
   }
   function confBar(q, sel) {
     const ready = sel.length === need(q);
-    const hint = ready ? 'How sure are you? Tap to submit.' : need(q) > 1 ? `Select ${need(q)} answers (${sel.length} of ${need(q)})` : 'Select an answer, then say how sure you are.';
-    return `<div class="hint">${hint}</div><div class="row conf">${['sure', 'unsure', 'guess'].map((c) => `<button class="btn sec" data-conf="${c}" ${ready ? '' : 'disabled'}>${c[0].toUpperCase() + c.slice(1)}</button>`).join('')}</div>`;
+    const hint = ready ? 'How sure are you? Tap to submit.' : need(q) > 1 ? `Select ${need(q)} answers (${sel.length} of ${need(q)})` : '';
+    return `${hint ? `<div class="hint">${hint}</div>` : ''}<div class="row conf">${['sure', 'unsure', 'guess'].map((c) => `<button class="btn sec" data-conf="${c}" ${ready ? '' : 'disabled'}>${c[0].toUpperCase() + c.slice(1)}</button>`).join('')}</div>`;
   }
   function feedbackBody(q, sel, conf, opts) {
     opts = opts || {};
@@ -149,7 +149,7 @@
       h += '</div>';
     }
     if (q.trap) h += `<div class="card flat"><div class="label">Why the wrong answer tempts</div><p>${md(q.trap)}</p></div>`;
-    h += '<div><div class="label" style="margin-bottom:8px">Why each option — tap to open</div><div class="opts">';
+    h += '<div><div class="label" style="margin-bottom:8px">Why each option</div><div class="opts">';
     q.options.forEach((o, i) => {
       const right = o.correct, chosen = sel.includes(i);
       const cls = right ? ' right' : chosen ? ' wrong' : '';
@@ -225,7 +225,7 @@
     const base = { title: m.short || m.title, sub, back: 'home', progress };
 
     if (it.k === 'obj') {
-      shell(Object.assign(base, { body: `<div class="stack"><div class="kicker">Module ${m.order} · ${m.minutes} min</div><h1>${esc(m.short || m.title)}</h1><p><strong>${esc(m.title)}.</strong>${m.intro ? ' ' + md(m.intro) : ''}</p><div class="card"><div class="label">By the end you will be able to</div><ul class="plain">${m.objectives.map((o) => `<li>${md(o.text)}</li>`).join('')}</ul></div></div>`, bar: '<button class="btn" data-act="next" style="width:100%">Start</button>' }));
+      shell(Object.assign(base, { body: `<div class="stack"><div class="kicker">Module ${m.order}</div><h1>${esc(m.short || m.title)}</h1><p><strong>${esc(m.title)}.</strong>${m.intro ? ' ' + md(m.intro) : ''}</p><div class="card"><div class="label">By the end you will be able to</div><ul class="plain">${m.objectives.map((o) => `<li>${md(o.text)}</li>`).join('')}</ul></div></div>`, bar: '<button class="btn" data-act="next" style="width:100%">Start</button>' }));
       handler = (a) => { if (a.act === 'next') advance(); };
     } else if (it.k === 'card') {
       const c = m.cards[it.i];
@@ -234,7 +234,7 @@
       if (c.rule && RULE[c.rule]) body = ruleCardBody(RULE[c.rule]) + (c.body ? `<div class="card flat"><p>${md(c.body)}</p></div>` : '');
       else body = `<div class="card"><div class="kicker">${esc(c.kicker || 'Key idea')}</div><h2>${esc(c.title)}</h2><p>${md(c.body)}</p>${c.list ? `<ul class="plain">${c.list.map((x) => `<li>${md(x)}</li>`).join('')}</ul>` : ''}</div>`;
       shell(Object.assign(base, { body: `<div class="stack"><div class="small muted">Card ${it.i + 1} of ${n}</div>${body}</div>`, bar: `<div class="row">${r.i > 0 ? '<button class="btn sec narrow" data-act="prev">Back</button>' : ''}<button class="btn" data-act="next">Next</button></div>` }));
-      handler = (a) => { if (a.act === 'next') advance(); if (a.act === 'prev') { r.i--; save(); render(); } };
+      handler = (a) => { if (a.act === 'next') advance(); if (a.act === 'prev') { r.i--; r.pm = pct(r.i, r.seq.length); save(); render(); } };
     } else if (it.k === 'worked') {
       const w = m.worked[it.i];
       const shown = w.steps.slice(0, it.s);

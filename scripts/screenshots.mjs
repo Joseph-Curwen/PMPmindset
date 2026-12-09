@@ -61,7 +61,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto('http://localhost:8123/#review'); await shot('daily-review-question');
   for (let guard = 0; guard < 12; guard++) {
     if (await page.locator('[data-opt]').count() === 0) break;
-    const need = await page.evaluate(() => document.querySelector('.bar .hint').textContent.includes('Select 2') ? 2 : 1);
+    const need = await page.evaluate(() => (document.querySelector('.bar .hint') || { textContent: '' }).textContent.includes('Select 2') ? 2 : 1);
     for (let i = 0; i < need; i++) await page.locator(`[data-opt="${i}"]`).click();
     await tap('[data-conf="sure"]'); await tap(bar('Next'));
   }
@@ -71,7 +71,7 @@ for (const theme of ['light', 'dark']) {
     await tap(bar('Start exam')); await shot('final-question');
     const total = await page.evaluate(() => window.__app.S.final.order.length);
     for (let k = 0; k < total - 2; k++) {
-      const need = await page.evaluate(() => document.querySelector('.bar .hint').textContent.includes('Select 2') ? 2 : 1);
+      const need = await page.evaluate(() => (document.querySelector('.bar .hint') || { textContent: '' }).textContent.includes('Select 2') ? 2 : 1);
       for (let i = 0; i < need; i++) await page.locator(`[data-opt="${(k + i) % 4}"]`).click();
       if (k === 1) await tap('[data-act="flag"]');
       await tap(`[data-conf="${['sure', 'unsure', 'guess'][k % 3]}"]`);

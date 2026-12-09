@@ -155,3 +155,59 @@ Files: `light-15-home-in-progress.png`, `light-33-settings.png`
 - **2. Typography** — hierarchy, body size and line height pass; line length inside cards does not (finding 13).
 - **6. Progress** — bar, module number and minutes are present on every module screen; fails on consistency (findings 5, 17, 18).
 - **7, 8, 9** — do not pass as written: see findings 11, 3–4 and 2.
+
+## Follow-up check
+
+Checked against the regenerated screenshots (light for every finding, dark where the finding concerned dark mode), with pixel measurements for contrast and spacing, and `app/app.js` / `app/style.css` where a screenshot could not settle the point.
+
+Counts: FIXED 20 · PARTLY 6 · NOT FIXED 0 · CANNOT TELL 0.
+
+| # | Status | Note |
+|---|--------|------|
+| 1 | FIXED | `light-30` / `dark-30`: source line shows ECO only; code skips `pmbok8` when it starts with "CHECK" (`app.js` line 452). |
+| 2 | FIXED | `light-10/11/13/18/28`, `dark-11`: order is verdict → correct answer → Rules tested → Why the wrong answer tempts → per-option list → collapsed "Show the question again". The rule starts on the first screen. |
+| 3 | PARTLY | Stem is now 16/24 px and options are tighter. Plain questions show 3–4 options (`light-17`, `light-20`, `light-23`). With the hint card or a scenario card only A and B are visible (`light-07`, `light-08`, `light-16`), and the exam case-study question shows no option at all on the first screen (`dark-23`). The hint card is not collapsed and the bar hint "Select an answer, then say how sure you are." is still shown before a selection. |
+| 4 | FIXED | `light-07/08/17/20/23`, `dark-08`, `dark-23`: three identical outlined buttons. |
+| 5 | FIXED | `light-07` → `light-10` → `light-12`: bar stays at 60 %; verdict says "One short card and one extra question were added"; counter goes "1 of 3" → "1 of 4". (Side effect: new problem N1.) |
+| 6 | FIXED | `light-01/02/15/16`: list, Start/Continue subtitle, top bar and H1 use the same short name; the long title is the bold lead of the intro paragraph. |
+| 7 | FIXED | `light-23`, `dark-23`: "1 of 40 · 0 min elapsed" on one line; `light-26`: "Time: 0 min · …". |
+| 8 | PARTLY | Flag is now on the first screen, in the bottom bar between Previous and Skip. The bar is still 152 px (19 % of the viewport): hint + confidence row + nav row. |
+| 9 | FIXED | `light-24`, `dark-24/25`: unanswered cells are dashed and unfilled, legend names all three states, flag glyph is larger, button reads "Back". The legend still takes two lines but "⚑ flagged" no longer breaks. |
+| 10 | FIXED | `light-25`, `light-34`, `dark-25`, `dark-34`: button changes to filled red "Finish with 2 unanswered" / "Yes, delete everything" with Back / Cancel beside it; 600 ms guard is in the code (lines 410, 480). Button text is 6.9:1 light, 7.4:1 dark. The label wraps to two lines (74 px button); acceptable. |
+| 11 | FIXED | `light-01`, `light-15`, `dark-01`: Daily review row under the course bar ("Opens after your first module" / "Nothing due today · practise 10 anyway"), next module outlined and marked "Next", Final exam / Rulebook / Progress as secondary tiles below the list. (See new problem N2 for the disabled row.) |
+| 12 | FIXED | `light-06`: struck-through text measures 5.7:1 (#56626A on #F6F5F1); `dark-06` 8.2:1. |
+| 13 | FIXED | `light-02/03/12/19`, `dark-03/12`: all card types fit above the bottom bar; card text is 16/24 px with 16 px padding. Re-teach card drops the trigger words; it still lists every exception of the rule and has no "Show full rule" link, which is acceptable at this length. |
+| 14 | FIXED | `light-26/27`, `dark-27`: question grid is directly under the two tiles, headed "Review the 31 wrong answers — tap a number"; rule list follows. |
+| 15 | FIXED | `light-18`: "A. Review…" and "D. Meet…" on separate lines. |
+| 16 | PARTLY | Hint is "N of 5 steps shown" and the button is always "Show step N" (`light-04/05`). Option D still has no label after the reveal (`light-06`, `dark-06`), and worked-example options still look like answerable options (same border and badge as a real question). |
+| 17 | PARTLY | Last step shows "last step" (`light-14`). `light-02` still shows "~8 min left" above "Module 0 · 10 min"; `light-19` shows "~18 min left" for a module listed as 17 min. The two figures still come from different sources (`m.minutes` vs `minsLeft()` weights). |
+| 18 | FIXED | `light-07/16/17`: "Module 1 · Question 7 of 12 · ~7 min left". |
+| 19 | FIXED | `light-21`: "Another 10", "wrong while "Sure" (overconfidence)"; `light-20`: "Question 1 of 10 · ~10 min left". |
+| 20 | PARTLY | Dark 0 % track is now visible (#39434A on #1E2428, `dark-31`, `dark-27`); both headings say "weakest first"; caption is 9 px under the bar. Spacing is still lopsided: 30 px between caption and divider against 16 px below the divider (`light-31`), because `.card > * + *` adds 12 px margin on top of the row padding. Fix: `.card > .rrow + .rrow { margin-top: 0; }`. |
+| 21 | FIXED | `light-31`, `dark-31`: "0 of 4 correct" is muted; only "overconfident on N" is ochre. |
+| 22 | FIXED | `light-14`: "✓ Read in the cards" with a check in the score column; headline "3 of 4 questions correct". |
+| 23 | PARTLY | "Rules tested" with a divider between rules is in place. The label still reads "Why each option — tap to open" above a card that is already open (`light-11`, `dark-11`). Fix: label "Why each option". |
+| 24 | FIXED | `light-15`: three tiles in one row, all top-aligned, short captions. (See N3.) |
+| 25 | FIXED | `light-26`, `light-14`, `light-21`: same kicker-to-H1 gap on all three. |
+| 26 | FIXED | Version line removed from Home (`light-15`). Settings shows "Version 0.1.0 (build dev)" only in local builds: `scripts/build.mjs` takes the build number from `GITHUB_RUN_NUMBER`, so the CI release build replaces "dev". |
+
+### New problems
+
+- **N1 — LOW — Progress bar can show more than the real position.** `light-19`: Card 1 of 4 in Module 1 with the bar at about 89 % and "~18 min left". Cause: `r.pm = Math.max(r.pm, …)` (`app.js` line 222) never goes down, also when the learner steps back with "Back" on cards. Fix: keep the maximum only when the sequence grows (remediation); in the `prev` handler set `r.pm = pct(r.i, r.seq.length)`.
+- **N2 — LOW — Disabled Daily review row fails contrast on first run.** `light-01`: title 4.4:1, subtitle "Opens after your first module" 2.7:1; `dark-01`: subtitle 3.5:1. The subtitle is the explanation the learner must read. Cause: `.mod[disabled] { opacity: .6 }`. Fix: remove the opacity; use `color: var(--muted)` for the title and the icon, keep the subtitle at `var(--muted)`, and mark the state with `background: transparent; border-style: dashed`.
+- **N3 — LOW — "40 questions" wraps inside the Final exam tile.** `light-15`: "40 / questions" on two lines next to one-line "25 rules" and "4 answers". Fix: `.tile span { white-space: nowrap; }` with the caption "40 items", or `font-size: .75rem`.
+
+No clipped or overlapping text, nothing hidden behind the bottom bar at the end of a page (`fitBar()` sizes the padding), and no broken dark-mode screen was found.
+
+## Developer response to the follow-up check
+
+Applied after the follow-up check (screenshots in `design/screenshots/` were regenerated afterwards):
+
+- 3 and 8 — the "Select an answer" line is now hidden until an option is chosen, which shortens the bottom bar on every question and in the exam. Still open: on questions with a hint box or a scenario card, only the first two options are visible without scrolling. The hint box is kept open on purpose (it is the "faded worked example" support from the brief) and scenario text cannot be shortened.
+- 16 — worked-example options now have dashed borders so they do not look tappable. Not done: a "correct action, but not first" label on the remaining option (it would need new content per example).
+- 17 — the objectives screen no longer shows a second time figure. Still open: the Home list shows the planned module length and the top bar shows a live estimate, so the two can differ by a minute.
+- 20 — spacing between rule rows corrected.
+- 23 — label is now "Why each option".
+- N1 — going back a card resets the progress bar to the real position.
+- N2 — the unavailable Daily review row uses muted text on a dashed outline instead of reduced opacity.
+- N3 — tile captions no longer wrap.
