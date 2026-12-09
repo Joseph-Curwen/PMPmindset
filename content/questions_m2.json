@@ -167,14 +167,14 @@
   "pmbok8": "CHECK",
   "difficulty": 1,
   "pair": "P-m2-2",
-  "trap": "Each explanation comes with an obvious remedy, and choosing one feels decisive. With three explanations on the table, a remedy chosen now is a guess."
+  "trap": "Each explanation comes with an obvious remedy, and choosing one feels decisive. With the team giving different explanations, a remedy chosen now is a guess."
  },
  {
   "id": "m2-q05",
   "pool": "module",
   "module": "m2",
   "type": "single",
-  "stem": "A team delivers increments of a billing system to the finance department every two weeks; the finance systems manager is the product owner. The head of finance operations tells the project manager that the latest increment put wrong tax codes on some draft invoices, and insists that it be rolled back today. Nobody on the team has looked at the drafts yet. They are not sent to customers until the end of the week. What should the project manager do first?",
+  "stem": "A team delivers increments of a billing system to the finance department every two weeks; the finance systems manager is the product owner. The head of finance operations tells the project manager that the latest increment put wrong tax codes on some draft invoices, and insists that it be rolled back today. Nobody on the team has looked at the drafts yet. The drafts are not sent to customers until the end of the week. What should the project manager do first?",
   "options": [
    {
     "text": "Review the affected drafts with the team and the head of finance operations.",
@@ -323,8 +323,8 @@
    "R24"
   ],
   "approach": "agile",
-  "domain": "Process",
-  "task": 7,
+  "domain": "Business Environment",
+  "task": 2,
   "pmbok8": "CHECK",
   "difficulty": 3,
   "pair": null,

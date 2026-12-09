@@ -164,7 +164,7 @@
   "difficulty": 1,
   "pair": null,
   "exception": "Immediate danger to people: make it safe first and analyse afterwards.",
-  "trap": "The project is late and the foreman's offer sounds practical. Safety is not weighed against schedule, and stopping the affected work is the one stop PMI expects without analysis."
+  "trap": "The project is late and the foreman's offer sounds practical. Safety is not weighed against schedule: where people are in immediate danger, the affected work stops first and the analysis follows."
  },
  {
   "id": "fx-05",
@@ -1095,7 +1095,7 @@
     "why": "Order follows value and is the product owner's decision; postponing the stories avoids the gap without closing it."
    },
    {
-    "text": "Arrange for her to pair with colleagues on mapping work before she leaves.",
+    "text": "Have her pair with colleagues on mapping work until she leaves.",
     "correct": true,
     "why": "Working together on real stories moves the knowledge to colleagues while she is still there."
    },
@@ -1331,7 +1331,7 @@
   "pool": "final",
   "module": "final",
   "type": "single",
-  "stem": "A university is fitting out a research laboratory under a predictive plan funded by a fixed grant; no further funds can be obtained. Schedule analysis shows that the critical path is two weeks behind. The team confirms that bench installation and services testing, planned in sequence, could partly overlap, and that a second installation crew could be hired. What should the project manager do?",
+  "stem": "A university is fitting out a research laboratory under a predictive plan funded by a fixed grant; no further funds can be obtained. Schedule analysis shows that the critical path is two weeks behind. The team confirms that bench installation and services testing, two critical activities planned in sequence, could partly overlap, and that a second installation crew could be hired. What should the project manager do?",
   "options": [
    {
     "text": "Hire the second installation crew to shorten the critical activities.",
@@ -1449,7 +1449,7 @@
   "pmbok8": "CHECK",
   "difficulty": 2,
   "pair": null,
-  "trap": "Technically the application is finished and accepted, so adoption looks like operations' problem. Value comes from use, and the rulebook puts the people side of change inside the project."
+  "trap": "Technically the application has been delivered, so adoption looks like operations' problem. Value comes from use, and the people side of the change is part of the project's work."
  },
  {
   "id": "fx-36",
@@ -1548,7 +1548,7 @@
    {
     "text": "Ask the team to estimate from its experience of other project types.",
     "correct": false,
-    "why": "The team says it lacks this experience; guessing ignores actual durations the company already holds."
+    "why": "Nobody on the team has built one; guessing ignores actual durations the company already holds."
    },
    {
     "text": "Add a general time allowance to each activity to cover the unknowns.",

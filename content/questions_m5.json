@@ -510,27 +510,27 @@
   "pool": "module",
   "module": "m5",
   "type": "single",
-  "stem": "A rail operator is upgrading a signalling control room. Equipment installation follows a baselined schedule; the operator display software is developed in sprints from a backlog. The supplier of the equipment racks, which belong to the baselined installation, announces that delivery will be ten days late. The schedule has not yet been checked. Department heads ask for a revised opening date. What should the project manager do first?",
+  "stem": "A regional airport is introducing self-service bag drop. Installing the conveyor units follows a baselined schedule; the passenger kiosk software is developed in sprints from a backlog. The firm calibrating the conveyor scales, a task in the baselined installation, reports that it will finish three weeks later than planned. Nobody has yet examined how this task relates to the rest of the schedule. The airlines ask for a new go-live date. What should the project manager do first?",
   "options": [
    {
-    "text": "Give the department heads an opening date that is ten days later.",
+    "text": "Tell the airlines that go-live will move back by three weeks.",
     "correct": false,
-    "why": "A ten-day late delivery is not yet a ten-day late opening; that depends on float, which has not been checked."
+    "why": "A task that finishes three weeks late does not yet mean a go-live three weeks late; that depends on float, which nobody has checked."
    },
    {
-    "text": "Pay the supplier for express delivery to recover the ten days.",
+    "text": "Pay the calibration firm for a second crew to win back the time.",
     "correct": false,
-    "why": "Buying time before knowing whether the delay matters may spend money on an activity that has float."
+    "why": "Buying time before knowing whether the delay matters may spend money on a task that has float."
    },
    {
-    "text": "Check whether rack installation has float or is on the critical path.",
+    "text": "Check how much float the calibration task has in the schedule.",
     "correct": true,
-    "why": "The delay touches the baselined schedule, so its effect on the critical path is analysed before any recovery or new date."
+    "why": "The delay sits in the baselined installation, so its effect on the critical path is analysed before any recovery or new date."
    },
    {
-    "text": "Ask the product owner to reorder the backlog to absorb the delay.",
+    "text": "Ask the product owner to move kiosk features to a later sprint.",
     "correct": false,
-    "why": "The racks belong to the baselined installation; the software backlog does not govern that component."
+    "why": "The calibration belongs to the baselined installation; reordering the software backlog does not change that schedule."
    }
   ],
   "rules": [
@@ -543,7 +543,7 @@
   "pmbok8": "CHECK",
   "difficulty": 2,
   "pair": null,
-  "trap": "When people ask for a date, managers want to give one, so adding ten days seems honest. A delay on an activity with float may not move the end date at all."
+  "trap": "When people ask for a date, managers want to give one, so adding three weeks seems honest. A delay on a task with float may not move the go-live date at all."
  },
  {
   "id": "m5-q14",

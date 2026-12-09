@@ -59,7 +59,7 @@
    {
     "text": "Appoint the replacement contractor and report the overrun at the next review.",
     "correct": false,
-    "why": "This commits money beyond the approved budget, a decision the stem gives to the sponsor."
+    "why": "This commits money beyond the contingency reserve; releasing management reserve is the sponsor's decision."
    },
    {
     "text": "Ask the team to analyse the replacement options in more detail.",
@@ -395,7 +395,7 @@
    {
     "text": "Engage the second crew and report the extra cost at month end.",
     "correct": false,
-    "why": "The technique fits the fixed date, but committing funds beyond the budget is not the project manager's decision."
+    "why": "The technique fits the fixed date, but committing funds beyond the contingency reserve is not the project manager's decision."
    },
    {
     "text": "Tell the retailer that the commissioning date can no longer be met.",
@@ -503,7 +503,7 @@
   "pmbok8": "CHECK",
   "difficulty": 1,
   "pair": null,
-  "trap": "Each of the fixes is something an experienced manager has seen work elsewhere, so picking one feels efficient. With three different explanations on the table, any fix is a guess."
+  "trap": "Each of the fixes is something an experienced manager has seen work elsewhere, so picking one feels efficient. With different explanations on the table, any fix chosen now is a guess."
  },
  {
   "id": "m3-q13",

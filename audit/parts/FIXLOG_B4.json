@@ -1,0 +1,74 @@
+[
+ {
+  "id": "m8-worked-1",
+  "changed": [
+   "steps[Approach].text"
+  ],
+  "note": "Removed 'permit, sponsor' as predictive signals; now '**Baselined** schedule: predictive.' (auditor wording)."
+ },
+ {
+  "id": "m8-q07",
+  "changed": [
+   "options[3].text"
+  ],
+  "note": "Keyed option now names the plant contractor (established in the case) instead of an unestablished designer."
+ },
+ {
+  "id": "m8-q11",
+  "changed": [
+   "options[3].text"
+  ],
+  "note": "Distractor now states what the sister confirms: 'that she has no part in the bid'."
+ },
+ {
+  "id": "rv-a-05",
+  "changed": [
+   "stem",
+   "options[0].text",
+   "options[1].text",
+   "options[2].text",
+   "options[2].why",
+   "options[3].text",
+   "options[3].why"
+  ],
+  "note": "De-duplicated from m8-q11: new scenario (hospital trust infusion-pump tender, spouse holds 8% of a tenderer's shares, three evaluators, four tenders); distractor 3 replaced by 'ask the spouse to sell the shares'; key stays in position 2, same rules and tags."
+ },
+ {
+  "id": "rv-a-12",
+  "changed": [
+   "domain",
+   "task"
+  ],
+  "note": "Retagged from People 6 to Business Environment 3 (manage and control changes)."
+ },
+ {
+  "id": "rv-a-15",
+  "changed": [
+   "stem",
+   "options[0].text",
+   "options[1].text",
+   "options[1].why",
+   "options[2].text",
+   "options[3].text",
+   "options[3].why"
+  ],
+  "note": "De-duplicated from m8-q14: risk is now groundwater flooding the trench with dewatering pumps; stem states the hire cost is within the amount set aside; distractors 2 and 4 replaced (halt until risk review; log and monitor) so the set differs from m8-q14. Kept the telecom fibre setting because the item is the contrasting pair of rv-a-16 (P-rv-a-2), which must stay near-identical; m8-q14 is a port dredging scenario, so the industries already differ. Key stays in position 3."
+ },
+ {
+  "id": "rv-a-16",
+  "changed": [
+   "stem",
+   "options[2].why",
+   "options[3].why",
+   "exception"
+  ],
+  "note": "Stem now speaks of funds remaining in the cost baseline and a management reserve released by the sponsor, so the keyed 'management reserve' is established; explanations aligned with the Lexicon (auditor wording)."
+ },
+ {
+  "id": "rv-a-22",
+  "changed": [
+   "stem"
+  ],
+  "note": "Stem now states that the second fix and joinery follow window installation on the critical path and that overlapping them recovers the four days."
+ }
+]

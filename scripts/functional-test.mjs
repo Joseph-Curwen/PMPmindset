@@ -76,7 +76,7 @@ await page.waitForTimeout(80);
 await page.locator('.bar button:has-text("Finish exam")').click(); await page.waitForTimeout(80);
 const fin = (await S()).finalDone; assert(fin && fin.ok === 32, `final score ${fin && fin.ok}, expected 32`);
 assert(await page.locator('text=Accuracy by rule').count() === 1, 'no per-rule review');
-await page.locator('.gq').first().click(); assert(await page.locator('.verdict').count() === 1, 'final question review missing');
+await page.locator('.gq').first().click(); await page.waitForTimeout(120); assert(await page.locator('.verdict').count() === 1, 'final question review missing');
 // rulebook: all rules, links to modules
 await page.goto(U + '#rulebook'); const nr = await page.locator('details.rule').count(); const rules = await page.evaluate(() => window.__app.RULES.length); assert(nr === rules && nr === 25, `rulebook shows ${nr} rules`);
 await page.locator('details.rule summary').first().click(); await page.locator('details.rule .btn').first().click(); assert(page.url().includes('#module/'), 'rule does not link to module');

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "m6-q07",
+  "changed": [
+   "trap"
+  ],
+  "note": "Softened overstated second sentence of trap to auditor's wording."
+ },
+ {
+  "id": "m7-card-2",
+  "changed": [
+   "list[3]"
+  ],
+  "note": "Free card 'Has it happened?': 'Unforeseen cost' replaced by 'Unforeseen work within scope' for management reserve (Lexicon)."
+ },
+ {
+  "id": "m7-q02",
+  "changed": [
+   "stem"
+  ],
+  "note": "Valves now 'ready to ship this week' so re-assessing is not defensible and the trap matches the stem."
+ },
+ {
+  "id": "m7-q09",
+  "changed": [
+   "case.text"
+  ],
+  "note": "Case text: 'monthly phase-gate reporting' replaced by 'phase gates and monthly status reports' (identical on q09 and q10)."
+ },
+ {
+  "id": "m7-q10",
+  "changed": [
+   "case.text"
+  ],
+  "note": "Same case-text correction as m7-q09, kept identical."
+ },
+ {
+  "id": "m7-q12",
+  "changed": [
+   "stem",
+   "exception"
+  ],
+  "note": "Stem now states nobody has raised it with the developer; exception reworded to match R10 (private first conversation)."
+ },
+ {
+  "id": "m7-q13",
+  "changed": [
+   "trap"
+  ],
+  "note": "Trap second sentence reworded so it no longer echoes m6-q04."
+ }
+]

@@ -279,7 +279,7 @@
     "why": "Nothing requires the work to stop, and the consultation could take a long time."
    },
    {
-    "text": "Record the draft rule as a risk and analyse it with the plant's designer.",
+    "text": "Record the draft rule as a risk and analyse it with the plant contractor.",
     "correct": true,
     "why": "A regulation that may come is an uncertain future event: it is registered and analysed so that a response can be planned."
    }
@@ -455,7 +455,7 @@
     "why": "This penalises a bidder for the project manager's own conflict and is not the project manager's decision to take alone."
    },
    {
-    "text": "Obtain the sister's written confirmation and keep it on the bid file.",
+    "text": "Obtain the sister's written confirmation that she has no part in the bid.",
     "correct": false,
     "why": "This handles the conflict privately; the stakeholders still have not been told and the project manager still decides."
    }

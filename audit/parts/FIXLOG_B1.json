@@ -1,0 +1,45 @@
+[
+ {
+  "id": "m2-q04",
+  "changed": [
+   "trap"
+  ],
+  "note": "Trap no longer says 'three explanations'; now 'the team giving different explanations', matching the stem."
+ },
+ {
+  "id": "m2-q05",
+  "changed": [
+   "stem"
+  ],
+  "note": "Ambiguous 'They' replaced with 'The drafts'."
+ },
+ {
+  "id": "m2-q08",
+  "changed": [
+   "domain",
+   "task"
+  ],
+  "note": "Retagged from Process 7 to Business Environment 2 (compliance breach)."
+ },
+ {
+  "id": "m3-q02",
+  "changed": [
+   "options[0].why"
+  ],
+  "note": "'beyond the approved budget' replaced with 'beyond the contingency reserve; releasing management reserve is the sponsor's decision'."
+ },
+ {
+  "id": "m3-q10",
+  "changed": [
+   "options[1].why"
+  ],
+  "note": "'beyond the budget' replaced with 'beyond the contingency reserve'."
+ },
+ {
+  "id": "m3-q12",
+  "changed": [
+   "trap"
+  ],
+  "note": "Trap no longer says 'three different explanations'. Scenario left as is: audit says no change required for the near-duplicate of m2-q04 if kept as interleaved R05 practice."
+ }
+]

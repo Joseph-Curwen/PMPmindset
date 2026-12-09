@@ -1,0 +1,55 @@
+[
+ {
+  "id": "m4-card-5",
+  "changed": [
+   "title",
+   "body"
+  ],
+  "note": "Conflict ladder card: replaced 'Climb one rung at a time / Do not skip one' with auditor's wording allowing a direct jump to the last rung in a safety or legal emergency."
+ },
+ {
+  "id": "m4-q01",
+  "changed": [
+   "task"
+  ],
+  "note": "ECO tag changed from People 3 to People 2 (ground rule violation), matching its pair m4-q03."
+ },
+ {
+  "id": "m4-q03",
+  "changed": [
+   "trap"
+  ],
+  "note": "Trap corrected: 'coach a fifth time' -> 'coach a fourth time' (coaching happened three times)."
+ },
+ {
+  "id": "m4-q08",
+  "changed": [
+   "stem"
+  ],
+  "note": "Stem now states that nobody from the project has followed up the request with the unit, so the sponsor option's 'why' rests on a stated fact."
+ },
+ {
+  "id": "m4-q14",
+  "changed": [
+   "domain",
+   "task"
+  ],
+  "note": "ECO tag changed from People 6 to Business Environment 3 (change request against a baseline with a CCB)."
+ },
+ {
+  "id": "m5-q13",
+  "changed": [
+   "stem",
+   "options[0].text",
+   "options[0].why",
+   "options[1].text",
+   "options[1].why",
+   "options[2].text",
+   "options[2].why",
+   "options[3].text",
+   "options[3].why",
+   "trap"
+  ],
+  "note": "Rewritten as a different scenario (airport bag drop, calibration task three weeks late, second-crew and backlog distractors) to remove the near-duplicate of m4-q12; same rules, tags, key position (C) and hybrid point. Goes further than the auditor's minimal wording, as instructed."
+ }
+]

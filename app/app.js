@@ -99,8 +99,11 @@
         ${progress == null ? '' : `<div class="pbar" role="progressbar" aria-valuenow="${progress}" aria-valuemin="0" aria-valuemax="100"><i style="width:${progress}%"></i></div>`}</div>
        <main class="content${noBar ? ' no-bar' : ''}">${body}</main>
        ${bar ? `<div class="bar"><div class="bar-in">${bar}</div></div>` : ''}`;
+    fitBar();
     window.scrollTo(0, 0);
   }
+  // keep the last content clear of the fixed bottom bar, whatever its height
+  function fitBar() { const b = $('.bar'), c = $('.content'); if (b && c) c.style.paddingBottom = (b.offsetHeight + 24) + 'px'; }
   function chipsFor(q, extra) {
     const out = [];
     if (extra) out.push(`<span class="chip accent">${esc(extra)}</span>`);

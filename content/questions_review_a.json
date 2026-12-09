@@ -167,27 +167,27 @@
   "pool": "review",
   "module": "review",
   "type": "single",
-  "stem": "A port authority is procuring crane control systems under a procurement management plan, with baselined scope and budget. The project manager sits on the bid evaluation panel. When the bids are opened, the project manager sees that the sales director of one bidder is their brother-in-law. Scoring starts tomorrow. What should the project manager do?",
+  "stem": "A hospital trust is replacing its infusion pumps under a procurement management plan, with baselined scope and budget. The project manager is one of three evaluators who will score the four tenders. When the tenders are opened, the project manager sees that one tenderer is a company in which the project manager's spouse holds 8% of the shares. Scoring starts tomorrow. What should the project manager do?",
   "options": [
    {
-    "text": "Assess whether the relationship could influence the scores before deciding.",
+    "text": "Assess whether the shareholding could influence the scores before deciding.",
     "correct": false,
     "why": "A conflict of interest, real or apparent, is disclosed; the person concerned is not the one to judge whether it matters."
    },
    {
-    "text": "Disclose the relationship immediately and withdraw from the evaluation.",
+    "text": "Disclose the shareholding immediately and withdraw from the evaluation.",
     "correct": true,
     "why": "Disclosing a conflict of interest and stepping back from the decision is mandatory, so the absolute wording is justified here."
    },
    {
-    "text": "Continue scoring carefully and ask a colleague to check the results.",
+    "text": "Ask the spouse to sell the shares before the scoring session begins.",
     "correct": false,
-    "why": "This is quietly 'staying objective'; the relationship remains undisclosed and the project manager still takes part in the decision."
+    "why": "Selling the shares handles the matter privately: the interest existed when the tenders were opened, and those relying on the evaluation have not been told."
    },
    {
-    "text": "Abstain from scoring that one bid and evaluate the remaining bidders.",
+    "text": "Abstain from scoring that one tender and evaluate the other three.",
     "correct": false,
-    "why": "Scoring the competitors still affects the related bidder's ranking, and nothing has been disclosed."
+    "why": "Scoring the competitors still affects that tenderer's ranking, and nothing has been disclosed."
    }
   ],
   "rules": [
@@ -480,8 +480,8 @@
    "R04"
   ],
   "approach": "predictive",
-  "domain": "People",
-  "task": 6,
+  "domain": "Business Environment",
+  "task": 3,
   "pmbok8": "CHECK",
   "difficulty": 1,
   "pair": null,
@@ -574,27 +574,27 @@
   "pool": "review",
   "module": "review",
   "type": "single",
-  "stem": "A telecom operator is laying fibre under a baselined plan. The risk register lists the risk of hitting rock in the trench, with an approved response, a rock-cutting crew, funded from the contingency reserve that the project manager is authorised to use. This morning the crew hit rock on one street. The site supervisor suggests asking the sponsor to approve the extra cost. What should the project manager do?",
+  "stem": "A telecom operator is laying fibre under a baselined plan. The risk register lists the risk of groundwater flooding the trench, with an approved response, hiring dewatering pumps, funded from the contingency reserve that the project manager is authorised to use. This morning the trench flooded on one street; two weeks of pump hire costs less than the amount set aside for this risk. The site supervisor suggests asking the sponsor to approve the extra cost. What should the project manager do?",
   "options": [
    {
-    "text": "Ask the sponsor to approve the cost of the rock-cutting crew.",
+    "text": "Ask the sponsor to approve the cost of the dewatering pumps.",
     "correct": false,
     "why": "The response and its funding are already approved and within the project manager's authority; this hands the job upward."
    },
    {
-    "text": "Request management reserve to pay for the rock-cutting crew.",
+    "text": "Halt trenching on that street until the next risk review.",
     "correct": false,
-    "why": "Management reserve is for unidentified risks; this risk was identified and has contingency reserve."
+    "why": "An approved, funded response already covers this event; waiting for a review delays the work without adding a decision."
    },
    {
-    "text": "Engage the rock-cutting crew using the contingency reserve.",
+    "text": "Hire the dewatering pumps using the contingency reserve.",
     "correct": true,
     "why": "An identified risk has occurred, and its approved response and reserve lie within the project manager's authority: execute it."
    },
    {
-    "text": "Analyse the trench risk again with the team before spending.",
+    "text": "Log the flooding as an issue and monitor the water level.",
     "correct": false,
-    "why": "The risk was analysed when the response was approved; analysing again delays an agreed action."
+    "why": "Recording the issue is right but not enough: the approved response is there to be carried out, and monitoring leaves the trench flooded."
    }
   ],
   "rules": [
@@ -614,7 +614,7 @@
   "pool": "review",
   "module": "review",
   "type": "single",
-  "stem": "A telecom operator is laying fibre under a baselined plan. This morning the crew found an unrecorded disused sewer across one street; the risk was never identified, so no response or contingency exists. The project manager and the team have analysed the options: the cheapest diversion costs more than the remaining budget, and the charter says funds beyond the budget are approved by the sponsor. What should the project manager do next?",
+  "stem": "A telecom operator is laying fibre under a baselined plan. This morning the crew found an unrecorded disused sewer across one street; the risk was never identified, so no response or contingency exists. The project manager and the team have analysed the options: the cheapest diversion costs more than the funds remaining in the cost baseline, and the charter says the management reserve is released by the sponsor. What should the project manager do next?",
   "options": [
    {
     "text": "Pay for the diversion from the contingency held for other risks.",
@@ -629,12 +629,12 @@
    {
     "text": "Start the diversion now and report the overrun at month end.",
     "correct": false,
-    "why": "It commits funds beyond the approved budget without the authority the charter requires."
+    "why": "It commits funds beyond the baseline without the authority the charter requires."
    },
    {
     "text": "Request management reserve from the sponsor, with the analysis.",
     "correct": true,
-    "why": "Funds beyond the approved budget are the sponsor's decision; the project manager brings the analysis and a request."
+    "why": "Unforeseen in-scope work is what management reserve is for, and releasing it is the sponsor's decision; the project manager brings the analysis and a request."
    }
   ],
   "rules": [
@@ -647,7 +647,7 @@
   "pmbok8": "CHECK",
   "difficulty": 3,
   "pair": "P-rv-a-2",
-  "exception": "Funds beyond the approved budget or from management reserve are the sponsor's decision: escalate with analysis and a recommendation.",
+  "exception": "Management reserve sits outside the baseline and is released by the sponsor: escalate with analysis and a recommendation.",
   "trap": "'Never run to the sponsor' is a useful warning against handing over your own work. Here the decision belongs to the sponsor, and solving it alone would exceed the project manager's authority."
  },
  {
@@ -864,7 +864,7 @@
   "pool": "review",
   "module": "review",
   "type": "single",
-  "stem": "A school extension is being built under a baselined schedule. The budget is fixed and no reserve remains. Delivery of the window frames will be four days late. The scheduler confirms that window installation is on the critical path, and that the electrical second fix and the joinery, planned in sequence, could be done in parallel. The site manager proposes paying overtime to recover the four days. What should the project manager do?",
+  "stem": "A school extension is being built under a baselined schedule. The budget is fixed and no reserve remains. Delivery of the window frames will be four days late. The scheduler confirms that window installation is on the critical path, and that the electrical second fix and the joinery, which follow it on the critical path in sequence, could be done in parallel to recover the four days. The site manager proposes paying overtime to recover the four days. What should the project manager do?",
   "options": [
    {
     "text": "Fast-track by overlapping the second fix and the joinery.",

@@ -54,7 +54,7 @@
   "pool": "module",
   "module": "m7",
   "type": "single",
-  "stem": "A water utility is replacing the control system of a pumping station under a baselined schedule. The risk register lists a strike at the port used for the imported control valves, with an approved response: ship the valves by air, funded from the contingency reserve. The dock workers have now gone on strike and the port is closed. The valves are due to ship in two weeks. What should the project manager do?",
+  "stem": "A water utility is replacing the control system of a pumping station under a baselined schedule. The risk register lists a strike at the port used for the imported control valves, with an approved response: ship the valves by air, funded from the contingency reserve. The dock workers have now gone on strike and the port is closed. The valves are ready to ship this week. What should the project manager do?",
   "options": [
    {
     "text": "Analyse the probability and impact of the strike with the team before taking action.",
@@ -344,7 +344,7 @@
   "type": "single",
   "case": {
    "id": "C-m7",
-   "text": "A city council is building a waste-transfer station under a baselined plan with monthly phase-gate reporting. Construction is 40% complete. After a reorganisation, the council has appointed a director of environmental services, a post that did not exist when the project was planned. The station will be handed over to her department. She has had no contact with the project so far."
+   "text": "A city council is building a waste-transfer station under a baselined plan with phase gates and monthly status reports. Construction is 40% complete. After a reorganisation, the council has appointed a director of environmental services, a post that did not exist when the project was planned. The station will be handed over to her department. She has had no contact with the project so far."
   },
   "stem": "What should the project manager do first?",
   "options": [
@@ -388,7 +388,7 @@
   "type": "single",
   "case": {
    "id": "C-m7",
-   "text": "A city council is building a waste-transfer station under a baselined plan with monthly phase-gate reporting. Construction is 40% complete. After a reorganisation, the council has appointed a director of environmental services, a post that did not exist when the project was planned. The station will be handed over to her department. She has had no contact with the project so far."
+   "text": "A city council is building a waste-transfer station under a baselined plan with phase gates and monthly status reports. Construction is 40% complete. After a reorganisation, the council has appointed a director of environmental services, a post that did not exist when the project was planned. The station will be handed over to her department. She has had no contact with the project so far."
   },
   "stem": "Three months later the director receives the 30-page monthly status report. She tells the project manager that she has not read the last two and was surprised by a decision on the odour-control system that they described. What should the project manager do?",
   "options": [
@@ -470,7 +470,7 @@
   "pool": "module",
   "module": "m7",
   "type": "single",
-  "stem": "A retail bank's agile team agreed in its team charter that every code change is reviewed by a colleague within one working day. During the last two sprints one developer has merged changes without review. Two colleagues have complained to the team lead that the agreement is being ignored, and tension in the team is growing. What should the team lead do first?",
+  "stem": "A retail bank's agile team agreed in its team charter that every code change is reviewed by a colleague within one working day. During the last two sprints one developer has merged changes without review. Two colleagues have complained to the team lead that the agreement is being ignored, and tension in the team is growing. Nobody has yet raised it with the developer. What should the team lead do first?",
   "options": [
    {
     "text": "Discuss the charter's review agreement with the developer in private.",
@@ -503,7 +503,7 @@
   "pmbok8": "CHECK",
   "difficulty": 2,
   "pair": null,
-  "exception": "A ground-rule breach is handled by referring to the team charter the team agreed; repeated breaches are addressed privately first.",
+  "exception": "A ground-rule breach is handled by referring to the team charter the team agreed, privately with the person when it has not yet been raised with them.",
   "trap": "A reminder to everyone feels tactful because nobody is singled out. Everyone knows whom it is aimed at, and the person concerned has still not been asked."
  },
  {
@@ -544,7 +544,7 @@
   "pmbok8": "CHECK",
   "difficulty": 2,
   "pair": null,
-  "trap": "In engineering the habit is to settle the requirements before building, so one more workshop feels diligent. People who cannot describe what they need can usually tell you what is wrong with what they are shown."
+  "trap": "In engineering the habit is to settle the requirements before building, so one more workshop feels diligent. Two workshops have already shown that talking will not settle it; a working flow on site gives the technicians something to compare their views against."
  },
  {
   "id": "m7-q14",

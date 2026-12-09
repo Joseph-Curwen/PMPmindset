@@ -33,7 +33,7 @@
   ],
   "approach": "agile",
   "domain": "People",
-  "task": 3,
+  "task": 2,
   "pmbok8": "CHECK",
   "difficulty": 1,
   "pair": "P-m4-1",
@@ -129,7 +129,7 @@
   "difficulty": 3,
   "pair": "P-m4-1",
   "exception": "Coaching comes first, but repeated ground-rule violations are addressed through the organisation's process.",
-  "trap": "Having learned that a servant leader coaches, it is tempting to coach a fifth time. Supporting the team includes protecting the agreement the others keep."
+  "trap": "Having learned that a servant leader coaches, it is tempting to coach a fourth time. Supporting the team includes protecting the agreement the others keep."
  },
  {
   "id": "m4-q04",
@@ -305,7 +305,7 @@
    "id": "C-m4",
    "text": "A water utility is upgrading the control systems of twelve pumping stations. Site installation follows a baselined schedule. The monitoring software is developed by a seven-person team in two-week iterations, with the operations manager as product owner. The team formed two months ago and most members have only worked on predictive projects."
   },
-  "stem": "The team cannot test its software against the station equipment because the IT security unit has not opened network access; the request was filed two weeks ago, and only that unit can grant it. A developer proposes using an unapproved connection through a personal mobile hotspot in the meantime. What should the project manager do?",
+  "stem": "The team cannot test its software against the station equipment because the IT security unit has not opened network access; the request was filed two weeks ago, nobody from the project has followed it up with the unit since, and only that unit can grant it. A developer proposes using an unapproved connection through a personal mobile hotspot in the meantime. What should the project manager do?",
   "options": [
    {
     "text": "Allow the hotspot connection until the formal access is granted.",
@@ -583,8 +583,8 @@
    "R13"
   ],
   "approach": "predictive",
-  "domain": "People",
-  "task": 6,
+  "domain": "Business Environment",
+  "task": 3,
   "pmbok8": "CHECK",
   "difficulty": 2,
   "pair": null,

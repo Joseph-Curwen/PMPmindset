@@ -76,7 +76,7 @@ for (const theme of ['light', 'dark']) {
       if (k === 1) await tap('[data-act="flag"]');
       await tap(`[data-conf="${['sure', 'unsure', 'guess'][k % 3]}"]`);
     }
-    await page.goto('http://localhost:8123/#final/overview'); await shot('final-overview');
+    await page.goto("http://localhost:8123/#final/overview"); await page.waitForTimeout(150); await shot("final-overview");
     await tap(bar('Finish exam')); await shot('final-overview-confirm'); await tap(bar('Finish exam'));
     await shot('final-results'); await shot('final-results-full', true);
     await tap('.gq'); await shot('final-question-review');

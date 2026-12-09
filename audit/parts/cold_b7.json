@@ -1,0 +1,275 @@
+[
+ {
+  "id": "fx-04",
+  "answer": "BD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24/R08 safety exception: stop the affected work immediately and report under the safety procedure; schedule (C, A) is not traded against safety and E defers."
+ },
+ {
+  "id": "fx-27",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21 exception: a member leaving means arranging knowledge transfer before she goes (identify the unique knowledge, pair). B has the SM reprioritising against the PO (R16); D waits (R08)."
+ },
+ {
+  "id": "fx-33",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: analysis is already done and the budget is fixed with no further funds, so do not buy time (no crashing) - fast-track and manage the added risk. C accepts delay (R08), D repeats done analysis (R01/R04)."
+ },
+ {
+  "id": "fx-35",
+  "answer": "BE",
+  "confidence": "high",
+  "also": null,
+  "reason": "R25 exception: a deliverable not adopted delivers no value - plan communication, training and champions inside the project; R04/R05 understand the cause with the supervisors first. A is decree, C abandons value (R23), D guesses at a fix."
+ },
+ {
+  "id": "fx-38",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21: a similar past project is mentioned, so use its records and lessons learned with the team before an outside expert (A) or padding (C)."
+ },
+ {
+  "id": "m0-q02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16: agile requests go to the product backlog and the Product Owner orders them; A bypasses the PO, B is predictive governance, C is a reflex refusal (R06)."
+ },
+ {
+  "id": "m1-q03",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13 with R01/R04 exception: impact is already assessed and documented, so the next step is the change request to the CCB, before any work (C) or baseline edit (B)."
+ },
+ {
+  "id": "m1-q04",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12: forcing/directing is reserved for emergencies; the decision is a month away, so the PM should facilitate (A, C, D) and avoid imposing a choice."
+ },
+ {
+  "id": "m1-q06",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R16/R25 exception and R24: in agile an in-force regulatory requirement goes to the backlog for the Product Owner to order (it will rank high); no CCB is signalled (A), and stopping all work (B) is not needed as no immediate danger is stated."
+ },
+ {
+  "id": "m1-q11",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring problem with differing explanations - find the root cause with the team; the retrospective is the agile forum (R21). A, B, C fix symptoms on an assumed cause."
+ },
+ {
+  "id": "m2-q04",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: repeated failure with unknown cause - root cause analysis with the team at the retrospective before choosing a fix (A, B, D assume a cause)."
+ },
+ {
+  "id": "m2-q05",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04: a stakeholder claim nobody has checked - understand it first with the people involved; no immediate harm since drafts go out at week end. B obeys by reflex (R06), C is defensive, D acts before the problem is understood."
+ },
+ {
+  "id": "m2-q08",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04 exception / R08 / R24: an ongoing legal breach (data exposure) - make it safe first by stopping the exposure, analyse the cause afterwards. A and B come after containment; D defers."
+ },
+ {
+  "id": "m3-q02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07/R20: unidentified event, analysis done, cost exceeds contingency - management reserve is the sponsor's, so escalate with analysis and a recommendation. A exceeds authority, B re-analyses, C changes scope without control."
+ },
+ {
+  "id": "m3-q10",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07/R09: fast tracking is ruled out, date is fixed, crashing costs more than contingency and the sponsor controls management reserve - take the documented analysis and recommendation to the sponsor. B exceeds authority, C gives up (R08), D repeats done analysis."
+ },
+ {
+  "id": "m3-q12",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring defects with differing explanations - find the root cause with the team first; A, B, D are fixes chosen before the cause is known."
+ },
+ {
+  "id": "m4-q01",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10/R12: a first breach of the working agreement is handled in a private conversation to understand why; A is public blame, B punishes, D escalates prematurely."
+ },
+ {
+  "id": "m4-q03",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: repeated violations after coaching follow the organisation's performance process with the line manager. A repeats what has failed three times; B and C are not the team lead's call or process."
+ },
+ {
+  "id": "m4-q08",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception/R08: an impediment only another unit can remove means working with that unit proactively; the hotspot is an unapproved security breach (R24), B waits, D hands the PM's own job to the sponsor (R07) when no follow-up has been tried."
+ },
+ {
+  "id": "m4-q14",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06/R13: neither refuse (A) nor accept (B) by reflex; assess impact with the team first, then the change request (C) follows, since no assessment has been done (the joiner's remark is not an assessment)."
+ },
+ {
+  "id": "m5-q13",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: nobody has examined the task's relation to the schedule - check float/critical path before reacting; A and B act before analysis, D applies the wrong component's lever (R18)."
+ },
+ {
+  "id": "m6-q07",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R19: introduce agile step by step - assess readiness and train/coach before starting; the team is untrained so the 'already trained, just coach' exception (A) does not apply; C reverts to predictive planning, D switches back."
+ },
+ {
+  "id": "m7-q02",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R04 exception: an identified risk has occurred with an approved response funded from contingency - execute it and update the register and issue log; no re-analysis (A), CCB (C) or sponsor approval (D) needed."
+ },
+ {
+  "id": "m7-q09",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22 exception: a new stakeholder is first added to the register and analysed, then the engagement/communication plans are updated (B) and distribution set (A)."
+ },
+ {
+  "id": "m7-q10",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22/R14 exception: the plan was followed and still fails - tailor communication with the person affected, in conversation; A and C keep pushing the same unsuitable report, D adds unsuitable detail."
+ },
+ {
+  "id": "m7-q12",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10/R12: a ground-rule breach not yet raised with the person is handled first in a private conversation referring to the team charter; B is indirect/public, C and D escalate or punish before coaching."
+ },
+ {
+  "id": "m7-q13",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17: unclear, conflicting requirements with users available - deliver a small increment and get feedback; A and C delay, B builds everything on a guess."
+ },
+ {
+  "id": "m8-q07",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception/R20/R25: a regulation that may change is a risk - record and analyse it; A and C respond before analysis, B ignores it."
+ },
+ {
+  "id": "m8-q11",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception: a real or apparent conflict of interest is disclosed and the PM steps back from the decision - not quietly staying objective (B), nor penalising the bidder (C), nor seeking self-assurance (D)."
+ },
+ {
+  "id": "rv-a-05",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception: disclose the conflict of interest and step back from the decision; self-assessment (A), asking the spouse to sell (C) or partial abstention without disclosure (D) do not satisfy disclose-and-refrain."
+ },
+ {
+  "id": "rv-a-12",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06/R13: do not refuse (A) or accept (B) by reflex; assess the impact with the team first, then route through the CCB - not the sponsor (D), since a CCB decides changes."
+ },
+ {
+  "id": "rv-a-15",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20: identified risk occurred with an approved response and contingency the PM is authorised to use - execute it without further approval (A is handing own job upward, R07); B and D wait (R08)."
+ },
+ {
+  "id": "rv-a-16",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R07: unidentified event, analysis already done, cost beyond the baseline - management reserve is released by the sponsor, so request it with the analysis. A misuses contingency for other risks, B re-analyses, C exceeds authority."
+ },
+ {
+  "id": "rv-a-22",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: critical path impact is confirmed, budget is fixed with no reserve, so do not buy time (B) - fast-track. C contradicts the stated critical path; D simply accepts the delay (R08)."
+ },
+ {
+  "id": "rv-b-01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R13/R06: nobody has assessed the request yet, so assess impact with the team first, then submit the change request (A); C accepts and D refuses by reflex."
+ },
+ {
+  "id": "rv-b-13",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17 exception: where rework is very expensive (validated line, costly revalidation) incremental adjustment is limited - use a mock-up/prototype to get feedback before the design is final. A is the costly incremental route; B and C fix the layout without user understanding."
+ },
+ {
+  "id": "rv-b-15",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R18 exception/R13: a change in the agile part that touches the contractual baselined scope needs formal change control; impact is already assessed so the next step is the CCB request. A applies backlog governance to a contract, C does work before approval, D refuses by reflex."
+ },
+ {
+  "id": "rv-b-18",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R04 exception: identified risk has occurred with an agreed response costed in contingency - implement it; management reserve (B) is for unidentified events, C re-analyses, D is a workaround only needed when no response exists."
+ },
+ {
+  "id": "rv-b-29",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception: disclose the conflict of interest and step back from the decision; continuing to chair (D) or quietly staying objective (A) is not enough, and excluding the firm (C) is unfair to the bidder."
+ }
+]

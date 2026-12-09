@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fx-04",
+  "changed": [
+   "trap"
+  ],
+  "note": "Removed the unsupported claim about what PMI expects; trap now says the affected work stops first where people are in immediate danger."
+ },
+ {
+  "id": "fx-27",
+  "changed": [
+   "options[2].text"
+  ],
+  "note": "Shortened the keyed option (74 to 62 characters) so it is no longer the longest."
+ },
+ {
+  "id": "fx-33",
+  "changed": [
+   "stem"
+  ],
+  "note": "Stem now states that the two overlappable activities are critical, so fast tracking can recover the delay."
+ },
+ {
+  "id": "fx-35",
+  "changed": [
+   "trap"
+  ],
+  "note": "Trap now says 'delivered' (as the stem does) and no longer cites the rulebook."
+ },
+ {
+  "id": "fx-38",
+  "changed": [
+   "options[1].why"
+  ],
+  "note": "Why now matches the stem: nobody on the team has built one (the team does not 'say' anything)."
+ }
+]
