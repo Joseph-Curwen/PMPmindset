@@ -142,7 +142,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material refines.** The ECO's enablers repeatedly put 'identify/analyze/evaluate' before 'implement'. The instructors' claim that the assess option is right '100% of the time' is not PMI's; the exceptions above come from their own worked questions.
 
-**Taught in.** m2
+**Taught in.** Module 2: Assess before you act
 
 ### R05 — Find the root cause, not the symptom
 
@@ -162,7 +162,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material refines.** Root cause appears as an ECO enabler (People Task 1; People Task 2 'identify conflict sources'). The instructors' 'prevention over inspection' is long-standing teaching that was not found in the documents read: CHECK.
 
-**Taught in.** m2
+**Taught in.** Module 2: Assess before you act
 
 ### R06 — Don't refuse or accept a request by reflex
 
@@ -182,7 +182,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material refines.** T2's 'you never reject a change' is too strong: the PMI Lexicon says a change control board may approve, delay or **reject** changes. What PMI material supports is assessing every request through the agreed process.
 
-**Taught in.** m2
+**Taught in.** Module 2: Assess before you act
 
 ### R07 — Own the problem; escalate what exceeds your authority
 
@@ -206,7 +206,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'Never go to the sponsor' vs 'go to the sponsor beyond PM authority'. Resolved: the second is the rule; the first is only a warning against handing your own job upward.
 
-**Taught in.** m3
+**Taught in.** Module 3: Authority, urgency and the schedule
 
 ### R08 — Act now; don't wait, don't stop — unless the wait is the plan
 
@@ -230,7 +230,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'Never pause or stop' vs 'stop for safety'; 'never wait' vs 'finish the sprint'. Resolved by the exceptions: safety/legal overrides; waiting inside a timebox or an agreed response is legitimate.
 
-**Taught in.** m3
+**Taught in.** Module 3: Authority, urgency and the schedule
 
 ### R09 — Schedule threatened: go to the critical path
 
@@ -241,7 +241,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 **Exceptions (when it does NOT apply).**
 - A delay on an activity **with float** may need no recovery action — check before reacting.
 - **Crashing** needs money: choose it only if funds are available or the stem says the date matters more than cost. **Fast tracking** costs little but adds risk and rework.
-- If the stem says the **budget is fixed**, do not buy time; if it says the **date is fixed**, extra cost is the lesser evil.
+- If the stem says the **budget is fixed**, do not buy time; if it says the **date is fixed** and funds are available, extra cost is the lesser evil. When both techniques are possible, the risk the stem rules out decides (no rework risk allowed → crash; no extra money → fast track).
 - In agile there is no critical path: the levers are backlog priority, scope of the release, and removing impediments.
 
 **ECO 2026.** Process 8 (plan and manage schedule; analyze schedule variation); Process 6 (plan and manage finance)
@@ -254,7 +254,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'Prefer fast tracking over crashing' vs 'accept extra cost before delay'. Resolved: neither is a PMI preference; read which constraint the question fixes.
 
-**Taught in.** m3
+**Taught in.** Module 3: Authority, urgency and the schedule
 
 ### R10 — Lead as a servant leader
 
@@ -263,7 +263,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 **Trigger words.** underperforming · made a mistake · blocked · afraid to speak · new team member · overloaded
 
 **Exceptions (when it does NOT apply).**
-- Coaching comes first, but **repeated** ground-rule violations or misconduct are still addressed: privately, then through the organisation's process.
+- Coaching comes first: a first breach is handled in a **private** conversation that refers to the team charter. **Repeated** violations after coaching, or misconduct, follow the organisation's performance process (usually with the line manager).
 - A team **new** to agile or in crisis may need more direction for a while; leadership style is adapted to the team.
 - Removing an impediment that only another unit can remove means working with that unit, not ordering the team to work around it.
 - Training during work time is normal; do not push learning into private time or overload a colleague's own commitments without agreement.
@@ -278,7 +278,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'Junior should learn outside working hours': not supported by any PMI material read; dropped.
 
-**Taught in.** m4
+**Taught in.** Module 4: Servant leadership, the team and conflict
 
 ### R11 — The team are the experts
 
@@ -299,7 +299,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** ECO People Task 3 (empower the team). The Scrum Guide gives Developers ownership of how the work is done.
 
-**Taught in.** m4
+**Taught in.** Module 4: Servant leadership, the team and conflict
 
 ### R12 — Conflict: find the source, let the right level resolve it
 
@@ -310,7 +310,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 **Exceptions (when it does NOT apply).**
 - Healthy disagreement with progress intact: **do not intervene** — observe.
 - The conflict threatens the sprint goal, a deadline, or has turned personal: the PM **steps in** and facilitates a collaborative resolution.
-- A **ground-rule** breach: refer to the team charter the team agreed.
+- A **ground-rule** breach: refer to the team charter the team agreed — privately with the person on a first breach (R10).
 - **Forcing/directing** is reserved for emergencies — safety, legal, or when a decision is needed now and collaboration has failed. It is not the default just because a customer is involved.
 
 **ECO 2026.** People 2 (manage conflicts: identify sources, analyze context, agreed-on resolution, ground rules)
@@ -323,7 +323,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'Force is best when customer interest is at stake': not supported; kept only as the emergency exception.
 
-**Taught in.** m4
+**Taught in.** Module 4: Servant leadership, the team and conflict
 
 ### R13 — Predictive change: impact, request, decision, then update
 
@@ -332,8 +332,8 @@ Order of authority used for every rule: PMI documents → instructor sources →
 **Trigger words.** baseline · change request · change control board · approved scope · the customer asks for an addition · a team member already implemented
 
 **Exceptions (when it does NOT apply).**
-- The change request is **already approved**: implement it and update the documents — do not re-analyse.
-- The **change management plan** may let the PM approve changes below a threshold; then the PM decides.
+- The change request is **already approved**: update the plans and baselines, tell the people affected, and implement it — do not re-analyse.
+- The **change management plan** may let the PM approve changes below a threshold; then the PM decides, and still records the change in the change log.
 - A change someone already made without approval: assess it and regularise it through the process — do not just rip it out or just accept it.
 - Corrective work that keeps you **within** the baseline (fixing a defect to spec) is not a scope change.
 
@@ -345,7 +345,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material refines.** ECO BE Task 3 (execute the change control process, implement approved changes, update documentation) and the Lexicon definitions of change control board and change management plan confirm the process. The order 'assess the impact before submitting the request' is the instructors' sequence, consistent with the Lexicon but not stated in a document read: CHECK. Terminology converted: the PMBOK 6 process name 'Perform Integrated Change Control' is not used in this app.
 
-**Taught in.** m5
+**Taught in.** Module 5: Predictive governance: change, plans and closure
 
 ### R14 — The answer is often in a plan or document
 
@@ -366,7 +366,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** The 2026 ECO and the January 2026 Lexicon keep these artifact names (stakeholder engagement plan, risk register, issue log, lessons learned register, change management plan). Whether PMBOK 8 uses each name was not verified: CHECK.
 
-**Taught in.** m5
+**Taught in.** Module 5: Predictive governance: change, plans and closure
 
 ### R15 — Close formally — even when terminated
 
@@ -375,7 +375,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 **Trigger words.** project is cancelled · final deliverable accepted · team wants to move on · handover to operations · last phase
 
 **Exceptions (when it does NOT apply).**
-- You cannot close while **acceptance** is missing: obtain formal acceptance first (or document why it was not given).
+- You cannot close while **acceptance** is missing: obtain formal acceptance first (or document why it was not given); resources are released as part of closing, not before.
 - Closure does not wait for **benefits** that arrive after the project; make sure someone owns tracking them.
 
 **ECO 2026.** Process 10 (manage project closure: approval of completion, closure criteria, readiness for transition, conclude closing activities)
@@ -386,7 +386,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** ECO Process Task 10.
 
-**Taught in.** m5
+**Taught in.** Module 5: Predictive governance: change, plans and closure
 
 ### R16 — Agile change goes to the backlog; the Product Owner orders it
 
@@ -480,10 +480,10 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Exceptions (when it does NOT apply).**
 - Decide by **whether it has happened**, not by a single word: 'could' and 'should' appear in both risk and issue stems.
-- A realised risk with **no planned response** needs a workaround, then an update of the risk register.
+- A realised risk with **no planned response** needs a workaround: deal with it, log it as an issue, then update the risk register.
 - A newly spotted risk: **record and analyse** it before responding; do not jump to a response.
 - Opportunities are risks too — exploit or enhance them, don't ignore them.
-- Using **contingency reserve** for an identified risk is within the plan; **management reserve** needs approval (R07).
+- **Contingency reserve** covers identified risks: when the planned response is approved, the PM uses it without further approval. **Management reserve** covers unidentified events and is released by the sponsor or management (R07).
 
 **ECO 2026.** Business Environment 5 (plan and manage risk); Business Environment 4 (recognize when a risk becomes an issue)
 
@@ -495,7 +495,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Conflict resolved.** 'May/might = risk; will/should/could = issue'. Resolved: use 'has it happened?'; treat the word list as a weak hint only.
 
-**Taught in.** m7
+**Taught in.** Module 7: Risks, issues, knowledge and communication
 
 ### R21 — Don't know? Lessons learned, then an expert
 
@@ -516,7 +516,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** ECO People Task 7 and BE Task 6; Lexicon definition of lessons learned register.
 
-**Taught in.** m7
+**Taught in.** Module 7: Risks, issues, knowledge and communication
 
 ### R22 — Engage stakeholders early, in the richest channel
 
@@ -528,7 +528,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 - Formal matters (contract notices, approvals, change decisions) still need a **written** record after the conversation.
 - For a distributed team 'face to face' means **video**, with time zones and culture respected — not flying everyone in.
 - Routine status needs no meeting: use the agreed report or an information radiator.
-- A new stakeholder is first **added to the register and analysed**; then the engagement and communication plans are updated.
+- A new stakeholder is first **added to the register and analysed** (which normally includes talking to them); then the engagement and communication plans are updated.
 
 **ECO 2026.** People 4 (engage stakeholders); People 5 (align expectations); People 8 (plan and manage communication)
 
@@ -538,7 +538,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material refines.** ECO People Tasks 4, 5 and 8. T2's 'face to face is the most effective way to communicate anything' is softened: the ECO asks for communication tailored to stakeholder needs.
 
-**Taught in.** m7
+**Taught in.** Module 7: Risks, issues, knowledge and communication
 
 ### R23 — Value and benefits decide
 
@@ -550,6 +550,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 - If the business case **no longer holds**, the PM does not cancel the project — they bring the evidence and a recommendation to the sponsor/governance (R07).
 - On time and on budget is **not** success if the outcome is not used; but value does not excuse breaking compliance (R24).
 - Benefits often arrive **after** closure: agree who measures them and how before handover.
+- If the business case **still holds**, continue, and keep checking value at the planned reviews.
 
 **ECO 2026.** Process 3 (help ensure value-based delivery; verify a measurement system is in place to track benefits); Process 1 (assess plans for continued business value)
 
@@ -559,7 +560,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** The ECO defines a project as a temporary initiative undertaken to create value and reframes success around value perceived as worth the effort and expense.
 
-**Taught in.** m8
+**Taught in.** Module 8: Business environment: value, compliance and change
 
 ### R24 — Compliance, ethics and safety are not negotiable
 
@@ -569,7 +570,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Exceptions (when it does NOT apply).**
 - A regulation that **may** change is a **risk** (R20): assess and register it; one that **is in force** is a requirement to implement.
-- Report misconduct only on **facts**; clarify first if it may be a misunderstanding.
+- Report misconduct only on **facts**, to the appropriate management or the channel the organisation's policy names; clarify first if it may be a misunderstanding.
 - A real or apparent **conflict of interest** is disclosed and you step back from the decision — you do not quietly 'stay objective'.
 - AI output is a tool's output: the PM stays **accountable**, verifies it, and protects confidential data according to policy.
 
@@ -581,7 +582,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** Code of Ethics 2.3.1–2.3.2 (uphold laws and policies; report unethical or illegal conduct), 4.3.1–4.3.2 (disclose conflicts of interest and refrain from the decision), 2.2.1–2.2.2 (public safety, environment, responsibility for technology including AI). The Code has no gift rule — follow the organisation's policy; bribery is prohibited.
 
-**Taught in.** m8
+**Taught in.** Module 8: Business environment: value, compliance and change
 
 ### R25 — When the environment changes, assess the impact on the project
 
@@ -593,6 +594,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 - Do not wait to be told: **monitoring** the external environment is ongoing.
 - A deliverable that people **do not adopt** delivers no value — plan for the people side of change (communication, training, champions) inside the project.
 - The decision to change the project's objectives is governance's, on the PM's analysis (R07).
+- In an agile project an external change is normally a **backlog** decision for the Product Owner; it becomes a governance decision only when the objectives or budget approved in the charter no longer fit.
 
 **ECO 2026.** Business Environment 7 (support organizational change); Business Environment 8 (evaluate external business environment changes)
 
@@ -602,5 +604,5 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** ECO BE Tasks 7 and 8 and the Lexicon definition of organizational change management.
 
-**Taught in.** m8
+**Taught in.** Module 8: Business environment: value, compliance and change
 

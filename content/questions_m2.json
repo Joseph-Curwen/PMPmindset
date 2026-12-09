@@ -1,0 +1,508 @@
+[
+ {
+  "id": "m2-q01",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "An energy company is building an onshore wind farm under a baselined schedule. The crane contractor informs the project manager that the main crane has failed a statutory inspection and will be out of service for ten days. Turbine erection was due to start next week. The risk register contains no entry for crane unavailability. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Hire a replacement crane from another contractor to keep erection on its dates.",
+    "correct": false,
+    "why": "This buys a solution before anyone knows whether the outage affects completion or what the alternatives would cost."
+   },
+   {
+    "text": "Analyse with the team how the outage affects the remaining schedule.",
+    "correct": true,
+    "why": "The event is new and no response is planned, so the first step is to understand its effect with the people who know the work."
+   },
+   {
+    "text": "Submit a change request to move the completion milestone by ten days.",
+    "correct": false,
+    "why": "A change request needs a known impact; a ten-day outage is not necessarily a ten-day slip of the milestone."
+   },
+   {
+    "text": "Report to the sponsor that the completion milestone is likely to slip.",
+    "correct": false,
+    "why": "Nothing yet shows the milestone is lost; reporting a slip before analysing it hands the problem upward too early."
+   }
+  ],
+  "rules": [
+   "R04",
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m2-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "**First**: more than one option may be right later; find the earliest step."
+   },
+   {
+    "label": "Approach",
+    "text": "**Baselined schedule**, risk register: predictive. Note that the register has **no entry** for this event."
+   }
+  ],
+  "trap": "A broken crane and an erection start next week make hiring another crane feel like the responsible move. Whether it is needed, and worth its cost, depends on an analysis nobody has done yet."
+ },
+ {
+  "id": "m2-q02",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A telecom operator is rolling out fibre to 60 villages under a baselined budget. For the third month running, the cost report shows the civil works contractor's invoices exceeding the agreed work order values by about 8%. Each month the difference has been paid from the contingency reserve. Nobody has explained the difference. What should the project manager do?",
+  "options": [
+   {
+    "text": "Raise the remaining work order values by 8% to match the recent invoices.",
+    "correct": false,
+    "why": "This adjusts the plan to the symptom; with the cause unknown, the overrun may be unjustified or may keep growing."
+   },
+   {
+    "text": "Ask the sponsor for management reserve to cover the trend to completion.",
+    "correct": false,
+    "why": "This asks for more money before the project manager has done the work of finding out why costs exceed the orders."
+   },
+   {
+    "text": "Instruct the contractor to keep future invoices within the work order values.",
+    "correct": false,
+    "why": "An instruction issued without knowing the cause may be wrong: the extra amounts could reflect work the project asked for."
+   },
+   {
+    "text": "Review the invoices with the site team and the contractor to find the cause.",
+    "correct": true,
+    "why": "A problem that repeats without explanation calls for its root cause, found with the people who do and supervise the work."
+   }
+  ],
+  "rules": [
+   "R05",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Paying the difference from contingency each month feels like managing the problem, because the reports stay tidy. It treats the symptom three times and leaves the cause in place."
+ },
+ {
+  "id": "m2-q03",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "An energy company is building an onshore wind farm under a baselined schedule. The risk register lists crane unavailability as a risk owned by the project manager. The approved response for any outage longer than three days is to bring in the standby crane reserved under the lifting agreement, paid from the contingency reserve. The crane contractor now reports that the main crane has failed a statutory inspection and will be out of service for ten days. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Bring in the standby crane as the approved risk response provides.",
+    "correct": true,
+    "why": "The risk was identified and has now occurred; its approved response covers exactly this outage, so the project manager carries it out."
+   },
+   {
+    "text": "Analyse with the team how the outage affects the remaining schedule.",
+    "correct": false,
+    "why": "That analysis was done when the response was planned and approved; repeating it delays a decision already made."
+   },
+   {
+    "text": "Ask the sponsor to release management reserve for a replacement crane.",
+    "correct": false,
+    "why": "The response is funded from the contingency reserve, which is within the plan; nothing here exceeds the project manager's authority."
+   },
+   {
+    "text": "Submit a change request to move the completion milestone by ten days.",
+    "correct": false,
+    "why": "The planned response exists to protect the milestone; nothing in the scenario shows that a baseline has to change."
+   }
+  ],
+  "rules": [
+   "R04",
+   "R20"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m2-1",
+  "exception": "An approved response already covers the event, so assess-first does not apply: the planned response is executed.",
+  "trap": "After learning 'assess first', the analysis option looks safe in any scenario. When an approved response already covers the event, analysing again is a way of not acting."
+ },
+ {
+  "id": "m2-q04",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A team is developing a mobile banking app in two-week sprints. For the third sprint in a row, several stories have failed acceptance testing in the final days and been carried over. Team members give different explanations, from late hand-over to testing to unclear stories. The next retrospective is tomorrow. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Ask the product owner to plan fewer stories into each sprint.",
+    "correct": false,
+    "why": "A smaller sprint hides the symptom; the stories that remain could fail acceptance for the same unknown reason."
+   },
+   {
+    "text": "Arrange for an additional tester to join the team for the next sprints.",
+    "correct": false,
+    "why": "This picks one possible explanation and resources it, although the team does not yet agree on what the cause is."
+   },
+   {
+    "text": "Use the retrospective to find the root cause with the team.",
+    "correct": true,
+    "why": "The problem recurs and the explanations differ, so the cause is found first, with the people who do the work."
+   },
+   {
+    "text": "Require developers to hand stories to testing two days earlier.",
+    "correct": false,
+    "why": "This imposes a fix for one alleged cause; if the stories themselves are unclear, earlier hand-over changes little."
+   }
+  ],
+  "rules": [
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m2-2",
+  "trap": "Each explanation comes with an obvious remedy, and choosing one feels decisive. With three explanations on the table, a remedy chosen now is a guess."
+ },
+ {
+  "id": "m2-q05",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A team delivers increments of a billing system to the finance department every two weeks; the finance systems manager is the product owner. The head of finance operations tells the project manager that the latest increment put wrong tax codes on some draft invoices, and insists that it be rolled back today. Nobody on the team has looked at the drafts yet. They are not sent to customers until the end of the week. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Review the affected drafts with the team and the head of finance operations.",
+    "correct": true,
+    "why": "The claim is unchecked and nothing leaves the building for days, so the first step is to establish what is wrong, with the person who raised it."
+   },
+   {
+    "text": "Arrange for the increment to be rolled back as the head of operations asks.",
+    "correct": false,
+    "why": "This agrees by reflex: a rollback removes delivered value and may not correct the drafts if the cause lies elsewhere."
+   },
+   {
+    "text": "Point out that the increment passed its acceptance tests before release.",
+    "correct": false,
+    "why": "This rejects the concern by reflex; passing tests does not show that the drafts are correct."
+   },
+   {
+    "text": "Ask the product owner to place a tax code fix at the top of the backlog.",
+    "correct": false,
+    "why": "A fix cannot be described or ordered until someone has confirmed what is wrong and why."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R04"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "A senior stakeholder who insists invites one of two reflexes: comply at once to keep the peace, or defend the team. Both skip looking at the invoices."
+ },
+ {
+  "id": "m2-q06",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A team is developing a mobile banking app in two-week sprints. For the third sprint in a row, several stories have failed acceptance testing in the final days and been carried over. In the retrospective the team established the cause: stories enter the sprint without agreed acceptance criteria, so developers and testers interpret them differently. What should the scrum master do next?",
+  "options": [
+   {
+    "text": "Run a cause-and-effect analysis with the team to confirm the finding.",
+    "correct": false,
+    "why": "The cause has been established by the people who do the work; a second analysis repeats a finished step."
+   },
+   {
+    "text": "Arrange for an additional tester to join the team for the next sprints.",
+    "correct": false,
+    "why": "More testing finds the differing interpretations sooner but leaves the stories as ambiguous as before."
+   },
+   {
+    "text": "Log the carry-over as an issue and review the trend after the next sprint.",
+    "correct": false,
+    "why": "The cause is known now; watching another sprint fail for the same reason is deferral, not management."
+   },
+   {
+    "text": "Help the product owner and team agree criteria before sprint planning.",
+    "correct": true,
+    "why": "The cause is stated, so the next step is to act on it: stories get agreed criteria before they enter a sprint."
+   }
+  ],
+  "rules": [
+   "R05",
+   "R01"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m2-2",
+  "exception": "The cause is stated in the stem, so it is not investigated again: the next step is to act on it.",
+  "trap": "Root cause analysis has a good reputation, so one more round of it looks thorough. Once the cause is known, further analysis only postpones the remedy."
+ },
+ {
+  "id": "m2-q07",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A food manufacturer is installing a bottling line under a baselined plan; changes to the baselines are decided by a change control board. During installation the plant manager asks the project manager to add a second labelling station, describing it as a small addition that the installer could fit in a day. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Explain that the scope is baselined and the station can follow as a later project.",
+    "correct": false,
+    "why": "This refuses by reflex; the request may be worthwhile, and the change control process exists to decide that."
+   },
+   {
+    "text": "Assess the effect of the addition with the team and the installer.",
+    "correct": true,
+    "why": "A request is neither refused nor accepted outright: its impact is assessed first, and then it goes to the change control board."
+   },
+   {
+    "text": "Ask the installer to fit the station while its crew is still on site.",
+    "correct": false,
+    "why": "This agrees by reflex and changes baselined scope without assessment or a decision by the board."
+   },
+   {
+    "text": "Ask the change control board to decide on the station at its next meeting.",
+    "correct": false,
+    "why": "The board is the right authority, but it cannot decide until the impact on cost, schedule and the line is known."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R13"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m2-3",
+  "trap": "'It will only take a day' comes from someone who has not checked power, controls, validation or cost. Saying yes to keep the plant manager content is as much a reflex as saying no."
+ },
+ {
+  "id": "m2-q08",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A clinic group releases its patient appointment app in two-week iterations, with the head of patient services as product owner. The morning after a release, the support desk reports that logged-in patients can see other patients' appointment details, which breaches the data protection law the clinics are subject to. The cause is not known. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Investigate with the team what in the release is causing the exposure.",
+    "correct": false,
+    "why": "Investigation is needed, but while it runs the breach continues; a legal breach is stopped first and analysed afterwards."
+   },
+   {
+    "text": "Ask the product owner to place a fix at the top of the backlog.",
+    "correct": false,
+    "why": "Ordering a fix leaves patient data exposed until the fix is built, and the cause is not yet known."
+   },
+   {
+    "text": "Have the affected function taken offline so that the exposure stops.",
+    "correct": true,
+    "why": "A legal breach is in progress, so the situation is made safe first; finding the cause comes straight after."
+   },
+   {
+    "text": "Raise the exposure at the next retrospective to find its root cause.",
+    "correct": false,
+    "why": "The retrospective is the place to improve how the team works, not to deal with a breach that is happening now."
+   }
+  ],
+  "rules": [
+   "R04",
+   "R24"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A legal breach is under way, so the order reverses: make it safe first, analyse afterwards.",
+  "trap": "With the cause unknown, investigating first looks like the textbook answer. While people's data is exposed in breach of the law, containment comes before understanding."
+ },
+ {
+  "id": "m2-q09",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "stem": "A food manufacturer is installing a bottling line under a baselined plan; changes to the baselines are decided by a change control board. Commissioning is two days late. The plant manager asks the project manager to run the trial batches with the guard interlocks bypassed, which would recover the two days. The site safety rules require the interlocks to be active whenever the line runs. What should the project manager do?",
+  "options": [
+   {
+    "text": "Assess the effect of the bypass with the team and the installer.",
+    "correct": false,
+    "why": "Assessment is for requests that could legitimately be granted; this one breaks a safety rule whatever its effect on the schedule."
+   },
+   {
+    "text": "Document the request and ask the change control board to decide on it.",
+    "correct": false,
+    "why": "A change control board decides changes to the baselines; it is not a route for approving a breach of safety rules."
+   },
+   {
+    "text": "Agree to the bypass and station a supervisor at the line throughout.",
+    "correct": false,
+    "why": "A supervisor does not make the bypass compliant; the rule requires the interlocks to be active whenever the line runs."
+   },
+   {
+    "text": "Decline the bypass and propose a compliant way to recover the time.",
+    "correct": true,
+    "why": "An unsafe request is refused, with the reason given and an alternative offered; safety rules are not traded against two days."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R24"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m2-3",
+  "exception": "A request to do something unsafe is refused, with an explanation and a compliant alternative; it is not assessed like an ordinary request.",
+  "trap": "Having learned not to refuse requests, a candidate reaches for 'assess the impact'. An unsafe request is the case the rule excludes: here the refusal is the correct answer."
+ },
+ {
+  "id": "m2-q10",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "case": {
+   "id": "C-m2",
+   "text": "A national library is digitising its map collection. The scanning is done by a contractor under a fixed-price agreement with a baselined schedule; changes to that agreement go to a change control board. The public search website is built by an in-house team in two-week iterations, with the head of reader services as product owner."
+  },
+  "stem": "The contractor's monthly report shows scanning output 20% below the planned rate, the first shortfall since work began. The report gives no reason for it. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Discuss the figures with the contractor's site lead to understand the shortfall.",
+    "correct": true,
+    "why": "The shortfall is new and unexplained, so the first step is to understand it with the person who has the information."
+   },
+   {
+    "text": "Issue the contractor with a formal notice of under-performance under the agreement.",
+    "correct": false,
+    "why": "A formal notice may come later; issued before the reason is known, it may be unfounded and sours the relationship."
+   },
+   {
+    "text": "Submit a change request to the board to extend the scanning schedule.",
+    "correct": false,
+    "why": "A change request needs a known impact; one month's shortfall with no stated cause does not establish a delay."
+   },
+   {
+    "text": "Ask the product owner to defer website features that depend on the scans.",
+    "correct": false,
+    "why": "This reorganises the website work around a delay that nobody has yet confirmed."
+   }
+  ],
+  "rules": [
+   "R04",
+   "R14"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "With a fixed-price agreement in hand, reaching for its formal mechanisms feels professional. The agreement is for disputes and decisions; the first step is a conversation about the numbers."
+ },
+ {
+  "id": "m2-q11",
+  "pool": "module",
+  "module": "m2",
+  "type": "single",
+  "case": {
+   "id": "C-m2",
+   "text": "A national library is digitising its map collection. The scanning is done by a contractor under a fixed-price agreement with a baselined schedule; changes to that agreement go to a change control board. The public search website is built by an in-house team in two-week iterations, with the head of reader services as product owner."
+  },
+  "stem": "At three iteration reviews in a row, curators have said that the search results do not reflect how they describe maps. After each review the team has adjusted the ranking of the results, and the complaint has returned. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the product owner to put the search stories at the top of the backlog.",
+    "correct": false,
+    "why": "A higher position delivers the same kind of adjustment sooner; why the results miss the curators' expectations stays unknown."
+   },
+   {
+    "text": "Bring the curators, product owner and team together to find the cause.",
+    "correct": true,
+    "why": "The same complaint has returned three times, so the fix has been aimed at a symptom; the cause is found with the people involved."
+   },
+   {
+    "text": "Ask the team to adjust the ranking again using the curators' latest comments.",
+    "correct": false,
+    "why": "This repeats the remedy that has already failed three times."
+   },
+   {
+    "text": "Submit a change request to the board to add a search requirement to the agreement.",
+    "correct": false,
+    "why": "The website is the iteratively built component; the board governs changes to the scanning agreement, not the website's backlog."
+   }
+  ],
+  "rules": [
+   "R05",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Responding to each review with a quick adjustment looks like good agile practice. When the same feedback returns three times, the team is responding without understanding."
+ },
+ {
+  "id": "m2-q12",
+  "pool": "module",
+  "module": "m2",
+  "type": "multi",
+  "stem": "An insurer is modernising its claims centre. The telephony platform is installed by a vendor under a fixed-price agreement with a baselined schedule. The agent desktop is built in-house in two-week iterations, with a claims supervisor as product owner. The claims centre manager tells the project manager that agents are staying away from the desktop training because the team ignored their feedback. Which two actions should the project manager take first? (Choose two)",
+  "options": [
+   {
+    "text": "Ask the claims centre manager to make the desktop training compulsory.",
+    "correct": false,
+    "why": "Compulsion deals with attendance and leaves whatever keeps the agents away untouched and unexamined."
+   },
+   {
+    "text": "Talk to a group of agents to hear their concerns directly.",
+    "correct": true,
+    "why": "The manager's account is second-hand; the people involved can say what the problem really is."
+   },
+   {
+    "text": "Ask the product owner to move the agents' requests to the top of the backlog.",
+    "correct": false,
+    "why": "This accepts the claim unchecked and presses the product owner on ordering, which is the product owner's own decision."
+   },
+   {
+    "text": "Report the low attendance to the sponsor as a threat to adoption.",
+    "correct": false,
+    "why": "Raising it with the sponsor before understanding it passes on a problem that is the project manager's to look into."
+   },
+   {
+    "text": "Review with the product owner how the agents' feedback has been handled.",
+    "correct": true,
+    "why": "Checking the relevant information shows whether feedback was in fact ignored, declined with reasons or never received."
+   }
+  ],
+  "rules": [
+   "R04",
+   "R22"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "A manager's explanation arrives ready-made, and acting on it shows responsiveness. It is one person's reading of other people's behaviour; check it against the agents and the record."
+ }
+]
