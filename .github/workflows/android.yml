@@ -74,13 +74,12 @@ jobs:
             --notes "Download PMPMindset.apk below and open it on your Android phone. Branch: ${GITHUB_REF_NAME} · commit ${GITHUB_SHA::7}" \
             --latest
 
-  # Installs the APK on a real Android emulator and screenshots it, to prove the app
-  # starts and renders without the INTERNET permission. Does not block the release.
+  # Installs the APK on a real Android emulator and checks that the home screen renders
+  # and that the app holds no INTERNET permission.
   smoke:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    continue-on-error: true
     steps:
       - uses: actions/download-artifact@v5
         with:
@@ -99,18 +98,11 @@ jobs:
           script: |
             adb install PMPMindset.apk
             adb shell am start -n com.pmpmindset.app/.MainActivity
-            sleep 20
-            adb exec-out screencap -p > smoke-1.png
-            adb shell input tap 540 1200
-            sleep 3
-            adb exec-out screencap -p > smoke-2.png
-            adb shell dumpsys package com.pmpmindset.app | grep -i "permission" > permissions.txt || true
-            adb logcat -d -s chromium:* Capacitor:* Capacitor/Console:* > logcat.txt || true
-      - uses: actions/upload-artifact@v5
-        if: always()
-        with:
-          name: smoke-test
-          path: |
-            smoke-*.png
-            permissions.txt
-            logcat.txt
+            sleep 25
+            adb shell uiautomator dump /sdcard/ui.xml
+            adb shell cat /sdcard/ui.xml > ui.xml
+            grep -q "Daily review" ui.xml
+            grep -q "Rulebook" ui.xml
+            adb shell dumpsys package com.pmpmindset.app > pkg.txt
+            if grep -q "android.permission.INTERNET" pkg.txt; then echo "INTERNET permission present"; exit 1; fi
+            echo "Smoke test passed: home screen rendered offline, no INTERNET permission"
