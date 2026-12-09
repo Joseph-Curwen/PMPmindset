@@ -9,12 +9,14 @@
 - [x] Step 3: `design/UX_SPEC.md`, all screens built (`app/`), screenshot + click-through script (`scripts/screenshots.mjs`), contrast check (`scripts/contrast.mjs`).
 - [x] Step 4: Modules 0 and 1 written; audited (`audit/AUDIT_M0_M1.md`) and cold-answer tested (`audit/COLD_M0_M1.md`); fixes applied; lessons added to `content/AUTHORING.md`.
 
+- [x] Step 5: Modules 2–8, final exam (40), review pool (66) written; 211 questions; `npm run validate -- --strict` passes.
+- [x] Step 6 (partly): PMI audit batches B1–B6 (`audit/parts/AUDIT_B*.md`), all 37 fixes applied (`audit/parts/FIXLOG_B*.json`); cold-answer tests b1–b7 all match (`audit/parts/cold_b*.json`); functional test passes (`scripts/functional-test.mjs`); screenshots in `design/screenshots/`; `content/CHECK_LIST.md` written.
+
 ## In progress
-- [ ] Step 5: Modules 2–8 (`content/module_mN.json`, `questions_mN.json`), final exam (`questions_final.json`), review pool (`questions_review_a.json`, `questions_review_b.json`) — written by parallel writers following `content/AUTHORING.md`. Check which files exist; re-commission any that are missing.
+- [ ] Step 6: re-audit of changed items (`audit/parts/REAUDIT.md`) and independent UX review (`audit/UX_REVIEW.md`) — apply their fixes, then compile `audit/AUDIT_REPORT.md` and `audit/CONTENT_CHECKS.md` (`npm run validate -- --strict --report`).
 
 ## Next
-- Step 6: `npm run validate -- --strict`; independent PMI audit of everything → `audit/AUDIT_REPORT.md`; cold-answer test; UX review of screenshots; functional click-through; fix; re-audit changed items.
-- Step 7: final build, Release with APK, commit screenshots to `design/screenshots/`, write `HANDOVER.md`, list CHECK items in `content/CHECK_LIST.md`.
+- Step 7: final build green on Actions, APK in Release, write `HANDOVER.md`.
 
 ## How to work on this repo
 - `npm run build` assembles `www/` from `app/` + `content/*.json`; `npm run validate` checks content; `node scripts/build-rulebook.mjs` regenerates RULEBOOK.md.
