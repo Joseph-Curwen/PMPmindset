@@ -1,11 +1,11 @@
 // Generates content/RULEBOOK.md from content/rules.json + content/rulebook_preamble.md
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const rules = JSON.parse(readFileSync(join(root, 'content/rules.json'), 'utf8'));
 let modules = [];
-try { modules = JSON.parse(readFileSync(join(root, 'content/modules.json'), 'utf8')); } catch {}
+for (const f of readdirSync(join(root, 'content'))) if (/^module_.*\.json$/.test(f)) modules.push(JSON.parse(readFileSync(join(root, 'content', f), 'utf8')));
 const mt = Object.fromEntries(modules.map((m) => [m.id, `Module ${m.order}: ${m.title}`]));
 let out = readFileSync(join(root, 'content/rulebook_preamble.md'), 'utf8') + '\n';
 for (const r of rules) {

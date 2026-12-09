@@ -1,0 +1,35 @@
+{
+  "id": "m0", "order": 0, "title": "How situational questions work", "short": "The 4-step method", "minutes": 10,
+  "intro": "Most PMP questions describe a situation and ask what the project manager should do. They do not test what you would do at work. They test what PMI's ideal project manager would do.",
+  "objectives": [
+    { "text": "Explain why a situational question has several **reasonable** options and only one best answer.", "rules": [] },
+    { "text": "Apply the **4-step method** to any situational question.", "rules": ["R01", "R02"] },
+    { "text": "Use the confidence rating honestly, so the app can find your blind spots.", "rules": [] }
+  ],
+  "cards": [
+    { "kicker": "The exam", "title": "Four options, several of them sensible", "body": "A situational question gives a short scenario and four actions. Usually two can be thrown out quickly and two are things a good project manager really does. The exam asks which one PMI ranks **best**, or which comes **first**.", "list": ["About 40% of questions are predictive; about 60% are agile or hybrid.", "Three domains: People 33%, Process 41%, Business Environment 26%.", "You are not asked to recall definitions. You are asked to choose."] },
+    { "kicker": "The trap", "title": "Your experience is the main source of wrong answers", "body": "On a real site you call the client, tell the foreman what to do, or ring your director. In PMI's world the project manager **analyses first**, **works with the team**, **follows the agreed process** and **owns the problem**. When an option feels like 'what I would actually do', check it twice." },
+    { "kicker": "The method", "title": "Four steps, every question", "body": "Use the same routine each time until it is automatic.", "list": ["**1. Stem.** Read the last sentence first: FIRST, NEXT, BEST, SHOULD HAVE DONE or NOT?", "**2. Approach.** Predictive, agile or hybrid? Look for baseline and change control board, or sprint, backlog and product owner.", "**3. Problem.** Say in one line what is actually wrong.", "**4. Eliminate, then choose.** Remove options that break a rule. Decide between the last two using the stem."] },
+    { "kicker": "This course", "title": "How you will learn here", "body": "Each module teaches a few rules, shows one worked example, then makes you practise. Most of your time goes on answering questions, because that is what builds the skill.", "list": ["After choosing, tap **Sure**, **Unsure** or **Guess**. Be honest: a lucky guess is sent back for review.", "Wrong while 'Sure' is tracked separately. That number shows where your habits disagree with PMI.", "Many questions come in near-identical **pairs** with different answers. The difference between them is the exception you need to learn."] }
+  ],
+  "worked": [
+    {
+      "stem": "A project manager is leading the fit-out of a new outpatient clinic. The scope and schedule are baselined. During installation the client's facilities director asks the site supervisor to move two partition walls. The supervisor asks the project manager how to proceed. What should the project manager do first?",
+      "options": [
+        { "text": "Instruct the supervisor to move the walls as the client asked." },
+        { "text": "Explain to the facilities director that the layout is baselined." },
+        { "text": "Assess the effect of the request on cost, schedule and other work.", "correct": true },
+        { "text": "Submit a change request to the change control board." }
+      ],
+      "steps": [
+        { "label": "Stem", "text": "The last sentence says **first**. Several options may be correct actions; you need the earliest one." },
+        { "label": "Approach", "text": "**Baselined** scope and schedule, a **change control board**: this is predictive. Changes go through formal change control." },
+        { "label": "Problem", "text": "In one line: a client representative wants to change baselined scope and went straight to the site." },
+        { "label": "Eliminate", "text": "A carries out an unapproved change. B refuses before anyone has looked at the request. Both break a rule.", "eliminate": [0, 1] },
+        { "label": "Last two", "text": "C and D are both real steps in change control. A change request cannot be decided without knowing its impact, so the assessment comes before the request. The stem asks for **first**: C." }
+      ]
+    }
+  ],
+  "practice": ["m0-q01", "m0-q02", "m0-q03"],
+  "interleaved": []
+}

@@ -79,7 +79,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material not a PMI statement.** Exam technique. Consistent with the question types described in the 2026 ECO; PMI publishes no answering method.
 
-**Taught in.** m1
+**Taught in.** Module 1: Decode the question before the options
 
 ### R02 — Name the approach before judging options
 
@@ -100,7 +100,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material confirms.** The 2026 ECO spreads predictive, adaptive/agile and hybrid approaches across all domains. Refinement: T2's 'sponsor means predictive' is dropped as unreliable.
 
-**Taught in.** m1
+**Taught in.** Module 1: Decode the question before the options
 
 ### R03 — Elimination tricks are tie-breakers, not laws
 
@@ -121,7 +121,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **PMI material not a PMI statement.** Instructor heuristics. Both instructors contradict their own absolutes in their worked questions, so they are taught here with their failure cases.
 
-**Taught in.** m1
+**Taught in.** Module 1: Decode the question before the options
 
 ### R04 — Assess before you act
 

@@ -3,7 +3,7 @@
   'use strict';
   const C = window.CONTENT || {};
   const RULES = C.rules || [];
-  const MODULES = (C.modules || []).slice().sort((a, b) => a.order - b.order);
+  const MODULES = Object.keys(C).filter((k) => k.startsWith('module_')).map((k) => C[k]).sort((a, b) => a.order - b.order);
   const QS = {};
   Object.keys(C).filter((k) => k.startsWith('questions')).forEach((k) => C[k].forEach((q) => { QS[q.id] = q; }));
   const RULE = {}; RULES.forEach((r) => { RULE[r.id] = r; });
