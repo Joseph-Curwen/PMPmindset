@@ -85,7 +85,7 @@ await page.goto(U + '#progress'); assert(await page.locator('.stat').count() >= 
 const before = Object.keys((await S()).hist).length; const p2 = await ctx.newPage(); await p2.goto(U); const after = await p2.evaluate(() => Object.keys(window.__app.S.hist).length); assert(before === after && after > 100, 'progress not persisted'); await p2.close();
 // settings: theme + reset
 await page.goto(U + '#settings'); await page.locator('[data-t="dark"]').click(); assert(await page.evaluate(() => document.documentElement.dataset.theme) === 'dark', 'dark theme not applied');
-await page.locator('[data-act="reset"]').click(); await page.locator('[data-act="reset"]').click(); assert(Object.keys((await S()).hist).length === 0, 'reset failed');
+await page.locator('[data-act="reset"]').click(); await page.locator('[data-act="cancelreset"]').click(); assert(Object.keys((await S()).hist).length > 0, 'cancel reset wiped data'); await page.locator('[data-act="reset"]').click(); await page.waitForTimeout(700); await page.locator('[data-act="reset"]').click(); assert(Object.keys((await S()).hist).length === 0, 'reset failed');
 await browser.close(); srv.kill();
 console.log(`modules: ${mods.length}; screens stepped: ${step}; questions answered in modules: ${answered}; re-teach cards: ${reteach}; remedial questions served: ${remedial}; mid-question reloads: ${reloads}; review: ${rv}; final: ${total}`);
 if (errors.length) { console.error('FAILURES:\n' + [...new Set(errors)].join('\n')); process.exit(1); }

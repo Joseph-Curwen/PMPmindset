@@ -125,8 +125,8 @@
   }
   function confBar(q, sel) {
     const ready = sel.length === need(q);
-    const hint = ready ? 'How sure are you? Tap to submit.' : need(q) > 1 ? `Select ${need(q)} answers (${sel.length} of ${need(q)})` : 'Select an answer';
-    return `<div class="hint">${hint}</div><div class="row">${['sure', 'unsure', 'guess'].map((c) => `<button class="btn${c === 'sure' ? '' : ' sec'}" data-conf="${c}" ${ready ? '' : 'disabled'}>${c[0].toUpperCase() + c.slice(1)}</button>`).join('')}</div>`;
+    const hint = ready ? 'How sure are you? Tap to submit.' : need(q) > 1 ? `Select ${need(q)} answers (${sel.length} of ${need(q)})` : 'Select an answer, then say how sure you are.';
+    return `<div class="hint">${hint}</div><div class="row conf">${['sure', 'unsure', 'guess'].map((c) => `<button class="btn sec" data-conf="${c}" ${ready ? '' : 'disabled'}>${c[0].toUpperCase() + c.slice(1)}</button>`).join('')}</div>`;
   }
   function feedbackBody(q, sel, conf, opts) {
     opts = opts || {};
@@ -137,33 +137,34 @@
     else if (ok && conf === 'unsure') note = 'Right. You were unsure, so read why the others fail.';
     else if (!ok && conf === 'sure') note = 'You were sure — this is the overconfidence to watch.';
     else if (!ok) note = 'Read the rule below; a similar question will return.';
+    if (!ok && opts.added) note += ' One short card and one extra question were added.';
     let h = '<div class="stack">';
     h += `<div class="verdict ${ok ? 'ok' : 'bad'}" role="status"><span class="vi">${ok ? '✓' : '✕'}</span><span>${ok ? 'Correct' : 'Not the best answer'}<small>${esc(note)}</small></span></div>`;
-    h += `<div><div class="label">Correct answer</div><p><strong>${c.map((i) => LETTERS[i]).join(' and ')}.</strong> ${c.map((i) => md(q.options[i].text)).join(' <strong>and</strong> ')}</p></div>`;
-    if (q.case && opts.showStem) h += `<div class="card flat case small"><div class="label">Scenario</div><div>${md(q.case.text)}</div></div>`;
-    if (opts.showStem) h += `<p class="stem small muted">${md(q.stem)}</p>`;
+    h += `<div><div class="label">Correct answer</div>${c.map((i) => `<p><strong>${LETTERS[i]}.</strong> ${md(q.options[i].text)}</p>`).join('')}</div>`;
+    const rules = (q.rules || []).map((id) => RULE[id]).filter(Boolean);
+    if (rules.length) {
+      h += `<div class="card rules"><div class="label">${rules.length > 1 ? 'Rules tested' : 'Rule tested'}</div>`;
+      rules.forEach((r, k) => { h += `<p class="rl"><strong>${esc(r.id)} · ${esc(r.title)}.</strong> ${md(k === 0 ? r.rule : firstSentence(r.rule))}</p>`; });
+      if (q.exception) h += `<p class="rl"><span class="label">Exception in play</span><br>${md(q.exception)}</p>`;
+      h += '</div>';
+    }
+    if (q.trap) h += `<div class="card flat"><div class="label">Why the wrong answer tempts</div><p>${md(q.trap)}</p></div>`;
     h += '<div><div class="label" style="margin-bottom:8px">Why each option — tap to open</div><div class="opts">';
     q.options.forEach((o, i) => {
       const right = o.correct, chosen = sel.includes(i);
       const cls = right ? ' right' : chosen ? ' wrong' : '';
       const tag = right ? (chosen ? '✓ Correct — your answer' : '✓ Correct answer') : chosen ? '✕ Your answer' : '';
-      const open = (right || chosen) ? ' open' : '';
+      const open = (chosen && !right) ? ' open' : '';
       h += `<button class="opt${cls}${open}" data-toggle="1" aria-expanded="${!!open}"><span class="badge">${LETTERS[i]}</span><span class="otext">${tag ? `<span class="tag">${tag}</span>` : ''}${md(o.text)}<span class="why">${md(o.why)}</span></span>${ICON.chev}</button>`;
     });
     h += '</div></div>';
-    const rules = (q.rules || []).map((id) => RULE[id]).filter(Boolean);
-    if (rules.length) {
-      h += '<div class="card"><div class="label">Rule tested</div>';
-      rules.forEach((r) => { h += `<p><strong>${esc(r.id)} · ${esc(r.title)}.</strong> ${md(r.rule)}</p>`; });
-      if (q.exception) h += `<p><span class="label">Exception in play</span><br>${md(q.exception)}</p>`;
-      h += '</div>';
-    }
-    if (q.trap) h += `<div class="card flat"><div class="label">Why the wrong answer tempts</div><p>${md(q.trap)}</p></div>`;
+    if (opts.showStem) h += `<details class="recap"><summary>Show the question again ${ICON.chev}</summary>${q.case ? `<div class="card flat case small"><div class="label">Scenario</div><div>${md(q.case.text)}</div></div>` : ''}<p class="stem">${md(q.stem)}</p></details>`;
     return h + '</div>';
   }
+  function firstSentence(t) { const m = /^.*?[.!?](?=\s+[A-Z*]|$)/.exec(t); return m ? m[0] : t; }
   function ruleCardBody(r, short) {
     let h = `<div class="card"><div class="kicker">Rule ${esc(r.id)}</div><h2>${esc(r.title)}</h2><p>${md(r.rule)}</p>`;
-    if (r.triggers && r.triggers.length) h += `<div><div class="label">Trigger words</div><div class="chips" style="margin-top:6px">${r.triggers.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</div></div>`;
+    if (!short && r.triggers && r.triggers.length) h += `<div><div class="label">Trigger words</div><div class="chips" style="margin-top:6px">${r.triggers.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</div></div>`;
     if (r.exceptions && r.exceptions.length) h += `<div><div class="label">${short ? 'Remember the exception' : 'When it does NOT apply'}</div><ul class="plain">${r.exceptions.map((e) => `<li>${md(e)}</li>`).join('')}</ul></div>`;
     return h + '</div>';
   }
@@ -182,21 +183,24 @@
     let target = nm ? 'module/' + nm.id : 'review';
     if (S.final && !S.final.done) { contLabel = 'Continue final exam'; contSub = `Question ${S.final.i + 1} of ${S.final.order.length}`; target = 'final'; }
     else if (S.review && !S.review.done && S.review.day === today()) { contLabel = 'Continue daily review'; contSub = `Question ${Math.min(S.review.i + 1, S.review.ids.length)} of ${S.review.ids.length}`; target = 'review'; }
-    else if (nm) { const r = S.runs[nm.id]; contLabel = started ? 'Continue' : 'Start'; contSub = `${nm.short || nm.title}${r ? ` · ~${minsLeft(r)} min left` : ` · ${nm.minutes} min`}`; }
+    else if (nm) { const r = S.runs[nm.id]; contLabel = started ? 'Continue' : 'Start'; contSub = `Module ${nm.order} · ${nm.short || nm.title}${r ? ` · ~${minsLeft(r)} min left` : ` · ${nm.minutes} min`}`; }
     else { contLabel = 'Daily review'; contSub = due ? `${due} questions due` : 'Course complete — keep the rules fresh'; }
     let h = '<div class="stack-lg">';
     h += `<div class="hero"><h1>PMP Mindset</h1><p class="muted small" style="margin-top:4px">Course ${cp}% complete${st.n ? ` · ${pct(st.ok, st.n)}% correct so far` : ''}</p><div class="mini" style="height:6px;border-radius:3px"><i style="width:${cp}%"></i></div></div>`;
-    h += `<div class="tiles">
-      <button class="tile" data-go="review"><b>Daily review</b><span>${due ? due + ' due today' : '10 questions'}</span></button>
-      <button class="tile" data-go="final"><b>Final exam</b><span>${S.finalDone ? 'Last score ' + S.finalDone.score + '%' : '40 questions'}</span></button>
-      <button class="tile" data-go="rulebook"><b>Rulebook</b><span>${RULES.length} rules, one page</span></button>
-      <button class="tile" data-go="progress"><b>Progress</b><span>${st.n ? st.n + ' answers logged' : 'Accuracy and confidence'}</span></button></div>`;
+    const studied = Object.keys(S.hist).length > 0;
+    h += `<button class="mod" data-go="review" ${studied ? '' : 'disabled'}><span class="num">↻</span><span class="mt"><b>Daily review</b><span>${!studied ? 'Opens after your first module' : due ? due + ' due today · 10 questions, about 10 min' : 'Nothing due today · practise 10 anyway'}</span></span></button>`;
     h += '<div><h3 style="margin-bottom:10px">Modules</h3>';
     MODULES.forEach((m) => {
       const p = modProgress(m.id), r = S.runs[m.id];
-      h += `<button class="mod${r && r.done ? ' done' : ''}" data-go="module/${m.id}"><span class="num">${r && r.done ? '✓' : m.order}</span><span class="mt"><b>${esc(m.title)}</b><span>${r && r.done ? 'Done · tap to repeat' : p ? `In progress · ~${minsLeft(r)} min left` : m.minutes + ' min'}</span>${p && !(r && r.done) ? `<div class="mini"><i style="width:${p}%"></i></div>` : ''}</span></button>`;
+      const isNext = nm && nm.id === m.id;
+      h += `<button class="mod${r && r.done ? ' done' : ''}${isNext ? ' next' : ''}" data-go="module/${m.id}"><span class="num">${r && r.done ? '✓' : m.order}</span><span class="mt"><b>${esc(m.short || m.title)}</b><span>${r && r.done ? 'Done · tap to repeat' : p ? `In progress · ~${minsLeft(r)} min left` : (isNext ? 'Next · ' : '') + m.minutes + ' min'}</span>${p && !(r && r.done) ? `<div class="mini"><i style="width:${p}%"></i></div>` : ''}</span></button>`;
     });
-    h += `</div><p class="small muted center">Version ${esc(window.APP_VERSION || '')} · works offline</p></div>`;
+    h += '</div>';
+    h += `<div class="tiles">
+      <button class="tile" data-go="final"><b>Final exam</b><span>${S.finalDone ? 'Last ' + S.finalDone.score + '%' : '40 questions'}</span></button>
+      <button class="tile" data-go="rulebook"><b>Rulebook</b><span>${RULES.length} rules</span></button>
+      <button class="tile" data-go="progress"><b>Progress</b><span>${st.n ? st.n + ' answers' : 'Your results'}</span></button></div>`;
+    h += '<p class="small muted center">Works offline · nothing leaves this phone</p></div>';
     shell({ title: 'Home', right: `<button class="icon-btn" data-go="settings" aria-label="Settings">${ICON.gear}</button>`, body: h,
       bar: `<button class="btn" data-go="${target}" style="width:100%;display:block"><span style="display:block">${esc(contLabel)}</span><span style="display:block;font-size:.8125rem;font-weight:400;opacity:.9">${esc(contSub)}</span></button>` });
     $('.top-row').style.visibility = 'visible';
@@ -206,20 +210,22 @@
     const m = MOD[mid]; if (!m) return go('home');
     let r = run(mid);
     if (r.done && r.i >= r.seq.length) { // repeat a finished module from the start
-      shell({ title: m.title, back: 'home', body: `<div class="stack"><h1>${esc(m.title)}</h1><p>You have finished this module. Repeating it resets the module's steps; your answer history and review schedule are kept.</p></div>`,
+      shell({ title: m.short || m.title, back: 'home', body: `<div class="stack"><h1>${esc(m.short || m.title)}</h1><p>You have finished this module. Repeating it resets the module's steps; your answer history and review schedule are kept.</p></div>`,
         bar: '<div class="row"><button class="btn sec" data-go="home">Home</button><button class="btn" data-act="restart">Repeat module</button></div>' });
       handler = (a) => { if (a.act === 'restart') { delete S.runs[mid]; save(); render(); } };
       return;
     }
     S.last = 'module/' + mid; save();
     const it = r.seq[r.i];
-    const sub = `Module ${m.order} · ~${minsLeft(r)} min left`;
-    const progress = pct(r.i, r.seq.length);
+    const qAll = r.seq.filter((x) => x.k === 'q'); const qPos = it.k === 'q' ? qAll.indexOf(it) + 1 : 0;
+    const sub = it.k === 'check' ? `Module ${m.order} · last step` : `Module ${m.order}${qPos ? ` · Question ${qPos} of ${qAll.length}` : ''} · ~${minsLeft(r)} min left`;
+    r.pm = Math.max(r.pm || 0, pct(r.i, r.seq.length));
+    const progress = r.pm;
     const advance = () => { r.i++; if (r.i >= r.seq.length) { r.done = 1; save(); return go('home'); } save(); render(); };
     const base = { title: m.short || m.title, sub, back: 'home', progress };
 
     if (it.k === 'obj') {
-      shell(Object.assign(base, { body: `<div class="stack"><div class="kicker">Module ${m.order} · ${m.minutes} min</div><h1>${esc(m.title)}</h1>${m.intro ? `<p>${md(m.intro)}</p>` : ''}<div class="card"><div class="label">By the end you will be able to</div><ul class="plain">${m.objectives.map((o) => `<li>${md(o.text)}</li>`).join('')}</ul></div></div>`, bar: '<button class="btn" data-act="next" style="width:100%">Start</button>' }));
+      shell(Object.assign(base, { body: `<div class="stack"><div class="kicker">Module ${m.order} · ${m.minutes} min</div><h1>${esc(m.short || m.title)}</h1><p><strong>${esc(m.title)}.</strong>${m.intro ? ' ' + md(m.intro) : ''}</p><div class="card"><div class="label">By the end you will be able to</div><ul class="plain">${m.objectives.map((o) => `<li>${md(o.text)}</li>`).join('')}</ul></div></div>`, bar: '<button class="btn" data-act="next" style="width:100%">Start</button>' }));
       handler = (a) => { if (a.act === 'next') advance(); };
     } else if (it.k === 'card') {
       const c = m.cards[it.i];
@@ -239,7 +245,7 @@
       h += '</div>';
       if (shown.length) h += `<div class="card" id="steps">${shown.map((s, i) => `<div class="step"><b class="sl">Step ${i + 1} · ${esc(s.label)}</b>${md(s.text)}</div>`).join('')}</div>`;
       h += '</div>';
-      shell(Object.assign(base, { body: h, bar: `<div class="hint">${done ? 'That is the full method.' : `Step ${it.s + 1} of ${w.steps.length}: think first, then reveal.`}</div><button class="btn" data-act="next" style="width:100%">${done ? 'Continue' : it.s === 0 ? 'Show step 1' : 'Next step'}</button>` }));
+      shell(Object.assign(base, { body: h, bar: `<div class="hint">${done ? 'That is the full method.' : `${it.s} of ${w.steps.length} steps shown. Think first, then reveal.`}</div><button class="btn" data-act="next" style="width:100%">${done ? 'Continue' : 'Show step ' + (it.s + 1)}</button>` }));
       if (it.s > 0) { const el = document.querySelector('#steps .step:last-child'); if (el) el.scrollIntoView({ block: 'center' }); }
       handler = (a) => { if (a.act === 'next') { if (done) advance(); else { it.s++; save(); render(); } } };
     } else if (it.k === 'q') {
@@ -256,6 +262,7 @@
               if (rule && RULE[rule]) {
                 r.seq.splice(r.i + 1, 0, { k: 'reteach', rule });
                 const rq = remedialFor(rule, r, q.id);
+                it.added = 1;
                 if (rq) { const end = r.seq.length - 1; const at = Math.min(end, r.i + 5); r.seq.splice(at, 0, { k: 'q', id: rq.id, rem: 1 }); }
               }
             }
@@ -263,7 +270,7 @@
           }
         };
       } else {
-        shell(Object.assign(base, { body: feedbackBody(q, it.sel, it.conf, { showStem: true }), bar: '<button class="btn" data-act="next" style="width:100%">Next</button>' }));
+        shell(Object.assign(base, { body: feedbackBody(q, it.sel, it.conf, { showStem: true, added: it.added }), bar: '<button class="btn" data-act="next" style="width:100%">Next</button>' }));
         handler = (a) => { if (a.act === 'next') advance(); };
       }
     } else if (it.k === 'reteach') {
@@ -272,12 +279,12 @@
     } else if (it.k === 'check') {
       const answered = r.seq.filter((s) => s.k === 'q' && s.conf);
       const okN = answered.filter((s) => s.ok).length;
-      let h = `<div class="stack"><div class="kicker">Module ${m.order} · objective check</div><h1>${okN} of ${answered.length} correct</h1><div class="card">`;
+      let h = `<div class="stack"><div class="kicker">Module ${m.order} · objective check</div><h1>${okN} of ${answered.length} questions correct</h1><div class="card">`;
       m.objectives.forEach((o) => {
         const rel = answered.filter((s) => (QS[s.id].rules || []).some((x) => (o.rules || []).includes(x)));
         const k = rel.filter((s) => s.ok).length;
         const good = rel.length ? k / rel.length >= 0.7 : true;
-        h += `<div class="rrow"><div class="rh"><span>${md(o.text)}</span><span>${rel.length ? `${k}/${rel.length}` : '—'}</span></div><div class="small ${good ? 'muted' : 'note-warn'}">${rel.length ? (good ? '✓ Objective met' : '↻ Needs more practice — it will come back in Daily review') : 'Covered by the cards'}</div></div>`;
+        h += `<div class="rrow"><div class="rh"><span>${md(o.text)}</span><span>${rel.length ? `${k}/${rel.length}` : '✓'}</span></div><div class="small ${good ? 'muted' : 'note-warn'}">${rel.length ? (good ? '✓ Objective met' : '↻ Needs more practice — it will come back in Daily review') : '✓ Read in the cards'}</div></div>`;
       });
       h += '</div>';
       const over = answered.filter((s) => !s.ok && s.conf === 'sure').length;
@@ -329,7 +336,7 @@
     if (R.i >= R.ids.length) { R.done = 1; S.reviewLog.push({ day: R.day, n: R.ids.length, ok: R.ids.filter((id) => R.ans[id] && R.ans[id].ok).length }); save(); return reviewSummary(); }
     const q = QS[R.ids[R.i]];
     const a = (R.ans[q.id] = R.ans[q.id] || { sel: [] });
-    const base = { title: 'Daily review', sub: `Question ${R.i + 1} of ${R.ids.length}`, back: 'home', progress: pct(R.i, R.ids.length) };
+    const base = { title: 'Daily review', sub: `Question ${R.i + 1} of ${R.ids.length} · ~${Math.max(1, R.ids.length - R.i)} min left`, back: 'home', progress: pct(R.i, R.ids.length) };
     if (!a.conf) {
       shell(Object.assign(base, { body: questionBody(q, a.sel), bar: confBar(q, a.sel) }));
       handler = (x) => {
@@ -346,11 +353,11 @@
     const back = R.ids.filter((id) => { const a = R.ans[id]; return a && (!a.ok || a.conf === 'guess'); });
     const over = R.ids.filter((id) => { const a = R.ans[id]; return a && !a.ok && a.conf === 'sure'; }).length;
     let h = `<div class="stack"><div class="kicker">Daily review done</div><h1>${ok} of ${R.ids.length} correct</h1>`;
-    h += `<div class="stats"><div class="stat"><b>${back.length}</b><span>return tomorrow (wrong or guessed)</span></div><div class="stat"><b>${over}</b><span>wrong while "Sure"</span></div></div>`;
+    h += `<div class="stats"><div class="stat"><b>${back.length}</b><span>return tomorrow (wrong or guessed)</span></div><div class="stat"><b>${over}</b><span>wrong while "Sure" (overconfidence)</span></div></div>`;
     const rules = {}; back.forEach((id) => (QS[id].rules || []).forEach((r) => { rules[r] = 1; }));
     if (Object.keys(rules).length) h += `<div class="card"><div class="label">Rules to re-read</div><ul class="plain">${Object.keys(rules).map((r) => (RULE[r] ? `<li><strong>${r}</strong> ${esc(RULE[r].title)}</li>` : '')).join('')}</ul></div>`;
     h += '<p class="small muted">Come back tomorrow: questions you know well appear less and less often; mistakes and guesses return soon.</p></div>';
-    shell({ title: 'Daily review', back: 'home', progress: 100, body: h, bar: '<div class="row"><button class="btn sec" data-act="again">10 more</button><button class="btn" data-go="home">Done</button></div>' });
+    shell({ title: 'Daily review', back: 'home', progress: 100, body: h, bar: '<div class="row"><button class="btn sec" data-act="again">Another 10</button><button class="btn" data-go="home">Done</button></div>' });
     handler = (x) => { if (x.act === 'again') { S.review = buildReview(); S.review.again = 1; save(); render(); } };
   }
 
@@ -359,7 +366,7 @@
     const F = S.final;
     if (!F) {
       const prev = S.finalDone;
-      shell({ title: 'Final exam', back: 'home', body: `<div class="stack"><h1>Final exam</h1><p>${FINAL_IDS.length} mixed questions in exam style. About 35 minutes.</p><div class="card"><ul class="plain"><li><strong>No feedback</strong> until the end.</li><li>Rate your confidence on every answer, as before.</li><li>You can go back, change answers and flag questions.</li><li>You can close the app; the exam is saved.</li></ul></div>${prev ? `<div class="card flat"><p>Last attempt: <strong>${prev.score}%</strong>.</p><button class="btn sec" data-go="final/results" style="width:100%">See last results</button></div>` : ''}${courseProgress() < 100 ? '<p class="small note-warn">You have not finished all modules yet. The exam is most useful after the course.</p>' : ''}</div>`,
+      shell({ title: 'Final exam', back: 'home', body: `<div class="stack"><h1>Final exam</h1><p>${FINAL_IDS.length} mixed questions in exam style. About 45 minutes.</p><div class="card"><ul class="plain"><li><strong>No feedback</strong> until the end.</li><li>Rate your confidence on every answer, as before.</li><li>You can go back, change answers and flag questions.</li><li>You can close the app; the exam is saved.</li></ul></div>${prev ? `<div class="card flat"><p>Last attempt: <strong>${prev.score}%</strong>.</p><button class="btn sec" data-go="final/results" style="width:100%">See last results</button></div>` : ''}${courseProgress() < 100 ? '<p class="small note-warn">You have not finished all modules yet. The exam is most useful after the course.</p>' : ''}</div>`,
         bar: `<button class="btn" data-act="start" style="width:100%" ${FINAL_IDS.length ? '' : 'disabled'}>Start exam</button>` });
       handler = (a) => { if (a.act === 'start') { S.final = { order: shuffle(FINAL_IDS.slice()), i: 0, ans: {}, flag: {}, elapsed: 0, done: 0 }; save(); render(); } };
       if (arg === 'results' && prev) return finalResults(prev);
@@ -371,10 +378,10 @@
     const a = (F.ans[q.id] = F.ans[q.id] || { sel: [] });
     const answered = F.order.filter((id) => F.ans[id] && F.ans[id].conf).length;
     const flagged = !!F.flag[q.id];
-    const body = `<div class="stack">${questionBody(q, a.sel)}<div class="row"><button class="btn text" data-act="flag">${flagged ? '⚑ Flagged — tap to clear' : '⚐ Flag for later'}</button></div>${a.conf ? `<p class="small muted center">Answered · confidence: ${a.conf}. Tap an option to change it.</p>` : ''}</div>`;
-    shell({ title: 'Final exam', sub: `Question ${F.i + 1} of ${F.order.length} · ${answered} answered · ${fmt(F.elapsed)}`, back: 'home', progress: pct(answered, F.order.length), body,
+    const body = `<div class="stack">${questionBody(q, a.sel)}${a.conf ? `<p class="small muted center">Answered · confidence: ${a.conf}. Tap an option to change it.</p>` : ''}</div>`;
+    shell({ title: 'Final exam', sub: `${F.i + 1} of ${F.order.length} · ${fmt(F.elapsed)} elapsed`, back: 'home', progress: pct(answered, F.order.length), body,
       right: '<button class="btn text narrow" data-go="final/overview" style="min-height:48px;font-size:.9375rem">Overview</button>',
-      bar: `${confBar(q, a.sel)}<div class="row" style="margin-top:8px"><button class="btn text" data-act="prev" ${F.i ? '' : 'disabled'}>← Previous</button><button class="btn text" data-act="skip">${F.i < F.order.length - 1 ? 'Skip →' : 'Overview →'}</button></div>` });
+      bar: `${confBar(q, a.sel)}<div class="row nav"><button class="btn text" data-act="prev" ${F.i ? '' : 'disabled'}>← Previous</button><button class="btn text" data-act="flag" aria-pressed="${flagged}">${flagged ? '⚑ Flagged' : '⚐ Flag'}</button><button class="btn text" data-act="skip">${F.i < F.order.length - 1 ? 'Skip →' : 'Overview →'}</button></div>` });
     handler = (x) => {
       if (x.opt != null) { toggleSel(q, a.sel, +x.opt); a.conf = null; save(); render(true); }
       if (x.conf && a.sel.length === need(q)) { a.conf = x.conf; if (F.i < F.order.length - 1) F.i++; else { save(); return go('final/overview'); } save(); render(); }
@@ -390,15 +397,17 @@
   function finalOverview() {
     const F = S.final;
     const answered = F.order.filter((id) => F.ans[id] && F.ans[id].conf).length;
-    let h = `<div class="stack"><h1>${answered} of ${F.order.length} answered</h1><p class="small muted">Tap a number to open the question. ⚑ = flagged.</p><div class="grid40">`;
+    let h = `<div class="stack"><h1>${answered} of ${F.order.length} answered</h1><p class="small muted">Tap a number to open the question.<br>Filled = answered · dashed = not answered · <span style="white-space:nowrap">⚑ flagged</span></p><div class="grid40">`;
     F.order.forEach((id, i) => { h += `<button class="gq${F.ans[id] && F.ans[id].conf ? ' ans' : ''}${F.flag[id] ? ' flag' : ''}" data-act="goto" data-n="${i}">${i + 1}</button>`; });
     h += '</div></div>';
     const left = F.order.length - answered;
-    shell({ title: 'Final exam', sub: 'Overview', back: 'final', body: h, bar: `<div class="hint">${left ? left + ' unanswered questions will count as wrong.' : 'All questions answered.'}</div><div class="row"><button class="btn sec" data-go="final">Back to questions</button><button class="btn" data-act="finish">Finish exam</button></div>` });
+    shell({ title: 'Final exam', sub: 'Overview', back: 'final', body: h, bar: `<div class="hint">${left ? left + ' unanswered questions will count as wrong.' : 'All questions answered.'}</div><div class="row"><button class="btn sec" data-go="final">Back</button><button class="btn" data-act="finish">Finish exam</button></div>` });
+    let armedAt = 0;
     handler = (x) => {
       if (x.act === 'goto') { F.i = +x.n; save(); go('final'); }
       if (x.act === 'finish') {
-        if (left && !F.confirm) { F.confirm = 1; $('.bar .hint').innerHTML = `<span class="note-warn">${left} unanswered. Tap "Finish exam" again to confirm.</span>`; return; }
+        if (left && !armedAt) { armedAt = Date.now(); const b = $('.bar [data-act="finish"]'); b.textContent = `Finish with ${left} unanswered`; b.classList.add('warnfill'); $('.bar .hint').innerHTML = `<span class="note-warn">${left} unanswered questions will count as wrong. "Back" returns to the exam.</span>`; fitBar(); return; }
+        if (left && Date.now() - armedAt < 600) return;
         const res = { t: now(), order: F.order, ans: {}, elapsed: F.elapsed };
         let ok = 0;
         F.order.forEach((id) => { const a = F.ans[id]; const done = a && a.conf; const good = done && isRight(QS[id], a.sel); res.ans[id] = { sel: done ? a.sel : [], conf: done ? a.conf : 'none', ok: good ? 1 : 0 }; if (good) ok++; if (done) record(id, good, a.conf); });
@@ -413,12 +422,14 @@
     const lucky = ids.filter((id) => res.ans[id].ok && res.ans[id].conf === 'guess');
     const by = {};
     ids.forEach((id) => (QS[id].rules || []).forEach((r) => { const o = (by[r] = by[r] || { n: 0, ok: 0, over: 0 }); o.n++; o.ok += res.ans[id].ok; if (!res.ans[id].ok && res.ans[id].conf === 'sure') o.over++; }));
-    let h = `<div class="stack-lg"><div><div class="kicker">Final exam result</div><h1>${res.score}% · ${res.ok} of ${ids.length}</h1><p class="small muted">${fmt(res.elapsed)} · PMI does not publish a pass mark; most instructors advise aiming for 75% or more on practice exams.</p></div>`;
+    let h = `<div class="stack-lg"><div><div class="kicker">Final exam result</div><h1>${res.score}% · ${res.ok} of ${ids.length}</h1><p class="small muted">Time: ${fmt(res.elapsed)} · PMI does not publish a pass mark; most instructors advise aiming for 75% or more on practice exams.</p></div>`;
     h += `<div class="stats"><div class="stat"><b>${over.length}</b><span>wrong while "Sure" (overconfidence)</span></div><div class="stat"><b>${lucky.length}</b><span>right by guessing (go to review)</span></div></div>`;
-    h += '<div><h3 style="margin-bottom:6px">Accuracy by rule</h3><div class="card">';
-    Object.keys(by).sort((a, b) => by[a].ok / by[a].n - by[b].ok / by[b].n).forEach((r) => { const o = by[r]; h += `<div class="rrow"><div class="rh"><span><strong>${r}</strong> ${esc(RULE[r] ? RULE[r].title : '')}</span><span>${o.ok}/${o.n}</span></div><div class="mini"><i style="width:${pct(o.ok, o.n)}%"></i></div>${o.over ? `<div class="small note-warn">Overconfident on ${o.over}</div>` : ''}</div>`; });
-    h += '</div></div><div><h3 style="margin-bottom:10px">Questions — tap to see the explanation</h3><div class="grid40">';
+    const wrongN = ids.length - res.ok;
+    h += `<div><h3 style="margin-bottom:10px">${wrongN ? `Review the ${wrongN} wrong answer${wrongN > 1 ? 's' : ''}` : 'Questions'} — tap a number</h3><div class="grid40">`;
     ids.forEach((id, i) => { h += `<button class="gq ${res.ans[id].ok ? 'ok' : 'no'}" data-go="finalq/${i}" aria-label="Question ${i + 1} ${res.ans[id].ok ? 'correct' : 'wrong'}">${res.ans[id].ok ? '✓' : '✕'} ${i + 1}</button>`; });
+    h += '</div></div>';
+    h += '<div><h3 style="margin-bottom:6px">Accuracy by rule — weakest first</h3><div class="card">';
+    Object.keys(by).sort((a, b) => by[a].ok / by[a].n - by[b].ok / by[b].n).forEach((r) => { const o = by[r]; h += `<div class="rrow"><div class="rh"><span><strong>${r}</strong> ${esc(RULE[r] ? RULE[r].title : '')}</span><span>${o.ok}/${o.n}</span></div><div class="mini"><i style="width:${pct(o.ok, o.n)}%"></i></div>${o.over ? `<div class="small note-warn">Overconfident on ${o.over}</div>` : ''}</div>`; });
     h += '</div></div></div>';
     shell({ title: 'Final exam', sub: 'Results', back: 'home', body: h, bar: '<div class="row"><button class="btn sec" data-act="retake">Retake</button><button class="btn" data-go="home">Home</button></div>' });
     handler = (x) => { if (x.act === 'retake') { S.final = { order: shuffle(FINAL_IDS.slice()), i: 0, ans: {}, flag: {}, elapsed: 0, done: 0 }; save(); go('final'); } };
@@ -438,7 +449,7 @@
       h += `<details class="rule"><summary><span class="rid">${esc(r.id)}</span><span style="flex:1">${esc(r.title)}</span>${ICON.chev}</summary><div class="rb"><p>${md(r.rule)}</p>`;
       if (r.triggers && r.triggers.length) h += `<div><div class="label">Trigger words</div><div class="chips" style="margin-top:6px">${r.triggers.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</div></div>`;
       if (r.exceptions && r.exceptions.length) h += `<div><div class="label">When it does not apply</div><ul class="plain">${r.exceptions.map((e) => `<li>${md(e)}</li>`).join('')}</ul></div>`;
-      if (r.eco) h += `<p class="small muted">ECO: ${esc(r.eco)}${r.pmbok8 ? ' · PMBOK 8: ' + esc(r.pmbok8) : ''}</p>`;
+      if (r.eco) h += `<p class="small muted">ECO: ${esc(r.eco)}${r.pmbok8 && !/^CHECK/.test(r.pmbok8) ? ' · PMBOK 8: ' + esc(r.pmbok8) : ''}</p>`;
       if (m) h += `<button class="btn sec" data-go="module/${m.id}" style="width:100%">Open module ${m.order}: ${esc(m.short || m.title)}</button>`;
       h += '</div></details>';
     });
@@ -452,7 +463,7 @@
     else {
       h += `<div class="stats"><div class="stat"><b>${pct(st.ok, st.n)}%</b><span>correct (${st.ok} of ${st.n})</span></div><div class="stat"><b>${st.sure ? pct(st.over, st.sure) : 0}%</b><span>of "Sure" answers were wrong (overconfidence)</span></div><div class="stat"><b>${st.lucky}</b><span>right by guessing</span></div><div class="stat"><b>${S.reviewLog.length}</b><span>daily reviews done</span></div></div>`;
       h += '<div><h3 style="margin-bottom:6px">Accuracy by rule — weakest first</h3><div class="card">';
-      Object.keys(st.byRule).sort((a, b) => st.byRule[a].ok / st.byRule[a].n - st.byRule[b].ok / st.byRule[b].n).forEach((r) => { const o = st.byRule[r]; if (!RULE[r]) return; h += `<div class="rrow"><div class="rh"><span><strong>${r}</strong> ${esc(RULE[r].title)}</span><span>${pct(o.ok, o.n)}%</span></div><div class="mini"><i style="width:${pct(o.ok, o.n)}%"></i></div><div class="small ${o.over ? 'note-warn' : 'muted'}">${o.ok} of ${o.n} correct${o.over ? ` · overconfident on ${o.over}` : ''}</div></div>`; });
+      Object.keys(st.byRule).sort((a, b) => st.byRule[a].ok / st.byRule[a].n - st.byRule[b].ok / st.byRule[b].n).forEach((r) => { const o = st.byRule[r]; if (!RULE[r]) return; h += `<div class="rrow"><div class="rh"><span><strong>${r}</strong> ${esc(RULE[r].title)}</span><span>${pct(o.ok, o.n)}%</span></div><div class="mini"><i style="width:${pct(o.ok, o.n)}%"></i></div><div class="small muted">${o.ok} of ${o.n} correct${o.over ? ` · <span class="note-warn">overconfident on ${o.over}</span>` : ''}</div></div>`; });
       h += '</div></div>';
     }
     if (S.finalDone) h += `<button class="btn sec" data-go="final/results" style="width:100%">Final exam results (${S.finalDone.score}%)</button>`;
@@ -461,11 +472,12 @@
   };
   screens.settings = function () {
     const seg = ['system', 'light', 'dark'].map((t) => `<button data-act="theme" data-t="${t}" class="${S.theme === t ? 'on' : ''}" aria-pressed="${S.theme === t}">${t[0].toUpperCase() + t.slice(1)}</button>`).join('');
-    shell({ title: 'Settings', back: 'home', body: `<div class="stack-lg"><div class="stack"><h3>Appearance</h3><div class="seg">${seg}</div><p class="small muted">"System" follows your phone's light or dark setting.</p></div><div class="stack"><h3>Your data</h3><p class="small muted">Progress is stored only on this phone. The app never connects to the internet.</p><button class="btn danger" data-act="reset" style="width:100%">Reset all progress</button><p class="small note-warn" id="resetmsg"></p></div><p class="small muted">Version ${esc(window.APP_VERSION || '')}</p></div>` });
-    let armed = false;
+    shell({ title: 'Settings', back: 'home', body: `<div class="stack-lg"><div class="stack"><h3>Appearance</h3><div class="seg">${seg}</div><p class="small muted">"System" follows your phone's light or dark setting.</p></div><div class="stack"><h3>Your data</h3><p class="small muted">Progress is stored only on this phone. The app never connects to the internet.</p><p class="small note-warn" id="resetmsg"></p><div class="row"><button class="btn sec" data-act="cancelreset" id="resetcancel" hidden>Cancel</button><button class="btn danger" data-act="reset">Reset all progress</button></div></div><p class="small muted">Version ${esc(window.APP_VERSION || '')}</p></div>` });
+    let armed = 0;
     handler = (a) => {
       if (a.act === 'theme') { S.theme = a.t; save(); applyTheme(); render(true); }
-      if (a.act === 'reset') { if (!armed) { armed = true; $('#resetmsg').textContent = 'This deletes all answers and progress. Tap the button again to confirm.'; } else { const th = S.theme; S = fresh(); S.theme = th; save(); go('home'); } }
+      if (a.act === 'cancelreset') return render(true);
+      if (a.act === 'reset') { if (!armed) { armed = Date.now(); $('#resetmsg').textContent = 'This deletes all answers and progress on this phone. It cannot be undone.'; const b = $('[data-act="reset"]'); b.textContent = 'Yes, delete everything'; b.classList.add('warnfill'); $('#resetcancel').hidden = false; } else if (Date.now() - armed < 600) { return; } else { const th = S.theme; S = fresh(); S.theme = th; save(); go('home'); } }
     };
   };
 
