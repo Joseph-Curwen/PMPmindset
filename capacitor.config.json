@@ -1,0 +1,7 @@
+{
+  "appId": "com.pmpmindset.app",
+  "appName": "PMP Mindset",
+  "webDir": "www",
+  "android": { "backgroundColor": "#14181B" },
+  "plugins": { "SystemBars": { "insetsHandling": "css" } }
+}

@@ -1,0 +1,15 @@
+# Source materials are copyrighted (instructor notes, PMI documents): never commit them
+sources/
+*.pdf
+*.PDF
+node_modules/
+www/
+*.log
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+.DS_Store
