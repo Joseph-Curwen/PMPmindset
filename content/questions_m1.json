@@ -1,156 +1,511 @@
 [
-  {
-    "id": "m1-q01", "pool": "module", "module": "m1", "type": "single",
-    "stem": "A pharmaceutical company is installing a new packaging line under a baselined plan. During the performance qualification run, the line rejects 6% of cartons, well above the agreed limit. The validation lead reports the result to the project manager. What should the project manager do first?",
-    "options": [
-      { "text": "Ask the equipment supplier to replace the carton inspection unit.", "correct": false, "why": "This is a fix chosen before anyone knows why cartons are rejected." },
-      { "text": "Inform the sponsor that the go-live date is likely to be missed.", "correct": false, "why": "Nothing yet shows the date is lost; reporting a delay before understanding the failure is premature." },
-      { "text": "Review the run data with the validation lead to understand the failure.", "correct": true, "why": "The stem asks for the first step and the cause is unknown, so the first step is to understand what happened with the person who has the data." },
-      { "text": "Raise a change request to extend the qualification phase.", "correct": false, "why": "A change request needs a known impact; that depends on the cause, which is not yet known." }
-    ],
-    "rules": ["R01", "R04"], "approach": "predictive", "domain": "Process", "task": 7, "pmbok8": "CHECK", "difficulty": 1, "pair": "P-m1-1",
-    "hints": [ { "label": "Stem", "text": "**First**: several options may be valid later; find the earliest step." }, { "label": "Approach", "text": "Baselined plan, qualification phase: predictive." } ],
-    "trap": "With a failed test in front of you, replacing the suspect part feels decisive. It skips the step that tells you which part is at fault."
+ {
+  "id": "m1-q01",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "A pharmaceutical company is installing a new packaging line under a baselined plan. During the performance qualification run, the line rejects 6% of cartons, well above the agreed limit. The validation lead reports the result to the project manager. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Ask the equipment supplier to replace the carton inspection unit.",
+    "correct": false,
+    "why": "This is a fix chosen before anyone knows why cartons are rejected."
+   },
+   {
+    "text": "Inform the sponsor that the go-live date is likely to be missed.",
+    "correct": false,
+    "why": "Nothing yet shows the date is lost; reporting a delay before understanding the failure is premature."
+   },
+   {
+    "text": "Review the run data with the validation lead to understand the failure.",
+    "correct": true,
+    "why": "The stem asks for the first step and the cause is unknown, so the first step is to understand what happened with the person who has the data."
+   },
+   {
+    "text": "Raise a change request to extend the qualification phase.",
+    "correct": false,
+    "why": "A change request needs a known impact; that depends on the cause, which is not yet known."
+   }
+  ],
+  "rules": [
+   "R01",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m1-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "**First**: several options may be valid later; find the earliest step."
+   },
+   {
+    "label": "Approach",
+    "text": "Baselined plan, qualification phase: predictive."
+   }
+  ],
+  "trap": "With a failed test in front of you, replacing the suspect part feels decisive. It skips the step that tells you which part is at fault."
+ },
+ {
+  "id": "m1-q02",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "A pharmaceutical company is installing a new packaging line under a baselined plan. During the performance qualification run, the line rejects 6% of cartons, well above the agreed limit. The cause is traced to carton stock that was never tried on the line before qualification. What should the project manager have done to prevent this?",
+  "options": [
+   {
+    "text": "Planned trial runs with production materials ahead of the qualification.",
+    "correct": true,
+    "why": "The stem asks for prevention. Building an earlier check into the plan would have exposed the material problem before the formal run."
+   },
+   {
+    "text": "Reviewed the run data with the validation lead to find the cause.",
+    "correct": false,
+    "why": "That is the right reaction after the failure, and the cause is already known. It prevents nothing."
+   },
+   {
+    "text": "Added contingency time after the qualification run for rework.",
+    "correct": false,
+    "why": "A buffer absorbs the consequence; it does not stop the failure from happening."
+   },
+   {
+    "text": "Required the supplier to attend the qualification run in person.",
+    "correct": false,
+    "why": "The supplier's presence would not have changed the carton stock used."
+   }
+  ],
+  "rules": [
+   "R01"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m1-1",
+  "exception": "'Should have done' points to the past. An option that is correct as a first reaction is wrong here.",
+  "trap": "Reviewing the run data is the right first reaction to a failed run, so it looks right here too. This stem asks what would have prevented the failure."
+ },
+ {
+  "id": "m1-q03",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "A government agency is replacing its permit-processing system using a predictive approach. A new privacy rule requires an additional consent screen. The project manager and the team have assessed the work: three weeks of effort and a change to two interfaces, documented with options. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Meet the legal department to confirm how the rule should be interpreted.",
+    "correct": false,
+    "why": "The requirement is stated as known and the assessment is complete; nothing in the stem suggests doubt about the rule."
+   },
+   {
+    "text": "Add the consent screen to the scope statement and inform the team.",
+    "correct": false,
+    "why": "This changes the baseline before the change is approved."
+   },
+   {
+    "text": "Ask the team to begin the interface changes to protect the schedule.",
+    "correct": false,
+    "why": "Work on an unapproved change is not authorised, even when the change is mandatory."
+   },
+   {
+    "text": "Submit the documented change request to the change control board.",
+    "correct": true,
+    "why": "The analysis is done, so the next step in the change control process is the formal request for a decision."
+   }
+  ],
+  "rules": [
+   "R01",
+   "R13"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "The assess-first habit does not apply when the stem says the assessment has been done.",
+  "trap": "Because compliance is mandatory, starting the work at once feels responsible. Mandatory changes still go through the process; the decision is then about how and when, not whether."
+ },
+ {
+  "id": "m1-q04",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "Two senior engineers on a tunnelling project disagree about the sequence of the ventilation works. The disagreement surfaced this week and the design decision is due next month. The project plan is baselined. Which action should the project manager avoid?",
+  "options": [
+   {
+    "text": "Meeting both engineers to understand the reasoning behind each position.",
+    "correct": false,
+    "why": "Understanding the source of a conflict is the expected first move; nothing to avoid here."
+   },
+   {
+    "text": "Choosing one sequence personally and instructing both engineers to follow it.",
+    "correct": true,
+    "why": "This forces a decision on a technical matter where the engineers are the experts, with time available and no attempt at a joint resolution."
+   },
+   {
+    "text": "Asking both engineers to compare their options against the project objectives.",
+    "correct": false,
+    "why": "Anchoring the discussion in project objectives is a collaborative way to resolve it."
+   },
+   {
+    "text": "Asking both engineers to agree on how the decision will be reached.",
+    "correct": false,
+    "why": "Agreeing a way to decide is a collaborative step that keeps the decision with the experts."
+   }
+  ],
+  "rules": [
+   "R01",
+   "R12"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "Read quickly, this looks like 'what should the project manager do', and understanding both positions is a textbook answer to that. The stem asks for the action to avoid."
+ },
+ {
+  "id": "m1-q05",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "A utility is building a substation with baselined scope, schedule and budget. The grid regulator has published a rule, already in force, requiring an additional protection relay on all new substations. The requirement is confirmed to apply. What should the project manager do?",
+  "options": [
+   {
+    "text": "Record the new rule in the risk register and monitor developments.",
+    "correct": false,
+    "why": "The rule is in force and confirmed to apply; it is a requirement now, not an uncertain future event."
+   },
+   {
+    "text": "Assess the impact with the team and raise a change request.",
+    "correct": true,
+    "why": "In a predictive project a confirmed new requirement changes the baseline, so it is assessed and taken through change control."
+   },
+   {
+    "text": "Ask the design lead to add the relay to the next drawing revision.",
+    "correct": false,
+    "why": "This implements a baseline change without assessment or approval."
+   },
+   {
+    "text": "Request an exemption from the regulator because the design is complete.",
+    "correct": false,
+    "why": "Compliance is mandatory; seeking a way around it is not the project manager's first move and nothing suggests an exemption exists."
+   }
+  ],
+  "rules": [
+   "R02",
+   "R13"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m1-2",
+  "trap": "'Regulation' and 'risk register' sit close together in memory. A regulation that might come is a risk; one already in force is scope."
+ },
+ {
+  "id": "m1-q06",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "A utility is developing a substation monitoring application. The team delivers working software every two weeks from a backlog ordered by a product owner. The grid regulator has published a rule, already in force, requiring an additional alarm report. The requirement is confirmed to apply. What should the project manager do?",
+  "options": [
+   {
+    "text": "Raise a change request and present it to the change control board.",
+    "correct": false,
+    "why": "Nothing in the stem describes baselines or a change control board; this team manages change through its backlog."
+   },
+   {
+    "text": "Ask the team to stop current work and build the report immediately.",
+    "correct": false,
+    "why": "It bypasses the product owner and disrupts the iteration without anyone having weighed the priority."
+   },
+   {
+    "text": "Add the report to the release plan and inform the stakeholders.",
+    "correct": false,
+    "why": "The project manager would be deciding content and timing that the product owner is accountable for."
+   },
+   {
+    "text": "Ask the product owner to add the report to the backlog and order it.",
+    "correct": true,
+    "why": "In an agile project a new requirement, even a mandatory one, enters the backlog and the product owner sets its order."
+   }
+  ],
+  "rules": [
+   "R02",
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m1-2",
+  "exception": "A mandatory requirement will be ranked high, but it is still the product owner who orders the backlog.",
+  "trap": "A regulator and a mandatory requirement suggest a formal change request. The governance follows the approach, not the industry: here it is the backlog."
+ },
+ {
+  "id": "m1-q07",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "case": {
+   "id": "C-m1",
+   "text": "A regional hospital is replacing its patient-monitoring system. The bedside hardware is installed by a vendor under a fixed-price contract with a baselined schedule. The alarm-configuration software is built by an internal team in two-week iterations, with a senior nurse as product owner."
   },
-  {
-    "id": "m1-q02", "pool": "module", "module": "m1", "type": "single",
-    "stem": "A pharmaceutical company is installing a new packaging line under a baselined plan. During the performance qualification run, the line rejects 6% of cartons, well above the agreed limit. The cause is traced to carton stock that was never tried on the line before qualification. What should the project manager have done to prevent this?",
-    "options": [
-      { "text": "Planned trial runs with production materials ahead of the qualification.", "correct": true, "why": "The stem asks for prevention. Building an earlier check into the plan would have exposed the material problem before the formal run." },
-      { "text": "Reviewed the run data with the validation lead to find the cause.", "correct": false, "why": "That is the right reaction after the failure, and the cause is already known. It prevents nothing." },
-      { "text": "Added contingency time after the qualification run for rework.", "correct": false, "why": "A buffer absorbs the consequence; it does not stop the failure from happening." },
-      { "text": "Required the supplier to attend the qualification run in person.", "correct": false, "why": "The supplier's presence would not have changed the carton stock used." }
-    ],
-    "rules": ["R01"], "approach": "predictive", "domain": "Process", "task": 7, "pmbok8": "CHECK", "difficulty": 2, "pair": "P-m1-1",
-    "exception": "'Should have done' points to the past. An option that is correct as a first reaction is wrong here.",
-    "trap": "Option B was the right answer to the previous question. The scenario is the same; the last sentence is not."
+  "stem": "A ward manager stops one of the developers in the corridor and asks for a distinct alarm tone for paediatric beds. The developer mentions it to the project manager. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the ward manager to take the request to the product owner.",
+    "correct": true,
+    "why": "The software is the agile component. Requests go to the product owner, who decides whether and when they enter the backlog."
+   },
+   {
+    "text": "Prepare a change request for the hospital's change control board.",
+    "correct": false,
+    "why": "That is the path for the baselined hardware contract, not for the iteratively developed software."
+   },
+   {
+    "text": "Let the developer decide whether it fits into the current iteration.",
+    "correct": false,
+    "why": "Developers decide how to build; what gets built and in which order is the product owner's call."
+   },
+   {
+    "text": "Record the request in the issue log and review it at the next phase gate.",
+    "correct": false,
+    "why": "A new feature idea is not an issue, and the agile component has no phase gate to wait for."
+   }
+  ],
+  "rules": [
+   "R02",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m1-3",
+  "trap": "In a hospital everything feels formal, so the change control board looks safest. Check which component the request touches."
+ },
+ {
+  "id": "m1-q08",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "case": {
+   "id": "C-m1",
+   "text": "A regional hospital is replacing its patient-monitoring system. The bedside hardware is installed by a vendor under a fixed-price contract with a baselined schedule. The alarm-configuration software is built by an internal team in two-week iterations, with a senior nurse as product owner."
   },
-  {
-    "id": "m1-q03", "pool": "module", "module": "m1", "type": "single",
-    "stem": "A government agency is replacing its permit-processing system using a predictive approach. A new privacy rule requires an additional consent screen. The project manager and the team have assessed the work: three weeks of effort and a change to two interfaces, documented with options. What should the project manager do next?",
-    "options": [
-      { "text": "Meet the legal department to confirm how the rule should be interpreted.", "correct": false, "why": "The requirement is stated as known and the assessment is complete; nothing in the stem suggests doubt about the rule." },
-      { "text": "Add the consent screen to the scope statement and inform the team.", "correct": false, "why": "This changes the baseline before the change is approved." },
-      { "text": "Ask the team to begin the interface changes to protect the schedule.", "correct": false, "why": "Work on an unapproved change is not authorised, even when the change is mandatory." },
-      { "text": "Submit the documented change request to the change control board.", "correct": true, "why": "The analysis is done, so the next step in the change control process is the formal request for a decision." }
-    ],
-    "rules": ["R01", "R13"], "approach": "predictive", "domain": "Business Environment", "task": 3, "pmbok8": "CHECK", "difficulty": 2, "pair": null,
-    "exception": "The assess-first habit does not apply when the stem says the assessment has been done.",
-    "trap": "Because compliance is mandatory, starting the work at once feels responsible. Mandatory changes still go through the process; they are just certain to be approved."
-  },
-  {
-    "id": "m1-q04", "pool": "module", "module": "m1", "type": "single",
-    "stem": "Two senior engineers on a tunnelling project disagree about the sequence of the ventilation works. The disagreement has started to hold up a design decision. Which action should the project manager avoid?",
-    "options": [
-      { "text": "Meeting both engineers to understand the reasoning behind each position.", "correct": false, "why": "Understanding the source of a conflict is the expected first move; nothing to avoid here." },
-      { "text": "Choosing one sequence personally and instructing both engineers to follow it.", "correct": true, "why": "This forces a decision on a technical matter where the engineers are the experts, before any attempt at a joint resolution." },
-      { "text": "Asking both engineers to compare their options against the project objectives.", "correct": false, "why": "Anchoring the discussion in project objectives is a collaborative way to resolve it." },
-      { "text": "Reminding both engineers of the working agreements in the team charter.", "correct": false, "why": "Referring to agreed ground rules is an accepted step in managing conflict." }
-    ],
-    "rules": ["R01", "R12"], "approach": "predictive", "domain": "People", "task": 2, "pmbok8": "CHECK", "difficulty": 1, "pair": null,
-    "trap": "Read quickly, this looks like 'what should the PM do', and option A is a textbook answer to that. The stem asks for the action to avoid."
-  },
-  {
-    "id": "m1-q05", "pool": "module", "module": "m1", "type": "single",
-    "stem": "A utility is building a substation with baselined scope, schedule and budget. The grid regulator has published a rule, already in force, requiring an additional protection relay on all new substations. The requirement is confirmed to apply. What should the project manager do?",
-    "options": [
-      { "text": "Record the new rule in the risk register and monitor developments.", "correct": false, "why": "The rule is in force and confirmed to apply; it is a requirement now, not an uncertain future event." },
-      { "text": "Assess the impact with the team and raise a change request.", "correct": true, "why": "In a predictive project a confirmed new requirement changes the baseline, so it is assessed and taken through change control." },
-      { "text": "Ask the design lead to add the relay to the next drawing revision.", "correct": false, "why": "This implements a baseline change without assessment or approval." },
-      { "text": "Request an exemption from the regulator because the design is complete.", "correct": false, "why": "Compliance is mandatory; seeking a way around it is not the project manager's first move and nothing suggests an exemption exists." }
-    ],
-    "rules": ["R02", "R13"], "approach": "predictive", "domain": "Business Environment", "task": 8, "pmbok8": "CHECK", "difficulty": 2, "pair": "P-m1-2",
-    "trap": "'Regulation' and 'risk register' sit close together in memory. A regulation that might come is a risk; one already in force is scope."
-  },
-  {
-    "id": "m1-q06", "pool": "module", "module": "m1", "type": "single",
-    "stem": "A utility is developing a substation monitoring application. The team delivers working software every two weeks from an ordered backlog. The grid regulator has published a rule, already in force, requiring an additional alarm report. The requirement is confirmed to apply. What should the project manager do?",
-    "options": [
-      { "text": "Raise a change request and present it to the change control board.", "correct": false, "why": "Nothing in the stem describes baselines or a change control board; this team manages change through its backlog." },
-      { "text": "Ask the team to stop current work and build the report immediately.", "correct": false, "why": "It bypasses the product owner and disrupts the iteration without anyone having weighed the priority." },
-      { "text": "Add the report to the release plan and inform the stakeholders.", "correct": false, "why": "The project manager would be deciding content and timing that the product owner is accountable for." },
-      { "text": "Work with the product owner to add the requirement to the backlog and prioritise it.", "correct": true, "why": "In an agile project a new requirement, even a mandatory one, enters the backlog and the product owner sets its order." }
-    ],
-    "rules": ["R02", "R16"], "approach": "agile", "domain": "Business Environment", "task": 8, "pmbok8": "CHECK", "difficulty": 2, "pair": "P-m1-2",
-    "exception": "A mandatory requirement will be ranked high, but it is still the product owner who orders the backlog.",
-    "trap": "The previous question had the same regulator and the answer was a change request. The governance follows the approach, not the industry."
-  },
-  {
-    "id": "m1-q07", "pool": "module", "module": "m1", "type": "single",
-    "case": { "id": "C-m1", "text": "A regional hospital is replacing its patient-monitoring system. The bedside hardware is installed by a vendor under a fixed-price contract with a baselined schedule. The alarm-configuration software is built by an internal team in two-week iterations, with a senior nurse as product owner." },
-    "stem": "A ward manager stops one of the developers in the corridor and asks for a distinct alarm tone for paediatric beds. The developer mentions it to the project manager. What should the project manager do?",
-    "options": [
-      { "text": "Ask the ward manager to take the request to the product owner.", "correct": true, "why": "The software is the agile component. Requests go to the product owner, who decides whether and when they enter the backlog." },
-      { "text": "Prepare a change request for the hospital's change control board.", "correct": false, "why": "That is the path for the baselined hardware contract, not for the iteratively developed software." },
-      { "text": "Let the developer decide whether it fits into the current iteration.", "correct": false, "why": "Developers decide how to build; what gets built and in which order is the product owner's call." },
-      { "text": "Record the request in the issue log and review it at the next phase gate.", "correct": false, "why": "A new feature idea is not an issue, and the agile component has no phase gate to wait for." }
-    ],
-    "rules": ["R02", "R18"], "approach": "hybrid", "domain": "Business Environment", "task": 3, "pmbok8": "CHECK", "difficulty": 2, "pair": "P-m1-3",
-    "trap": "In a hospital everything feels formal, so the change control board looks safest. Check which component the request touches."
-  },
-  {
-    "id": "m1-q08", "pool": "module", "module": "m1", "type": "single",
-    "case": { "id": "C-m1", "text": "A regional hospital is replacing its patient-monitoring system. The bedside hardware is installed by a vendor under a fixed-price contract with a baselined schedule. The alarm-configuration software is built by an internal team in two-week iterations, with a senior nurse as product owner." },
-    "stem": "The hardware vendor proposes supplying a newer monitor model than the one specified, at the same price, because the specified model has a long lead time. What should the project manager do?",
-    "options": [
-      { "text": "Ask the product owner to prioritise the substitution in the backlog.", "correct": false, "why": "The hardware is not managed through the backlog; it is contractual, baselined scope." },
-      { "text": "Accept the newer model, since the price is unchanged and it avoids delay.", "correct": false, "why": "Same price does not mean same impact; accepting it changes specified scope without assessment or approval." },
-      { "text": "Assess the substitution and process it through the contract's change control.", "correct": true, "why": "The hardware is the predictive, contractual component: a change to the specified item is assessed and formally approved." },
-      { "text": "Decline the proposal, because the contract specifies the original model.", "correct": false, "why": "Refusing outright ignores an option that may protect the schedule; the proposal deserves assessment." }
-    ],
-    "rules": ["R02", "R18", "R13"], "approach": "hybrid", "domain": "Process", "task": 5, "pmbok8": "CHECK", "difficulty": 2, "pair": "P-m1-3",
-    "trap": "A free upgrade that saves time looks like an obvious yes. A different model can affect interfaces, training and certification; someone has to check and approve."
-  },
-  {
-    "id": "m1-q09", "pool": "module", "module": "m1", "type": "single",
-    "stem": "During a site walk on an office refurbishment, the project manager notices that the inspection tag on a scaffold in use expired four days ago. Two workers are on the scaffold. The work on that elevation is on the critical path. What should the project manager do?",
-    "options": [
-      { "text": "Have work on the scaffold stopped immediately until it has been inspected.", "correct": true, "why": "An uninspected scaffold in use is a safety and legal breach. Making it safe comes before any analysis or schedule concern." },
-      { "text": "Assess how a re-inspection would affect the critical path before deciding.", "correct": false, "why": "Analysis first is the usual pattern, but not while people are exposed to a hazard." },
-      { "text": "Ask the site supervisor to arrange an inspection at the end of the shift.", "correct": false, "why": "This leaves workers on uninspected equipment for the rest of the shift." },
-      { "text": "Record the expired tag in the issue log and raise it at the next site meeting.", "correct": false, "why": "Logging is fine, but deferring action on a present danger is not." }
-    ],
-    "rules": ["R03", "R24"], "approach": "predictive", "domain": "Business Environment", "task": 2, "pmbok8": "CHECK", "difficulty": 2, "pair": null,
-    "exception": "Two shortcuts fail here: 'pick the assess option' and 'eliminate answers containing immediately'. Safety overrides both.",
-    "trap": "The mention of the critical path invites you to protect the schedule. It is there as a distractor."
-  },
-  {
-    "id": "m1-q10", "pool": "module", "module": "m1", "type": "single",
-    "stem": "A wind farm project identified the risk that the main crane supplier might withdraw. The risk register contains an approved response: engage a pre-qualified second supplier, funded from contingency reserve. The supplier has now withdrawn. What should the project manager do?",
-    "options": [
-      { "text": "Analyse the effect of the withdrawal on the schedule before taking action.", "correct": false, "why": "The risk was analysed when the response was planned; repeating the analysis delays a response that is already approved." },
-      { "text": "Implement the planned response and update the risk register and issue log.", "correct": true, "why": "An identified risk has occurred and has an approved response; the project manager executes it and records the change of status." },
-      { "text": "Hold a workshop with the team to generate options for crane supply.", "correct": false, "why": "Brainstorming is for a problem without a plan; here the plan exists." },
-      { "text": "Ask the sponsor to release management reserve for a replacement supplier.", "correct": false, "why": "The response is funded from contingency reserve, which is within the project manager's plan; no escalation is needed." }
-    ],
-    "rules": ["R03", "R20"], "approach": "predictive", "domain": "Business Environment", "task": 5, "pmbok8": "CHECK", "difficulty": 2, "pair": null,
-    "exception": "'Analyse first' fails when an approved response already covers the event.",
-    "trap": "Analysing before acting is right so often that it becomes a reflex. Here the thinking was done months ago and written down."
-  },
-  {
-    "id": "m1-q11", "pool": "module", "module": "m1", "type": "single",
-    "stem": "An agile team building a claims-handling product has missed its iteration forecast three times in a row. In private conversations, several team members say that handoffs from the design group arrive incomplete. What should the team lead do?",
-    "options": [
-      { "text": "Ask the design group's manager to make sure handoffs are complete.", "correct": false, "why": "This acts on an unverified explanation and hands the problem to another manager." },
-      { "text": "Lower the forecast for the coming iterations to match recent results.", "correct": false, "why": "It adjusts to the symptom and leaves the cause in place." },
-      { "text": "Extend the iteration length by one week to absorb late handoffs.", "correct": false, "why": "Changing the cadence hides the problem and slows feedback." },
-      { "text": "Use the next retrospective to examine the causes together with the team.", "correct": true, "why": "A repeated problem calls for finding the cause with the people doing the work; the retrospective is the agile event for that." }
-    ],
-    "rules": ["R03", "R05"], "approach": "agile", "domain": "Business Environment", "task": 6, "pmbok8": "CHECK", "difficulty": 2, "pair": null,
-    "exception": "'Eliminate options that introduce something not in the stem' fails here: the retrospective is not mentioned, but every agile team has one.",
-    "trap": "You have been told the cause by people you trust, so going straight to the design manager feels efficient. It is still hearsay until the team has looked at it together."
-  },
-  {
-    "id": "m1-q12", "pool": "module", "module": "m1", "type": "multi",
-    "stem": "A project manager takes over a hospital laboratory extension halfway through construction after the previous project manager left the company. The project follows a predictive approach. Which two actions should the new project manager take first? (Choose two)",
-    "options": [
-      { "text": "Review the project management plan and the latest performance reports.", "correct": true, "why": "Before changing anything, the new project manager needs to know the plan and where the project stands against it." },
-      { "text": "Re-baseline the schedule to reflect a realistic completion date.", "correct": false, "why": "Baselines change only through approved change requests, and nothing yet shows the baseline is wrong." },
-      { "text": "Replace the reporting templates with ones the project manager knows.", "correct": false, "why": "This serves the project manager's comfort, not the project, and disrupts stakeholders without cause." },
-      { "text": "Meet the team and key stakeholders to understand current concerns.", "correct": true, "why": "People hold information the documents do not; early conversations build the picture and the relationships." },
-      { "text": "Ask the sponsor to confirm the project manager's authority to the team.", "correct": false, "why": "The assignment already gives that authority; asking the sponsor to assert it is an unnecessary escalation." }
-    ],
-    "rules": ["R01", "R04"], "approach": "predictive", "domain": "People", "task": 4, "pmbok8": "CHECK", "difficulty": 1, "pair": null,
-    "trap": "A new manager wants to show control quickly. PMI's first move on arrival is to understand: documents and people."
-  }
+  "stem": "The hardware vendor proposes supplying a newer monitor model than the one specified, at the same price, because the specified model has a long lead time. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the product owner to prioritise the substitution in the backlog.",
+    "correct": false,
+    "why": "The hardware is not managed through the backlog; it is contractual, baselined scope."
+   },
+   {
+    "text": "Accept the newer model, since the price is unchanged and it avoids delay.",
+    "correct": false,
+    "why": "Same price does not mean same impact; accepting it changes specified scope without assessment or approval."
+   },
+   {
+    "text": "Assess the substitution and process it through the contract's change control.",
+    "correct": true,
+    "why": "The hardware is the predictive, contractual component: a change to the specified item is assessed and formally approved."
+   },
+   {
+    "text": "Decline the proposal, because the contract specifies the original model.",
+    "correct": false,
+    "why": "Refusing outright ignores an option that may protect the schedule; the proposal deserves assessment."
+   }
+  ],
+  "rules": [
+   "R02",
+   "R18",
+   "R13"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m1-3",
+  "trap": "A free upgrade that saves time looks like an obvious yes. A different model can affect interfaces, training and certification; someone has to check and approve."
+ },
+ {
+  "id": "m1-q09",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "During a site walk on an office refurbishment, the project manager notices that the inspection tag on a scaffold in use expired four days ago. Two workers are on the scaffold. The work on that elevation is on the critical path. What should the project manager do?",
+  "options": [
+   {
+    "text": "Have work on the scaffold stopped immediately until it has been inspected.",
+    "correct": true,
+    "why": "An uninspected scaffold in use is a safety and legal breach. Making it safe comes before any analysis or schedule concern."
+   },
+   {
+    "text": "Assess how a re-inspection would affect the critical path before deciding.",
+    "correct": false,
+    "why": "Analysis first is the usual pattern, but not while people are exposed to a hazard."
+   },
+   {
+    "text": "Ask the site supervisor to arrange an inspection at the end of the shift.",
+    "correct": false,
+    "why": "This leaves workers on uninspected equipment for the rest of the shift."
+   },
+   {
+    "text": "Record the expired tag in the issue log and raise it at the next site meeting.",
+    "correct": false,
+    "why": "Logging is fine, but deferring action on a present danger is not."
+   }
+  ],
+  "rules": [
+   "R03",
+   "R24"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Two shortcuts fail here: 'pick the assess option' and 'eliminate answers containing immediately'. Safety overrides both.",
+  "trap": "The mention of the critical path invites you to protect the schedule. It is there as a distractor."
+ },
+ {
+  "id": "m1-q10",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "A wind farm project identified the risk that the main crane supplier might withdraw. The risk register contains an approved response: engage a pre-qualified second supplier, funded from contingency reserve. The supplier has now withdrawn. What should the project manager do?",
+  "options": [
+   {
+    "text": "Analyse the effect of the withdrawal on the schedule before taking action.",
+    "correct": false,
+    "why": "The risk was analysed when the response was planned; repeating the analysis delays a response that is already approved."
+   },
+   {
+    "text": "Implement the planned response and update the risk register and issue log.",
+    "correct": true,
+    "why": "An identified risk has occurred and has an approved response; the project manager executes it and records the change of status."
+   },
+   {
+    "text": "Hold a workshop with the team to generate options for crane supply.",
+    "correct": false,
+    "why": "Brainstorming is for a problem without a plan; here the plan exists."
+   },
+   {
+    "text": "Ask the sponsor to release management reserve for a replacement supplier.",
+    "correct": false,
+    "why": "The response is funded from contingency reserve, which is within the project manager's plan; no escalation is needed."
+   }
+  ],
+  "rules": [
+   "R03",
+   "R20"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "'Analyse first' fails when an approved response already covers the event.",
+  "trap": "Analysing before acting is right so often that it becomes a reflex. Here the thinking was done months ago and written down."
+ },
+ {
+  "id": "m1-q11",
+  "pool": "module",
+  "module": "m1",
+  "type": "single",
+  "stem": "An agile team building a claims-handling product has missed its iteration forecast three times in a row. Team members give different explanations: some point to incomplete handoffs from the design group, others to interruptions or to optimistic estimates. The retrospective is tomorrow. What should the team lead do?",
+  "options": [
+   {
+    "text": "Ask the design group's manager to make sure handoffs are complete.",
+    "correct": false,
+    "why": "This acts on one of several competing explanations before the team has established the cause."
+   },
+   {
+    "text": "Lower the forecast for the coming iterations to match recent results.",
+    "correct": false,
+    "why": "It adjusts to the symptom and leaves the cause in place."
+   },
+   {
+    "text": "Extend the iteration length by one week to absorb late handoffs.",
+    "correct": false,
+    "why": "Changing the cadence hides the problem and slows feedback."
+   },
+   {
+    "text": "Use the retrospective to examine the causes together with the team.",
+    "correct": true,
+    "why": "A repeated problem calls for finding the cause with the people doing the work; the retrospective is the agile event for that."
+   }
+  ],
+  "rules": [
+   "R03",
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "'Eliminate options that introduce something not in the stem' would also fail on normal artifacts and events: a retrospective, a backlog or a risk register can be the answer even when the stem does not name it.",
+  "trap": "When someone you trust names a culprit, going straight to the other group's manager feels efficient. With several explanations on the table, the cause is not yet known."
+ },
+ {
+  "id": "m1-q12",
+  "pool": "module",
+  "module": "m1",
+  "type": "multi",
+  "stem": "A project manager takes over a hospital laboratory extension halfway through construction after the previous project manager left the company. The project follows a predictive approach. Which two actions should the new project manager take first? (Choose two)",
+  "options": [
+   {
+    "text": "Review the project management plan and the latest performance reports.",
+    "correct": true,
+    "why": "Before changing anything, the new project manager needs to know the plan and where the project stands against it."
+   },
+   {
+    "text": "Re-baseline the schedule to reflect a realistic completion date.",
+    "correct": false,
+    "why": "Baselines change only through approved change requests, and nothing yet shows the baseline is wrong."
+   },
+   {
+    "text": "Replace the reporting templates with ones the project manager knows.",
+    "correct": false,
+    "why": "This serves the project manager's comfort, not the project, and disrupts stakeholders without cause."
+   },
+   {
+    "text": "Meet the team and key stakeholders to understand current concerns.",
+    "correct": true,
+    "why": "People hold information the documents do not; early conversations build the picture and the relationships."
+   },
+   {
+    "text": "Ask the sponsor to confirm the project manager's authority to the team.",
+    "correct": false,
+    "why": "The assignment already gives that authority; asking the sponsor to assert it is an unnecessary escalation."
+   }
+  ],
+  "rules": [
+   "R01",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "A new manager wants to show control quickly. PMI's first move on arrival is to understand: documents and people."
+ }
 ]

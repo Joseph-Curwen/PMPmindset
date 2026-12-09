@@ -1,41 +1,142 @@
 [
-  {
-    "id": "m0-q01", "pool": "module", "module": "m0", "type": "single",
-    "stem": "A project manager is leading the fit-out of a new outpatient clinic with baselined scope and schedule. The client's facilities director has asked for two partition walls to be moved. The project manager and the team have analysed the request: it adds two weeks and affects the electrical works. What should the project manager do next?",
-    "options": [
-      { "text": "Ask the team to analyse the effect on the mechanical works as well.", "correct": false, "why": "The stem says the analysis is done. More analysis delays the decision without a reason given in the scenario." },
-      { "text": "Submit a change request with the analysis for a decision.", "correct": true, "why": "The impact is known, so the next step in predictive change control is the formal request to the change authority." },
-      { "text": "Update the schedule baseline to include the two additional weeks.", "correct": false, "why": "Baselines are updated only after the change is approved." },
-      { "text": "Inform the facilities director that the change has been declined.", "correct": false, "why": "The project manager has no decision yet; the change authority decides." }
-    ],
-    "rules": ["R01", "R13"], "approach": "predictive", "domain": "Business Environment", "task": 3, "pmbok8": "CHECK", "difficulty": 1, "pair": "P-m0-1",
-    "hints": [ { "label": "Stem", "text": "**Next**, and the stem says the analysis is already done." }, { "label": "Approach", "text": "Baselined scope and schedule: predictive." } ],
-    "exception": "'Assess first' stops applying once the stem tells you the assessment is complete.",
-    "trap": "In the worked example 'assess' was right, so it is tempting to pick the analysis option again. Read what has already happened."
-  },
-  {
-    "id": "m0-q02", "pool": "module", "module": "m0", "type": "single",
-    "stem": "A team is building a patient appointment app in two-week sprints. On day three of the sprint, a clinic manager asks one of the developers to add a reminder feature, saying it is small. The developer raises it with the scrum master. What should the scrum master do?",
-    "options": [
-      { "text": "Ask the developer to estimate the feature and fit it into the sprint.", "correct": false, "why": "This lets a stakeholder change the sprint content around the product owner." },
-      { "text": "Raise a change request and present it to the change control board.", "correct": false, "why": "Formal change control belongs to predictive baselines; an agile team manages change through the backlog." },
-      { "text": "Tell the clinic manager that requests are not accepted during a sprint.", "correct": false, "why": "It refuses the request outright instead of routing it to the person who decides priority." },
-      { "text": "Direct the clinic manager to the product owner to have it considered for the backlog.", "correct": true, "why": "New requests go to the product owner, who decides their priority in the backlog." }
-    ],
-    "rules": ["R02", "R16"], "approach": "agile", "domain": "Business Environment", "task": 3, "pmbok8": "CHECK", "difficulty": 1, "pair": "P-m0-1",
-    "hints": [ { "label": "Stem", "text": "A plain **what should … do**: the best single action." }, { "label": "Approach", "text": "Sprints, scrum master: agile. Change is handled through the backlog." } ],
-    "trap": "The clinic scenario looks like the earlier one, so 'change request' feels familiar. The approach changed, and with it the governance."
-  },
-  {
-    "id": "m0-q03", "pool": "module", "module": "m0", "type": "single",
-    "stem": "Pumps delivered for a water treatment upgrade fail the site acceptance test. The supplier argues that the pumps match the purchase order, which listed only the model number. What should the project manager have done to prevent this situation?",
-    "options": [
-      { "text": "Defined measurable performance requirements in the procurement documents.", "correct": true, "why": "The dispute exists because acceptance criteria were never agreed. Clear requirements in the agreement would have prevented it." },
-      { "text": "Inspected every pump at the supplier's factory before shipment.", "correct": false, "why": "Inspection finds a mismatch late; without agreed criteria there is still nothing to inspect against." },
-      { "text": "Withheld the advance payment until the pumps had passed testing.", "correct": false, "why": "Payment terms give leverage after a failure; they do not define what 'acceptable' means." },
-      { "text": "Reviewed the purchase order with the supplier after the test failed.", "correct": false, "why": "That is a reaction now. The stem asks what should have been done earlier." }
-    ],
-    "rules": ["R01"], "approach": "predictive", "domain": "Process", "task": 5, "pmbok8": "CHECK", "difficulty": 2, "pair": null,
-    "trap": "Engineers trust inspection. PMI prefers prevention: build the requirement in before the work starts."
-  }
+ {
+  "id": "m0-q01",
+  "pool": "module",
+  "module": "m0",
+  "type": "single",
+  "stem": "A project manager is leading the fit-out of a new outpatient clinic with baselined scope and schedule; changes are decided by a change control board. The client's facilities director has asked for two partition walls to be moved. The project manager and the team have analysed the request: it adds two weeks and affects the electrical works. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Ask the team to analyse the effect on the mechanical works as well.",
+    "correct": false,
+    "why": "The stem says the analysis is done. More analysis delays the decision without a reason given in the scenario."
+   },
+   {
+    "text": "Submit a change request with the analysis for a decision.",
+    "correct": true,
+    "why": "The impact is known, so the next step in predictive change control is the formal request to the change authority."
+   },
+   {
+    "text": "Update the schedule baseline to include the two additional weeks.",
+    "correct": false,
+    "why": "Baselines are updated only after the change is approved."
+   },
+   {
+    "text": "Inform the facilities director that the change has been declined.",
+    "correct": false,
+    "why": "The project manager has no decision yet; the change authority decides."
+   }
+  ],
+  "rules": [
+   "R01",
+   "R13"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m0-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "**Next**, and the stem says the analysis is already done."
+   },
+   {
+    "label": "Approach",
+    "text": "Baselined scope and schedule: predictive."
+   }
+  ],
+  "exception": "'Assess first' stops applying once the stem tells you the assessment is complete.",
+  "trap": "'Assess first' is right so often that the analysis option attracts by habit. Read what the stem says has already happened."
+ },
+ {
+  "id": "m0-q02",
+  "pool": "module",
+  "module": "m0",
+  "type": "single",
+  "stem": "A team is building a patient appointment app in two-week sprints, with a product owner who orders the backlog. On day three of the sprint, a clinic manager asks one of the developers to add a reminder feature, saying it is small. The developer raises it with the scrum master. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Ask the developer to estimate the feature and fit it into the sprint.",
+    "correct": false,
+    "why": "This lets a stakeholder change the sprint content around the product owner."
+   },
+   {
+    "text": "Raise a change request and present it to the change control board.",
+    "correct": false,
+    "why": "Nothing in the stem describes baselines or a change control board; this Scrum team manages change through its backlog."
+   },
+   {
+    "text": "Tell the clinic manager that requests are not accepted during a sprint.",
+    "correct": false,
+    "why": "It refuses the request outright instead of routing it to the person who decides priority."
+   },
+   {
+    "text": "Refer the clinic manager to the product owner with the request.",
+    "correct": true,
+    "why": "New requests go to the product owner, who decides their priority in the backlog."
+   }
+  ],
+  "rules": [
+   "R02",
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m0-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "A plain **what should … do**: the best single action."
+   },
+   {
+    "label": "Approach",
+    "text": "Sprints, scrum master: agile. Change is handled through the backlog."
+   }
+  ],
+  "trap": "A clinic and a requested change make 'change request' feel familiar. In a sprint-based team the governance is the backlog, not a change control board."
+ },
+ {
+  "id": "m0-q03",
+  "pool": "module",
+  "module": "m0",
+  "type": "single",
+  "stem": "Pumps delivered for a water treatment upgrade fail the site acceptance test. The supplier argues that the pumps match the purchase order, which listed only the model number. What should the project manager have done to prevent this situation?",
+  "options": [
+   {
+    "text": "Defined measurable performance requirements in the procurement documents.",
+    "correct": true,
+    "why": "The dispute exists because acceptance criteria were never agreed. Clear requirements in the agreement would have prevented it."
+   },
+   {
+    "text": "Inspected every pump at the supplier's factory before shipment.",
+    "correct": false,
+    "why": "Inspection finds a mismatch late; without agreed criteria there is still nothing to inspect against."
+   },
+   {
+    "text": "Withheld the advance payment until the pumps had passed testing.",
+    "correct": false,
+    "why": "Payment terms give leverage after a failure; they do not define what 'acceptable' means."
+   },
+   {
+    "text": "Reviewed the purchase order with the supplier after the test failed.",
+    "correct": false,
+    "why": "That is a reaction now. The stem asks what should have been done earlier."
+   }
+  ],
+  "rules": [
+   "R01"
+  ],
+  "approach": "none",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Engineers trust inspection. PMI prefers prevention: build the requirement in before the work starts."
+ }
 ]

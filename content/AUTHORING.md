@@ -65,3 +65,15 @@ A module must be completable in 15–20 minutes: keep stems ≤ 90 words, `why` 
 
 ## Before you finish
 Run `npm run validate` from the repository root and fix every error and every warning that concerns your files. Re-read each question once as a sceptical candidate: argue for each wrong option; if you can defend one from the rulebook, tighten the stem.
+
+## Lessons from the Module 0–1 audit (apply all of them)
+- Put every fact the key needs (role, board, contract boundary, "already assessed") in the stem, never only in an option or explanation. If the key mentions the product owner or the change control board, the stem must establish that it exists.
+- Keep the keyed option within about 10% of the average option length, and do not make it the only two-part action.
+- A distractor that "refuses" must actually refuse; a distractor that "acts on a guess" needs a stem in which the cause really is unknown (say so: "team members give different explanations").
+- Do not call something unverified, hearsay or a legal breach unless the stem says so.
+- Avoid "always", "never", "every", "certain", "only" in explanations and traps unless a law, the Code of Ethics or an approved process makes it true.
+- Make the approach identifiable from the stem, or tag the item `"approach": "none"`; in hybrid stems state which component the event touches and whether it touches the contract/baseline.
+- When a "wait for the event" answer is keyed (retrospective, sprint review), make the event imminent in the stem and make sure no option removes a known impediment sooner — otherwise the item contradicts R08.
+- Explanations and traps must make sense when the question is shown alone and in any order: no option letters, no "the previous question", no "as in the worked example".
+- Use ECO vocabulary first (agreement, change control process, finance, adaptive/agile); use Scrum words only when the stem sets up Scrum; keep negative stems ("avoid", "not") rare — at most one per file.
+- In "avoid" questions every non-keyed option must be clearly acceptable under the rulebook.

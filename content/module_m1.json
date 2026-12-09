@@ -1,35 +1,113 @@
 {
-  "id": "m1", "order": 1, "title": "Decode the question before the options", "short": "Question-stem decoder", "minutes": 17,
-  "intro": "Two of the four steps happen before you read a single option. This module trains those two steps, and shows where the popular shortcuts fail.",
-  "objectives": [
-    { "text": "Tell from the last sentence whether a question wants the **first** step, the **next** step, a **prevention**, or the action to **avoid**.", "rules": ["R01"] },
-    { "text": "Identify the approach (**predictive**, **agile**, **hybrid**) from the wording and choose governance that matches it.", "rules": ["R02"] },
-    { "text": "Use elimination tricks as tie-breakers and recognise the cases where they fail.", "rules": ["R03"] }
-  ],
-  "cards": [
-    { "rule": "R01" },
-    { "kicker": "Stem types", "title": "What each stem is really asking", "body": "The same scenario has different correct answers depending on its last sentence.", "list": ["**First:** the earliest sensible step, usually understanding the situation.", "**Next:** the step after what the scenario says is already done.", "**Should have done:** what would have prevented this. Look back in time.", "**Not / avoid / least:** three options are fine; find the one that breaks a rule.", "**Best / most likely:** the action that deals with the cause, not the symptom."] },
-    { "rule": "R02" },
-    { "rule": "R03", "body": "Think of the tricks as a metal detector: useful for a first sweep, wrong often enough that you still have to dig. In this app they are never the reason an answer is correct." }
-  ],
-  "worked": [
+ "id": "m1",
+ "order": 1,
+ "title": "Decode the question before the options",
+ "short": "Question-stem decoder",
+ "minutes": 17,
+ "intro": "Two of the four steps happen before you read a single option. This module trains those two steps, and shows where the popular shortcuts fail.",
+ "objectives": [
+  {
+   "text": "Tell from the last sentence whether a question wants the **first** step, the **next** step, a **prevention**, or the action to **avoid**.",
+   "rules": [
+    "R01"
+   ]
+  },
+  {
+   "text": "Identify the approach (**predictive**, **agile**, **hybrid**) from the wording and choose governance that matches it.",
+   "rules": [
+    "R02"
+   ]
+  },
+  {
+   "text": "Use elimination tricks as tie-breakers and recognise the cases where they fail.",
+   "rules": [
+    "R03"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R01"
+  },
+  {
+   "kicker": "Stem types",
+   "title": "What each stem is really asking",
+   "body": "The same scenario has different correct answers depending on its last sentence.",
+   "list": [
+    "**First:** the earliest sensible step, usually understanding the situation.",
+    "**Next:** the step after what the scenario says is already done.",
+    "**Should have done:** what would have prevented this. Look back in time.",
+    "**Not / avoid / least:** the other options are acceptable; find the one that breaks a rule.",
+    "**Best / most likely:** compare the last two options on what the stem emphasises; an action on the cause usually beats one on the symptom."
+   ]
+  },
+  {
+   "rule": "R02"
+  },
+  {
+   "rule": "R03",
+   "body": "Think of the tricks as a metal detector: useful for a first sweep, wrong often enough that you still have to dig. In this app they are never the reason an answer is correct."
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A municipality is building a tram depot. The civil works follow a baselined schedule under a fixed-price contract. The depot's energy-monitoring dashboard is developed in-house, outside that contract, by a small team in two-week iterations, with the depot operations lead acting as product owner. The operations lead now wants the dashboard to show charging status per tram, which is not yet in the backlog. What should the project manager do?",
+   "options": [
     {
-      "stem": "A municipality is building a tram depot. The civil works follow a baselined schedule under a fixed-price contract. The depot's energy-monitoring dashboard is developed by a small team in two-week iterations, with the depot operations lead acting as product owner. The operations lead now wants the dashboard to show charging status per tram, which was not in the original feature list. What should the project manager do?",
-      "options": [
-        { "text": "Submit a change request to the change control board for the new feature." },
-        { "text": "Ask the operations lead to add it to the backlog and decide its priority.", "correct": true },
-        { "text": "Tell the dashboard team to include the feature in the current iteration." },
-        { "text": "Explain that the feature list was agreed and additions must wait for a later phase." }
-      ],
-      "steps": [
-        { "label": "Stem", "text": "A plain **what should the project manager do**: the single best action. No 'first', no 'not'." },
-        { "label": "Approach", "text": "Two approaches in one project: the civil works are **predictive** (baseline, fixed price); the dashboard is **agile** (iterations, product owner). That makes it **hybrid**. The request concerns the dashboard." },
-        { "label": "Problem", "text": "In one line: the product owner wants a new feature in the agile part." },
-        { "label": "Eliminate", "text": "C puts work into the running iteration without any prioritisation. D refuses the request outright. Both break a rule.", "eliminate": [2, 3] },
-        { "label": "Last two", "text": "A is the right move for the baselined civil works, but this request is in the agile component, where change goes into the backlog and the product owner orders it. Nothing in the stem says the feature touches the fixed-price contract: B." }
-      ]
+     "text": "Submit a change request to the change control board for the new feature."
+    },
+    {
+     "text": "Ask the operations lead to add it to the backlog and decide its priority.",
+     "correct": true
+    },
+    {
+     "text": "Tell the dashboard team to include the feature in the current iteration."
+    },
+    {
+     "text": "Explain that the feature list was agreed and additions must wait for a later phase."
     }
-  ],
-  "practice": ["m1-q01", "m1-q02", "m1-q03", "m1-q04", "m1-q05", "m1-q06", "m1-q07", "m1-q08", "m1-q09", "m1-q10", "m1-q11", "m1-q12"],
-  "interleaved": []
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the project manager do**: the single best action. No 'first', no 'not'."
+    },
+    {
+     "label": "Approach",
+     "text": "Two approaches in one project: the civil works are **predictive** (baseline, fixed price); the dashboard is **agile** (iterations, product owner). That makes it **hybrid**. The request concerns the dashboard."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: the product owner wants a new feature in the agile part."
+    },
+    {
+     "label": "Eliminate",
+     "text": "C puts work into the running iteration without any prioritisation. D refuses the request outright. Both break a rule.",
+     "eliminate": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "A is the right move for the baselined civil works, but this request is in the agile component, where change goes into the backlog and the product owner orders it. The stem says the dashboard is outside the fixed-price contract: B."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m1-q01",
+  "m1-q02",
+  "m1-q03",
+  "m1-q04",
+  "m1-q05",
+  "m1-q06",
+  "m1-q07",
+  "m1-q08",
+  "m1-q09",
+  "m1-q10",
+  "m1-q11",
+  "m1-q12"
+ ],
+ "interleaved": []
 }

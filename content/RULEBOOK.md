@@ -10,7 +10,7 @@
 | **PMI Code of Ethics and Professional Conduct** (2025 edition) | Read in full. |
 | **PMI Lexicon of Project Management Terms v5.0** (January 2026) | Read in full; used to confirm that terms are current PMI vocabulary. |
 | **Scrum Guide 2020** | Read in full. Not a PMI document. |
-| **PMBOK Guide, 8th edition** | **Not read** (paid publication, not supplied). Principle and performance-domain names come from two secondary sources that agree with each other. Every PMBOK 8 reference is therefore marked **CHECK**. No section or page numbers are cited anywhere. |
+| **PMBOK Guide, 8th edition** | **Not read** (paid publication, not supplied). Principle and performance-domain names come from secondary sources; two of them give the same six full principle titles, while PMI's own web page uses shorter forms for some, so exact titles are unconfirmed. Every PMBOK 8 reference is therefore marked **CHECK**. No section or page numbers are cited anywhere. |
 | **Agile Practice Guide** | **Not read.** Positions attributed to it are marked CHECK. |
 | Instructor sources: transcript 1 (Rahman, "T1"), transcript 2 (Ramdayal, "T2"), the owner's compiled notes ("notes"), and a purchased 2026 study guide used only for cross-checking | Read. Paraphrased, never copied. Digests are in `research/`. |
 
@@ -160,11 +160,11 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Instructor sources.** T1 #5; T2 #12; notes (Important 1, 8)
 
-**PMI material confirms.** Root cause appears as an ECO enabler. Prevention over inspection is long-standing PMI quality guidance.
+**PMI material refines.** Root cause appears as an ECO enabler (People Task 1; People Task 2 'identify conflict sources'). The instructors' 'prevention over inspection' is long-standing teaching that was not found in the documents read: CHECK.
 
 **Taught in.** m2
 
-### R06 — Never refuse or accept a request on the spot
+### R06 — Don't refuse or accept a request by reflex
 
 **Rule.** Do not reject a request outright and do not simply agree to it: **assess** it, then route it through the right path for the approach.
 
@@ -191,7 +191,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 **Trigger words.** sponsor · steering committee · PMO · management reserve · charter · functional manager · beyond the project
 
 **Exceptions (when it does NOT apply).**
-- Go to the **sponsor or governance body** when the decision is theirs: changing the charter or objectives, funds beyond the approved budget or **management reserve**, a tolerance or threshold set by governance being breached, terminating the project.
+- Go to the **sponsor or governance body** when the decision is theirs: changing the charter or objectives, funds beyond the approved budget or **management reserve**, a threshold set by governance being breached, terminating the project.
 - A **risk outside the project's scope** or beyond the team's authority is escalated to whoever owns it.
 - A **resource** problem with a matrix team goes to the functional manager — that is negotiation, not escalation.
 - Unethical or illegal conduct is **reported** to the appropriate authority.
@@ -202,7 +202,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Instructor sources.** T1 #8; T2 #17; notes (Important 1, 6)
 
-**PMI material refines.** The instructors say 'never go to the sponsor' but both allow it for budget and authority limits. PMI material is clear: the ECO requires escalation paths and thresholds to be defined, and the Lexicon places management reserve outside the baseline under management's control and defines risk escalation.
+**PMI material refines.** The instructors say 'never go to the sponsor' but both allow it for budget and authority limits. PMI material supports the limit: the ECO requires escalation paths and thresholds to be defined, and the Lexicon places management reserve outside the baseline under management's control and defines risk escalation. 'Act within your authority, escalate what exceeds it' as a sentence, and sponsor approval of charter changes, are inferences from those definitions: CHECK.
 
 **Conflict resolved.** 'Never go to the sponsor' vs 'go to the sponsor beyond PM authority'. Resolved: the second is the rule; the first is only a warning against handing your own job upward.
 
@@ -343,7 +343,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Instructor sources.** T1 #6; T2 #6, #7, #8; notes
 
-**PMI material confirms.** ECO BE Task 3 and the Lexicon definitions of change control board and change management plan. Terminology converted: the PMBOK 6 process name 'Perform Integrated Change Control' is not used in this app.
+**PMI material refines.** ECO BE Task 3 (execute the change control process, implement approved changes, update documentation) and the Lexicon definitions of change control board and change management plan confirm the process. The order 'assess the impact before submitting the request' is the instructors' sequence, consistent with the Lexicon but not stated in a document read: CHECK. Terminology converted: the PMBOK 6 process name 'Perform Integrated Change Control' is not used in this app.
 
 **Taught in.** m5
 
@@ -448,7 +448,7 @@ Order of authority used for every rule: PMI documents → instructor sources →
 
 **Instructor sources.** T1 (hybrid for mixed cases); notes (Important 6 #3, Important 8 #13)
 
-**PMI material confirms.** The ECO treats hybrid as a combination of approaches and the Lexicon defines tailoring as deliberate adaptation of approach, governance and processes. The specific 'match governance to the component' wording is an inference: CHECK.
+**PMI material refines (inference).** The ECO lists hybrid beside predictive and adaptive/agile and asks the PM to recommend a development approach; the Lexicon defines tailoring as deliberate adaptation of approach, governance and processes. 'Match governance to the component' is an inference from these, supported by the instructor notes: CHECK.
 
 **Taught in.** m6
 
