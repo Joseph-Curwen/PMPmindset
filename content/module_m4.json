@@ -1,0 +1,126 @@
+{
+ "id": "m4",
+ "order": 4,
+ "title": "Servant leadership, the team and conflict",
+ "short": "Leading the team",
+ "minutes": 19,
+ "intro": "Most People questions turn on one judgement: how far should the project manager step in? The default is to support the team and let it decide. This module shows which facts in a stem change that.",
+ "objectives": [
+  {
+   "text": "Choose coaching and the removal of impediments over command or blame, and recognise when **repeated** violations go to the organisation's process.",
+   "rules": [
+    "R10"
+   ]
+  },
+  {
+   "text": "Decide who makes a decision: the team on **how**, the product owner on **what**, the project manager on assignments in a **predictive** plan.",
+   "rules": [
+    "R11"
+   ]
+  },
+  {
+   "text": "Match the level of intervention in a conflict to its effect on the work: observe, facilitate, or direct in an **emergency**.",
+   "rules": [
+    "R12"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R10",
+   "body": "Servant leadership is not softness. Ask of each option: does it help the team do its work, or does it control or punish? Then check the stem for **repeated**, **already coached** or **new to agile**."
+  },
+  {
+   "rule": "R11"
+  },
+  {
+   "kicker": "Who decides",
+   "title": "What, how and who does it",
+   "body": "Before judging an option, ask whose decision it is.",
+   "list": [
+    "**What** to build and in which order: the product owner or the business.",
+    "**How** to build it, and the estimate: the people who do the work.",
+    "**Who does which item**: the team itself in agile; the project manager, with the team's input, in predictive.",
+    "**Nobody on the team knows**: bring in a subject matter expert to help the team."
+   ]
+  },
+  {
+   "rule": "R12"
+  },
+  {
+   "kicker": "Conflict ladder",
+   "title": "Climb one rung at a time",
+   "body": "The stem tells you which rung you are on. Do not skip one.",
+   "list": [
+    "**Observe:** a professional disagreement with progress intact.",
+    "**Team resolves:** the people involved settle it, using the team charter.",
+    "**Facilitate:** it persists, has turned personal, or threatens the sprint goal or a deadline.",
+    "**Direct:** an emergency only, such as safety, a legal matter, or a decision needed now after collaboration has failed."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A chemical plant is replacing a solvent line during a planned shutdown under a baselined schedule. Two engineers disagree: one holds that the line must be pressure-tested again before the tie-in; the other says last week's test is sufficient. The project manager has facilitated two discussions without agreement. The crew starts in thirty minutes and cannot begin without a decision. What should the project manager do?",
+   "options": [
+    {
+     "text": "Continue to facilitate until the two engineers reach an agreement."
+    },
+    {
+     "text": "Decide that the line is re-tested first and review the disagreement later.",
+     "correct": true
+    },
+    {
+     "text": "Let the crew start the tie-in while the engineers finish the discussion."
+    },
+    {
+     "text": "Leave the two engineers to settle the question before the crew starts."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the project manager do**: the single best action. Facts to keep: facilitation tried **twice**, a decision needed in **thirty minutes**."
+    },
+    {
+     "label": "Approach",
+     "text": "Planned shutdown, **baselined schedule**: predictive. The project manager owns the plan and can give a direction on site."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: a technical conflict with a safety side is unresolved, and the work cannot start without a decision."
+    },
+    {
+     "label": "Eliminate",
+     "text": "Starting the tie-in with the safety question open trades safety for schedule. Leaving the engineers to it repeats what has already failed, with no time left.",
+     "eliminate": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "Facilitation is normally the answer, and it has failed twice. A decision is needed **now**: the emergency rung. The project manager directs, on the safe side, and returns to the disagreement afterwards."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m4-q01",
+  "m4-q02",
+  "m4-q03",
+  "m4-q04",
+  "m4-q05",
+  "m4-q06",
+  "m4-q07",
+  "m4-q08",
+  "m4-q09",
+  "m4-q10",
+  "m4-q11"
+ ],
+ "interleaved": [
+  "m4-q12",
+  "m4-q13",
+  "m4-q14"
+ ]
+}

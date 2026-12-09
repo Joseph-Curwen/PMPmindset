@@ -1,0 +1,593 @@
+[
+ {
+  "id": "m4-q01",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "An agile team is building a pricing engine for an insurer. The team's working agreement says that code is merged only after a review by a colleague. Yesterday a developer who joined two months ago merged a change without a review, and it broke the test environment for three hours. It is the first time this has happened. What should the team lead do?",
+  "options": [
+   {
+    "text": "Ask the developer to explain the incident to the team at the daily meeting.",
+    "correct": false,
+    "why": "Putting one person on the spot in front of the team for a first mistake teaches everyone to hide problems."
+   },
+   {
+    "text": "Remove the developer's merge rights until the next retrospective.",
+    "correct": false,
+    "why": "This punishes before anyone has asked why the review was skipped."
+   },
+   {
+    "text": "Talk to the developer privately to understand why the review was skipped.",
+    "correct": true,
+    "why": "A first mistake is handled by coaching in private: understand what happened, then help the developer follow the agreement."
+   },
+   {
+    "text": "Report the breach of the working agreement to the developer's line manager.",
+    "correct": false,
+    "why": "Involving the line manager is for repeated violations after coaching; this is a first incident inside the team lead's remit."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R12"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m4-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "A plain **what should the team lead do**: the single best action. Note the fact that it is the **first time**."
+   },
+   {
+    "label": "Approach",
+    "text": "**Working agreement**, team lead, no baseline: agile."
+   }
+  ],
+  "trap": "A broken environment costs the whole team time, so making an example of the person feels fair. A first mistake calls for a private conversation."
+ },
+ {
+  "id": "m4-q02",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "An agile team at an energy utility is building a smart-meter data platform. Two developers disagree about how the automated tests should be structured and argue the point in most design sessions. The tone is professional, stories are being completed as forecast, and other team members say the debate has improved the design. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Keep observing and leave the two developers to settle the question.",
+    "correct": true,
+    "why": "The disagreement is professional and progress is intact, so the team resolves it; the scrum master watches for a change."
+   },
+   {
+    "text": "Bring the two developers together and facilitate an agreement.",
+    "correct": false,
+    "why": "Facilitation is the step for a conflict that persists and harms the work; here nothing is being harmed."
+   },
+   {
+    "text": "Choose the test structure after hearing both sides of the argument.",
+    "correct": false,
+    "why": "It takes a technical decision away from the people who do the work, with no emergency to justify it."
+   },
+   {
+    "text": "Ask an architect from another team to rule on the test structure.",
+    "correct": false,
+    "why": "The team has the expertise and is using it; an outside ruling removes the team's ownership of how it works."
+   }
+  ],
+  "rules": [
+   "R12",
+   "R11"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m4-2",
+  "exception": "Healthy disagreement with progress intact: do not intervene, observe.",
+  "trap": "A manager who sees an argument wants to settle it. A working disagreement that is improving the product is not a problem to be solved."
+ },
+ {
+  "id": "m4-q03",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "An agile team is building a pricing engine for an insurer. The working agreement says that code is merged only after a review by a colleague. One developer has now merged unreviewed changes four times. The team lead coached the developer privately after each of the first three incidents, and the team reconfirmed the agreement together. The organisation has a performance procedure that involves the line manager. What should the team lead do?",
+  "options": [
+   {
+    "text": "Coach the developer privately once more and offer to pair on reviews.",
+    "correct": false,
+    "why": "Private coaching has been tried three times and the agreement reconfirmed; repeating it leaves the violation unaddressed."
+   },
+   {
+    "text": "Ask the team to vote at the retrospective on removing the developer.",
+    "correct": false,
+    "why": "A vote on a colleague turns a conduct matter into a public judgement and bypasses the organisation's procedure."
+   },
+   {
+    "text": "Remove the developer from the team before the next sprint begins.",
+    "correct": false,
+    "why": "Removing someone on the team lead's own decision skips the procedure the organisation has for this."
+   },
+   {
+    "text": "Raise the matter with the developer's line manager under that procedure.",
+    "correct": true,
+    "why": "Coaching came first and did not work; a repeated ground-rule violation is then handled through the organisation's process."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R12"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m4-1",
+  "exception": "Coaching comes first, but repeated ground-rule violations are addressed through the organisation's process.",
+  "trap": "Having learned that a servant leader coaches, it is tempting to coach a fifth time. Supporting the team includes protecting the agreement the others keep."
+ },
+ {
+  "id": "m4-q04",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "An agile team at an energy utility is building a smart-meter data platform. Two developers disagree about how the automated tests should be structured. For the past four days each has declined to review the other's code, three stories are blocked as a result, and the team now doubts that it can meet the sprint goal. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Keep observing and leave the two developers to settle the question.",
+    "correct": false,
+    "why": "Four days of blocked work show the two are not resolving it, and the sprint goal is now at risk."
+   },
+   {
+    "text": "Bring the two developers together and facilitate an agreement.",
+    "correct": true,
+    "why": "The conflict persists and threatens the sprint goal, so the scrum master steps in and facilitates a resolution the two can accept."
+   },
+   {
+    "text": "Choose the test structure after hearing both sides of the argument.",
+    "correct": false,
+    "why": "Imposing a decision is for emergencies after collaboration has failed; facilitation has not yet been tried."
+   },
+   {
+    "text": "Ask the product owner to move the blocked stories out of the sprint.",
+    "correct": false,
+    "why": "This shrinks the sprint to fit the conflict and leaves its cause in place."
+   }
+  ],
+  "rules": [
+   "R12"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m4-2",
+  "exception": "When a conflict threatens the sprint goal, the scrum master steps in and facilitates.",
+  "trap": "Respect for a self-organising team can become a reason to stay out for too long. Once the work is blocked, staying out is avoidance."
+ },
+ {
+  "id": "m4-q05",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "A government agency is developing a benefits portal with an agile approach. At iteration planning the product owner has ordered the backlog and the team has agreed what it can deliver. The project manager, a former technical lead, has a clear view of which developer is best suited to each story. What should the project manager do?",
+  "options": [
+   {
+    "text": "Assign each story according to the project manager's own assessment.",
+    "correct": false,
+    "why": "In an agile team the people doing the work decide how it is shared out; assigning it removes that ownership."
+   },
+   {
+    "text": "Propose an allocation of stories and ask the team to confirm it.",
+    "correct": false,
+    "why": "A proposal from the manager anchors the team; it is assignment with a polite step added."
+   },
+   {
+    "text": "Ask the product owner to allocate the stories to the developers.",
+    "correct": false,
+    "why": "The product owner decides what is built and in what order, not who on the team does which item."
+   },
+   {
+    "text": "Let the developers decide among themselves who takes each story.",
+    "correct": true,
+    "why": "An agile team self-organises: the order of the work is set, and how the team carries it out is the team's decision."
+   }
+  ],
+  "rules": [
+   "R11"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m4-3",
+  "trap": "Someone who knows the technology and the people can see the efficient allocation at once. In agile, the team's ownership of how it works matters more than the manager's better guess."
+ },
+ {
+  "id": "m4-q06",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "A government agency is building a benefits portal under a predictive plan with a baselined schedule. The resource management plan makes the project manager responsible for assigning work packages. The next phase has fourteen work packages and six developers. The project manager, a former technical lead, has a clear view of who is best suited to each package. What should the project manager do?",
+  "options": [
+   {
+    "text": "Assign the work packages after asking the developers for their input.",
+    "correct": true,
+    "why": "In a predictive project the project manager assigns the work and owns the plan, and does so using the team's knowledge."
+   },
+   {
+    "text": "Let the developers decide among themselves who takes each package.",
+    "correct": false,
+    "why": "The plan gives the assignment to the project manager; handing it over leaves nobody accountable for the baselined schedule."
+   },
+   {
+    "text": "Assign each package according to the project manager's own assessment.",
+    "correct": false,
+    "why": "The responsibility is the project manager's, but deciding without the people who do the work ignores what they know."
+   },
+   {
+    "text": "Ask the sponsor to confirm which developer should take each package.",
+    "correct": false,
+    "why": "Assignment is within the project manager's authority under the plan; there is nothing here for the sponsor to decide."
+   }
+  ],
+  "rules": [
+   "R11",
+   "R07"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m4-3",
+  "exception": "In predictive projects the project manager still assigns work and owns the plan, using the team's input.",
+  "trap": "After studying agile, 'let the team decide' starts to look right everywhere. Under a predictive plan the project manager keeps the assignment and asks the team first."
+ },
+ {
+  "id": "m4-q07",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "case": {
+   "id": "C-m4",
+   "text": "A water utility is upgrading the control systems of twelve pumping stations. Site installation follows a baselined schedule. The monitoring software is developed by a seven-person team in two-week iterations, with the operations manager as product owner. The team formed two months ago and most members have only worked on predictive projects."
+  },
+  "stem": "After three iterations, team members still wait each morning to be told what to work on, and the daily meeting has become a round of status reports to the project manager. Two members say they are unsure how to plan their own work. What should the project manager do?",
+  "options": [
+   {
+    "text": "Step back from the daily meeting so that the team learns to organise itself.",
+    "correct": false,
+    "why": "The team has said it does not yet know how; withdrawing support now leaves it without the help it asked for."
+   },
+   {
+    "text": "Give more direction for now and coach the team in planning its own work.",
+    "correct": true,
+    "why": "A team new to agile may need more direction for a while; the style is adapted while coaching builds self-organisation."
+   },
+   {
+    "text": "Assign daily tasks to each team member until the software is delivered.",
+    "correct": false,
+    "why": "Directing for the rest of the project gives up on self-organisation instead of building it."
+   },
+   {
+    "text": "Ask the product owner to tell each team member what to work on each day.",
+    "correct": false,
+    "why": "The product owner orders the backlog; directing individuals' daily work is outside that role."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R11"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A team new to agile may need more direction for a while; leadership style is adapted to the team.",
+  "trap": "The textbook picture of agile says the leader steps back. With a team that has not yet learned to plan its own work, stepping back is abandonment."
+ },
+ {
+  "id": "m4-q08",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "case": {
+   "id": "C-m4",
+   "text": "A water utility is upgrading the control systems of twelve pumping stations. Site installation follows a baselined schedule. The monitoring software is developed by a seven-person team in two-week iterations, with the operations manager as product owner. The team formed two months ago and most members have only worked on predictive projects."
+  },
+  "stem": "The team cannot test its software against the station equipment because the IT security unit has not opened network access; the request was filed two weeks ago, and only that unit can grant it. A developer proposes using an unapproved connection through a personal mobile hotspot in the meantime. What should the project manager do?",
+  "options": [
+   {
+    "text": "Allow the hotspot connection until the formal access is granted.",
+    "correct": false,
+    "why": "It tells the team to work around a security control that only the security unit can lift."
+   },
+   {
+    "text": "Record the delay in the issue log and wait for the unit's response.",
+    "correct": false,
+    "why": "Logging is fine, but two weeks of waiting has not removed the blocker; the project manager needs to act on it."
+   },
+   {
+    "text": "Meet the IT security unit to agree how and when access can be opened.",
+    "correct": true,
+    "why": "Removing an impediment that only another unit can remove means working with that unit directly."
+   },
+   {
+    "text": "Ask the sponsor to instruct the IT security unit to open the access.",
+    "correct": false,
+    "why": "The project manager has not yet spoken to the unit; escalation comes when something exceeds the project manager's authority."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R08",
+   "R07"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "A filed request feels like a job done, and a clever workaround feels like initiative. The blocker is the project manager's to remove, with the unit that controls it."
+ },
+ {
+  "id": "m4-q09",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "case": {
+   "id": "C-m4",
+   "text": "A water utility is upgrading the control systems of twelve pumping stations. Site installation follows a baselined schedule. The monitoring software is developed by a seven-person team in two-week iterations, with the operations manager as product owner. The team formed two months ago and most members have only worked on predictive projects."
+  },
+  "stem": "The product owner, an experienced engineer, tells two developers to store the pump readings in the database used by his department. The team prefers a different design. Both designs would satisfy the backlog items as written, and the choice has no effect on the baselined installation work. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the team to follow the product owner's design, as he owns the product.",
+    "correct": false,
+    "why": "The product owner owns what is built and its priority; the technical design belongs to the team."
+   },
+   {
+    "text": "Compare both designs and choose the one that carries less risk.",
+    "correct": false,
+    "why": "The project manager would be taking a technical decision from the people who do the work."
+   },
+   {
+    "text": "Submit the design choice to the change control board for a decision.",
+    "correct": false,
+    "why": "Nothing baselined is affected, so formal change control does not apply to this choice."
+   },
+   {
+    "text": "Clarify with the product owner that the team decides how to build it.",
+    "correct": true,
+    "why": "Both designs deliver what was asked, so this is a question of how, and how belongs to the team."
+   }
+  ],
+  "rules": [
+   "R11",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Seniority and technical experience make the product owner's instruction sound like a requirement. It is a design preference; the requirement is met either way."
+ },
+ {
+  "id": "m4-q10",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "A hospital is installing a new imaging archive under a predictive plan. The team must estimate the work to connect the archive to a radiotherapy planning system. No one on the team has worked with that system, and the team says it cannot give a reliable estimate. The hospital's medical physics department has a specialist in the system. The baseline is due for approval next month. What should the project manager do?",
+  "options": [
+   {
+    "text": "Prepare the estimate personally from the vendor's installation guide.",
+    "correct": false,
+    "why": "The project manager knows the system no better than the team; a manager's desk estimate replaces missing knowledge with a guess."
+   },
+   {
+    "text": "Arrange for the specialist to work through the estimate with the team.",
+    "correct": true,
+    "why": "Nobody on the team has the knowledge, so a subject matter expert is brought in, and the team still produces its own estimate."
+   },
+   {
+    "text": "Ask the team for its best guess and add a contingency allowance.",
+    "correct": false,
+    "why": "The team has said it cannot estimate reliably; a padded guess hides the gap in knowledge inside the baseline."
+   },
+   {
+    "text": "Leave the interface out of the baseline and estimate it during installation.",
+    "correct": false,
+    "why": "This defers a known piece of scope and baselines a plan that is knowingly incomplete."
+   }
+  ],
+  "rules": [
+   "R11",
+   "R21"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "When nobody on the team has the knowledge, bring in a subject matter expert.",
+  "trap": "'The team estimates its own work' is the usual answer, so pressing the team for a number feels right. The team has told you it lacks the knowledge; get that first."
+ },
+ {
+  "id": "m4-q11",
+  "pool": "module",
+  "module": "m4",
+  "type": "multi",
+  "stem": "An agile team maintains the payroll service of a retail chain. Last week's release contained a calculation error, traced to a configuration step that one developer missed for the first time. The error has been corrected. The finance director asks the scrum master for the developer's name so that the developer can be reprimanded. Since then, team members have stopped raising problems in the daily meeting. Which two actions should the scrum master take? (Choose two)",
+  "options": [
+   {
+    "text": "Review the release steps with the team to see how the step could be missed.",
+    "correct": true,
+    "why": "Looking at the process with the people who run it finds the cause and shows the team that problems can be raised safely."
+   },
+   {
+    "text": "Give the director the developer's name so that the matter can be closed.",
+    "correct": false,
+    "why": "It exposes one person to punishment for a first mistake and confirms the team's fear of speaking up."
+   },
+   {
+    "text": "Explain the cause and the fix to the director on behalf of the whole team.",
+    "correct": true,
+    "why": "The director gets an honest account, and the scrum master represents the team instead of handing over an individual."
+   },
+   {
+    "text": "Require the scrum master's approval for each release from now on.",
+    "correct": false,
+    "why": "A control imposed from above treats the team as untrustworthy and does not address how the step was missed."
+   },
+   {
+    "text": "Ask the developer to present the error and apologise at the sprint review.",
+    "correct": false,
+    "why": "A public apology is blame in another form; the sprint review is for inspecting the product with stakeholders."
+   }
+  ],
+  "rules": [
+   "R10",
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "When a senior manager asks a direct question, answering it feels like plain honesty. The director needs the cause and the fix; a name adds blame and silences the team."
+ },
+ {
+  "id": "m4-q12",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "A contractor is building a wastewater treatment plant under a baselined schedule. The supplier of the laboratory furniture reports that delivery will be ten days late. The site manager proposes paying for express freight to recover the time. The project manager has not yet looked at how this delivery relates to other activities. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Check whether the furniture installation has float in the schedule.",
+    "correct": true,
+    "why": "A late activity matters only if it reaches the critical path; with enough float no recovery is needed."
+   },
+   {
+    "text": "Approve the express freight so that the original date is kept.",
+    "correct": false,
+    "why": "It spends money on recovery before anyone knows whether the completion date is affected."
+   },
+   {
+    "text": "Inform the client that completion is likely to slip by ten days.",
+    "correct": false,
+    "why": "Nothing yet shows that completion will move; a ten-day delivery delay is not a ten-day project delay."
+   },
+   {
+    "text": "Raise a change request to move the completion milestone by ten days.",
+    "correct": false,
+    "why": "A baseline change needs a known impact, and the effect on the schedule has not been analysed."
+   }
+  ],
+  "rules": [
+   "R09",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "A late delivery triggers the urge to win the days back at once. Ten days late on an activity with float may cost the project nothing."
+ },
+ {
+  "id": "m4-q13",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "An agile team is developing a booking service for a ferry operator. At the third sprint review in a row, the product owner has rejected several finished stories as not what the operator needs. Asked separately, the developers and the product owner describe the product goal in noticeably different terms. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Ask the product owner to write more detailed acceptance criteria.",
+    "correct": false,
+    "why": "More detail per story treats the symptom; the stem shows the two sides differ on the goal itself."
+   },
+   {
+    "text": "Add a second review in the middle of each sprint to catch problems early.",
+    "correct": false,
+    "why": "Earlier inspection finds mismatches sooner but does not remove what causes them."
+   },
+   {
+    "text": "Bring both together to reach a shared understanding of the product goal.",
+    "correct": true,
+    "why": "The repeated rejections have a visible cause, a different reading of the goal, so the action goes to that cause."
+   },
+   {
+    "text": "Ask the developers to check each story with the product owner before starting.",
+    "correct": false,
+    "why": "Story-by-story checks add effort and still leave the two sides working from different pictures of the goal."
+   }
+  ],
+  "rules": [
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Rejected stories look like a specification problem, so tightening the specification feels natural. When the two sides picture the goal differently, sharper criteria describe the wrong thing more precisely."
+ },
+ {
+  "id": "m4-q14",
+  "pool": "module",
+  "module": "m4",
+  "type": "single",
+  "stem": "A city council is refurbishing its central library under a baselined plan; changes are decided by a change control board. During a site visit the head librarian asks the project manager to add two reading booths on the first floor and says the joiner told her it would take only a day. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Explain that the approved scope cannot be extended at this stage.",
+    "correct": false,
+    "why": "This refuses by reflex a request that has not been looked at."
+   },
+   {
+    "text": "Ask the joiner to fit the two booths when the schedule allows it.",
+    "correct": false,
+    "why": "It accepts an addition to baselined scope without assessment or approval."
+   },
+   {
+    "text": "Submit a change request for the booths to the change control board.",
+    "correct": false,
+    "why": "The board needs the impact to decide; the request follows the assessment."
+   },
+   {
+    "text": "Assess with the team what the booths would mean for cost and schedule.",
+    "correct": true,
+    "why": "A request is neither refused nor accepted on the spot; the first step is to understand its impact."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R13"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Knowing that changes go to the change control board, it is tempting to send the request straight there. The board can only decide on a request whose impact is known."
+ }
+]

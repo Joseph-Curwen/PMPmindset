@@ -1,0 +1,127 @@
+{
+ "id": "m8",
+ "order": 8,
+ "title": "Business environment: value, compliance and change",
+ "short": "Business environment",
+ "minutes": 20,
+ "intro": "A project can hit every date and still fail: nobody uses the result, a rule is broken, or the organisation has moved on. This module covers the three rules that look outside the plan.",
+ "objectives": [
+  {
+   "text": "Judge options by the **value** in the business case and take a weakened case to the sponsor with evidence.",
+   "rules": [
+    "R23"
+   ]
+  },
+  {
+   "text": "Treat legal, safety and ethical requirements as **mandatory**, and tell a rule **in force** from one that may come.",
+   "rules": [
+    "R24"
+   ]
+  },
+  {
+   "text": "Assess the impact of organisational and external change on the scope or backlog and on the **people** affected.",
+   "rules": [
+    "R25"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "kicker": "2026 exam",
+   "title": "Business Environment is now 26% of the exam",
+   "body": "In the previous outline this domain was 8%. The 2026 outline gives it eight tasks, so expect many situational questions on:",
+   "list": [
+    "**Governance** and **compliance**",
+    "**Change** control",
+    "Impediments and **issues**; **risk**",
+    "Continuous improvement",
+    "**Organisational change** and changes in the **external environment** (regulation, technology, market, geopolitics)"
+   ]
+  },
+  {
+   "rule": "R23",
+   "body": "Ask of every option: does it protect the **benefit** the project was approved for? Output is what you hand over; value is what happens when people use it."
+  },
+  {
+   "rule": "R24",
+   "body": "Memory aid: **may come** = risk, register it; **in force** = requirement, implement it through the right governance. Sustainability counts: the 2026 outline names it in four enablers, including compliance."
+  },
+  {
+   "kicker": "Ethics quick guide",
+   "title": "Three moves from the PMI Code of Ethics",
+   "list": [
+    "**Report** unethical or illegal conduct, on **facts**. If it may be a misunderstanding, clarify first.",
+    "**Disclose** a real or apparent conflict of interest and stay out of the decision until the stakeholders agree how to handle it.",
+    "**Gifts:** the Code contains no gift rule. Follow your organisation's policy; bribery is prohibited."
+   ]
+  },
+  {
+   "rule": "R25",
+   "body": "Two questions whenever the environment shifts: what does it do to the **scope or backlog**, and what does it do to the **people** who must work differently?"
+  }
+ ],
+ "worked": [
+  {
+   "stem": "An energy company is building an onshore wind farm under a baselined schedule. The environmental permit allows piling only after the authority has approved a bird-nesting survey; approval is expected in three weeks. To protect the grid-connection date, the sponsor asks the project manager to start piling now and says he will take responsibility. Access roads and cable trenches are not restricted by the permit. What should the project manager do?",
+   "options": [
+    {
+     "text": "Start piling as requested and record the sponsor's instruction in writing."
+    },
+    {
+     "text": "Explain that piling must wait and propose bringing forward the unrestricted work.",
+     "correct": true
+    },
+    {
+     "text": "Ask the steering committee to decide whether piling may start before approval."
+    },
+    {
+     "text": "Start piling only at the turbine positions furthest from the nesting area."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the project manager do**: the single best action."
+    },
+    {
+     "label": "Approach",
+     "text": "**Baselined** schedule, permit, sponsor: predictive. The permit condition is **in force**, so it is a requirement, not a risk."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: a senior stakeholder asks for work that breaks a legal condition, to save time."
+    },
+    {
+     "label": "Eliminate",
+     "text": "A breaks the permit; a written instruction does not make it legal. D breaks it a little, which is still a breach.",
+     "eliminate": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "C looks like proper escalation, but a permit condition is not governance's to waive, and the date stays unprotected. B refuses the illegal part, explains why and offers a compliant way to protect the date."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m8-q01",
+  "m8-q02",
+  "m8-q03",
+  "m8-q04",
+  "m8-q05",
+  "m8-q06",
+  "m8-q07",
+  "m8-q08",
+  "m8-q09",
+  "m8-q10",
+  "m8-q11"
+ ],
+ "interleaved": [
+  "m8-q12",
+  "m8-q13",
+  "m8-q14"
+ ]
+}

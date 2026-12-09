@@ -1,0 +1,127 @@
+{
+ "id": "m7",
+ "order": 7,
+ "title": "Risks, issues, knowledge and communication",
+ "short": "Risks, issues, communication",
+ "minutes": 19,
+ "intro": "Three everyday questions: has it happened yet, who already knows the answer, and how should this message travel? Each has a clear PMI answer, and each has exceptions that examiners like.",
+ "objectives": [
+  {
+   "text": "Separate a **risk** from an **issue** by asking whether the event has happened, and choose the matching action and reserve.",
+   "rules": [
+    "R20"
+   ]
+  },
+  {
+   "text": "Choose the right source of knowledge: **lessons learned**, the **team**, or a **subject matter expert**.",
+   "rules": [
+    "R21"
+   ]
+  },
+  {
+   "text": "Match the **channel** to the message and deal with a **new stakeholder** in the right order.",
+   "rules": [
+    "R22"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R20",
+   "body": "Do not decide on a single word such as 'could'. Ask one question: **has it happened?** Not yet: risk register. Yes: issue log, and the planned response if there is one."
+  },
+  {
+   "kicker": "Decision line",
+   "title": "Has it happened?",
+   "body": "One question sorts every risk scenario.",
+   "list": [
+    "**Not yet, newly spotted:** record it in the risk register and analyse it before choosing a response.",
+    "**Happened, response planned:** carry out the response. An identified risk is paid for from **contingency reserve**, inside the plan.",
+    "**Happened, nothing planned:** agree a **workaround**, log the issue, then update the risk register.",
+    "**Unforeseen cost:** **management reserve**, which management must release."
+   ]
+  },
+  {
+   "rule": "R21",
+   "body": "Three sources, in the order the stem points to them: a **similar past project** means lessons learned; a team that **has** the expertise is asked first; when **nobody** knows, bring in an expert."
+  },
+  {
+   "rule": "R22"
+  },
+  {
+   "kicker": "Channels",
+   "title": "Which channel for which message",
+   "body": "Choose the channel by what the message has to achieve.",
+   "list": [
+    "**Sensitive or misunderstood:** talk. Face to face, or **video** for a distributed team.",
+    "**Formal** (contract notice, approval, change decision): talk first if needed, then put it **in writing**.",
+    "**Routine status:** the agreed report or an information radiator; no meeting.",
+    "**New stakeholder:** register and analyse first, then update the engagement and communication plans."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A food manufacturer is moving a bottling line to a new plant under a baselined schedule. The risk register lists the entry 'the specialist rigging crew could be unavailable for the move weekend', with an approved response: a second, pre-qualified crew on standby, paid from the contingency reserve. On Thursday the rigging company confirms that its crew cannot come. The production director remarks that this could cost the whole weekend. What should the project manager do?",
+   "options": [
+    {
+     "text": "Assess the probability and impact of the crew's absence with the team."
+    },
+    {
+     "text": "Call in the standby crew and update the risk register and issue log.",
+     "correct": true
+    },
+    {
+     "text": "Ask the sponsor for management reserve to pay the first crew a premium."
+    },
+    {
+     "text": "Raise a change request to move the line one weekend later than planned."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the project manager do**: the single best action, with no 'first' and no 'not'."
+    },
+    {
+     "label": "Approach",
+     "text": "**Baselined** schedule, risk register, contingency reserve: **predictive**."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: an identified risk **has occurred**. Ignore the word 'could' in the register entry and in the director's remark; the rigging company has confirmed it."
+    },
+    {
+     "label": "Eliminate",
+     "text": "C asks for management reserve although the response is already funded from contingency. D accepts a delay and changes the baseline while a way to keep the date exists.",
+     "eliminate": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "A is right for a newly spotted risk. This one was analysed when its response was approved, and it has now happened. Execute the **planned response** and record the change of status: B."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m7-q01",
+  "m7-q02",
+  "m7-q03",
+  "m7-q04",
+  "m7-q05",
+  "m7-q06",
+  "m7-q07",
+  "m7-q08",
+  "m7-q09",
+  "m7-q10",
+  "m7-q11"
+ ],
+ "interleaved": [
+  "m7-q12",
+  "m7-q13",
+  "m7-q14"
+ ]
+}

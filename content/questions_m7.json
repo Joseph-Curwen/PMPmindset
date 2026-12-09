@@ -1,0 +1,590 @@
+[
+ {
+  "id": "m7-q01",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A water utility is replacing the control system of a pumping station under a baselined schedule. In a progress meeting, the procurement officer mentions that dock workers at the port used for the imported control valves will vote next week on a possible strike. The valves are due to ship in six weeks. The risk register has no entry on port disruption. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Order the valves from a domestic supplier to protect the installation date.",
+    "correct": false,
+    "why": "This is a response chosen before anyone has assessed how likely the strike is or what it would cost."
+   },
+   {
+    "text": "Log the strike in the issue log and assign an owner to resolve the problem.",
+    "correct": false,
+    "why": "The strike has not happened; the issue log is for conditions that exist now."
+   },
+   {
+    "text": "Record the possible strike in the risk register and analyse it with the team.",
+    "correct": true,
+    "why": "The event is uncertain and in the future, so it is a risk: it is recorded and analysed before a response is chosen."
+   },
+   {
+    "text": "Ask the sponsor to release management reserve for air freight of all the valves.",
+    "correct": false,
+    "why": "Nothing has occurred that needs funding, and an escalation without analysis gives the sponsor nothing to decide on."
+   }
+  ],
+  "rules": [
+   "R20",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m7-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "**First**: find the earliest step; a response may well follow later."
+   },
+   {
+    "label": "Approach",
+    "text": "**Baselined** schedule, risk register: predictive."
+   }
+  ],
+  "trap": "Experienced managers act on bad news early, and ordering from another supplier feels proactive. The proactive step for an uncertain event is to get it into the register and size it."
+ },
+ {
+  "id": "m7-q02",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A water utility is replacing the control system of a pumping station under a baselined schedule. The risk register lists a strike at the port used for the imported control valves, with an approved response: ship the valves by air, funded from the contingency reserve. The dock workers have now gone on strike and the port is closed. The valves are due to ship in two weeks. What should the project manager do?",
+  "options": [
+   {
+    "text": "Analyse the probability and impact of the strike with the team before taking action.",
+    "correct": false,
+    "why": "The risk was analysed when the response was approved, and it has now occurred; probability is no longer a question."
+   },
+   {
+    "text": "Arrange the air shipment as planned and update the risk register and issue log.",
+    "correct": true,
+    "why": "An identified risk has occurred and has an approved, funded response, so the project manager carries it out and records the change of status."
+   },
+   {
+    "text": "Submit a change request to the change control board for the air freight cost.",
+    "correct": false,
+    "why": "The contingency reserve is already in the plan for this identified risk; using it changes no baseline."
+   },
+   {
+    "text": "Ask the sponsor to approve the use of management reserve for the air shipment.",
+    "correct": false,
+    "why": "The response is funded from contingency reserve; management reserve is for unforeseen work and is not needed here."
+   }
+  ],
+  "rules": [
+   "R20",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m7-1",
+  "exception": "When an identified risk occurs and an approved response exists, execute the response instead of analysing again.",
+  "trap": "Analysing before acting is right so often that it becomes automatic. Here the analysis was done when the response was approved; repeating it costs days the shipment does not have."
+ },
+ {
+  "id": "m7-q03",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A transit agency is introducing contactless ticketing. Gate hardware is installed under a baselined contract; the mobile app is built by an in-house team in two-week sprints. This morning the payment provider withdrew its test environment without notice, so the team cannot test the payment stories that make up the sprint goal. Nobody had identified this possibility, and the risk register holds no response for it. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Agree a temporary workaround with the team and log the event as an issue.",
+    "correct": true,
+    "why": "The event has happened and no response was planned, so the first step is a workaround that keeps the sprint goal reachable, recorded as an issue."
+   },
+   {
+    "text": "Add the event to the risk register and assess its probability and impact.",
+    "correct": false,
+    "why": "It has already occurred, so there is no probability to assess; the register is updated after the issue is dealt with."
+   },
+   {
+    "text": "Raise a change request to the change control board for the lost test time.",
+    "correct": false,
+    "why": "The app is not part of the baselined contract, and a request does nothing to restore testing."
+   },
+   {
+    "text": "Keep the topic for the sprint retrospective so that the team can discuss it.",
+    "correct": false,
+    "why": "An impediment that blocks the sprint goal today cannot wait for the end of the sprint."
+   }
+  ],
+  "rules": [
+   "R20",
+   "R08"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A realised risk with no planned response needs a workaround first; the risk register is updated afterwards.",
+  "trap": "A surprise from a supplier sends many managers to the risk register, because that is where supplier problems usually live. Once the event has occurred it is an issue, and the register is updated afterwards."
+ },
+ {
+  "id": "m7-q04",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "An insurer's agile team is building a photo-upload feature for home claims in two-week iterations. In the first iteration, uploads from older phones fail intermittently and the team has not found the reason. The product owner mentions that another team in the company delivered a similar upload feature for motor claims last year and met the same kind of failure. What should the team lead do first?",
+  "options": [
+   {
+    "text": "Engage an external mobile specialist to diagnose the upload failures.",
+    "correct": false,
+    "why": "An outside expert is not the first move when the organisation has already solved a similar problem."
+   },
+   {
+    "text": "Ask the product owner to move the feature down the product backlog.",
+    "correct": false,
+    "why": "This sets the problem aside without solving it; the feature will still fail when it comes back."
+   },
+   {
+    "text": "Allow the team another iteration to keep investigating on its own.",
+    "correct": false,
+    "why": "The team would spend an iteration rediscovering what the organisation may already have recorded."
+   },
+   {
+    "text": "Review the motor claims team's lessons learned with the team.",
+    "correct": true,
+    "why": "A similar past project is mentioned, so its lessons learned and records are the first source to use."
+   }
+  ],
+  "rules": [
+   "R21"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m7-2",
+  "trap": "Teams take pride in solving their own problems, and looking up another team's notes can feel like giving up. Using what the organisation already knows is the quicker route."
+ },
+ {
+  "id": "m7-q05",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "An insurer's agile team is building a photo-upload feature for home claims in two-week iterations. In the first iteration, uploads from older phones fail intermittently and the team has not found the reason. No one on the team has worked with image compression on mobile devices, and the company has not built a comparable feature before. The enterprise architecture group includes a mobile specialist. What should the team lead do first?",
+  "options": [
+   {
+    "text": "Search the lessons learned repository for records of any comparable features.",
+    "correct": false,
+    "why": "The company has not built a comparable feature, so there is nothing relevant to find."
+   },
+   {
+    "text": "Arrange for the mobile specialist to work on the failures with the team.",
+    "correct": true,
+    "why": "Nobody on the team has the knowledge and no past project applies, so a subject matter expert is the right source."
+   },
+   {
+    "text": "Allow the team another iteration to keep investigating on its own.",
+    "correct": false,
+    "why": "The team lacks the knowledge; another iteration of trial and error delays the feature without closing the gap."
+   },
+   {
+    "text": "Ask the product owner to move the feature down the product backlog.",
+    "correct": false,
+    "why": "This sets the problem aside without solving it; the knowledge gap remains when the feature comes back."
+   }
+  ],
+  "rules": [
+   "R21",
+   "R11"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m7-2",
+  "exception": "The team is asked first when it has the expertise; when nobody on the team knows, a subject matter expert is brought in.",
+  "trap": "'The team are the experts' is a sound habit, so leaving them to it feels respectful. It stops being sound when the stem says nobody on the team has the knowledge."
+ },
+ {
+  "id": "m7-q06",
+  "pool": "module",
+  "module": "m7",
+  "type": "multi",
+  "stem": "A logistics company's agile team maintains a route-optimisation service and delivers in two-week sprints. The only developer who understands the pricing engine has resigned and will leave in three weeks. The engine has little documentation, several high-priority backlog items depend on it, and the next release is two months away. Which two actions should the scrum master take? (Choose two)",
+  "options": [
+   {
+    "text": "Arrange pairing sessions on the pricing engine before the developer leaves.",
+    "correct": true,
+    "why": "Working alongside the developer moves the knowledge into the team while it is still available."
+   },
+   {
+    "text": "Ask the developer to finish as many pricing items as possible before leaving.",
+    "correct": false,
+    "why": "This uses the remaining three weeks on output; the knowledge still leaves with the developer."
+   },
+   {
+    "text": "Ask the team and product owner to reserve sprint capacity for the handover.",
+    "correct": true,
+    "why": "Knowledge transfer takes time from the sprint, so it has to be made visible and agreed with the product owner."
+   },
+   {
+    "text": "Move the pricing items down the backlog until a replacement has been hired.",
+    "correct": false,
+    "why": "The scrum master does not order the backlog, and a replacement would find no one left to learn from."
+   },
+   {
+    "text": "Schedule a lessons learned session on the pricing engine after the release.",
+    "correct": false,
+    "why": "By then the developer has been gone for weeks; knowledge is captured while the person is still there."
+   }
+  ],
+  "rules": [
+   "R21",
+   "R10"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "When a team member is leaving, knowledge transfer is arranged before they go.",
+  "trap": "With a deadline close, the instinct is to get the last bit of output from the person who is leaving. What the project loses is what that person knows, and that is what has to be secured."
+ },
+ {
+  "id": "m7-q07",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A hospital group is introducing a patient-monitoring system. The bedside devices are supplied by a vendor abroad under a fixed-price contract; the dashboard is built in sprints by an in-house team. After the project manager emailed integration test results to the vendor's lead engineer, the engineer replied sharply, apparently reading the results as blame for the failed tests. The vendor's site is seven time zones away. What should the project manager do?",
+  "options": [
+   {
+    "text": "Send a detailed email explaining that the results were not meant as criticism.",
+    "correct": false,
+    "why": "More written text on a sensitive misunderstanding risks being misread again."
+   },
+   {
+    "text": "Travel to the vendor's site to settle the matter in person with the engineer.",
+    "correct": false,
+    "why": "For a distributed team a video call gives the same richness without the cost and delay of travel."
+   },
+   {
+    "text": "Set up a video call with the engineer at a time that suits both locations.",
+    "correct": true,
+    "why": "A sensitive misunderstanding is handled in conversation; with a remote party that means video, with the time difference respected."
+   },
+   {
+    "text": "Ask the vendor's account manager to clarify the results with the engineer.",
+    "correct": false,
+    "why": "This hands the project manager's own communication problem to a third party and bypasses the engineer."
+   }
+  ],
+  "rules": [
+   "R22"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m7-3",
+  "trap": "When an email is misread, the natural reaction is a longer, more careful email. Tone is what went wrong, and tone travels poorly in writing."
+ },
+ {
+  "id": "m7-q08",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A hospital group is introducing a patient-monitoring system. The bedside devices are supplied by a vendor abroad under a fixed-price contract; the dashboard is built in sprints by an in-house team. The vendor will miss the contractual delivery milestone. In a video call, the project manager and the vendor's account manager have discussed the delay and the vendor's recovery plan. The contract states that a delay claim is valid only if the vendor has been notified in writing. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Send the vendor formal written notice of the delay as the contract requires.",
+    "correct": true,
+    "why": "The conversation has taken place; a contractual matter then needs the written record that the contract specifies."
+   },
+   {
+    "text": "Record the recovery plan in the issue log and track the vendor against it.",
+    "correct": false,
+    "why": "Useful for follow-up, but an internal log entry does not meet the contract's notice requirement."
+   },
+   {
+    "text": "Hold a second video call with the vendor's lead engineer to confirm the plan.",
+    "correct": false,
+    "why": "The matter has been discussed already; another conversation adds no formal record."
+   },
+   {
+    "text": "Ask the sponsor to raise the missed milestone with the vendor's management.",
+    "correct": false,
+    "why": "Managing the agreement is within the project manager's authority, and nothing suggests the vendor is uncooperative."
+   }
+  ],
+  "rules": [
+   "R22",
+   "R14"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m7-3",
+  "exception": "Sensitive matters are discussed first, but formal matters such as contract notices still need a written record after the conversation.",
+  "trap": "After a constructive call, a formal letter can feel unfriendly, so managers leave the agreement in their notes. The contract decides what counts, and it asks for written notice."
+ },
+ {
+  "id": "m7-q09",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "case": {
+   "id": "C-m7",
+   "text": "A city council is building a waste-transfer station under a baselined plan with monthly phase-gate reporting. Construction is 40% complete. After a reorganisation, the council has appointed a director of environmental services, a post that did not exist when the project was planned. The station will be handed over to her department. She has had no contact with the project so far."
+  },
+  "stem": "What should the project manager do first?",
+  "options": [
+   {
+    "text": "Add the director to the distribution list for the monthly status report.",
+    "correct": false,
+    "why": "This sends her information before anyone knows what she needs or how she is affected."
+   },
+   {
+    "text": "Update the communications management plan with her reporting requirements.",
+    "correct": false,
+    "why": "Her requirements are not known yet; the plan is updated after she has been registered and analysed."
+   },
+   {
+    "text": "Ask the sponsor to brief the director on the objectives of the project.",
+    "correct": false,
+    "why": "Engaging a new stakeholder is the project manager's own work, not something to pass upward."
+   },
+   {
+    "text": "Enter the director in the stakeholder register and analyse her interests.",
+    "correct": true,
+    "why": "A new stakeholder is first added to the register and analysed; the engagement and communication plans follow from that."
+   }
+  ],
+  "rules": [
+   "R22"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "exception": "A new stakeholder is first added to the register and analysed; the plans are updated afterwards.",
+  "trap": "Adding a newcomer to the report distribution is quick and feels like engagement. It skips finding out who she is to the project and what she needs from it."
+ },
+ {
+  "id": "m7-q10",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "case": {
+   "id": "C-m7",
+   "text": "A city council is building a waste-transfer station under a baselined plan with monthly phase-gate reporting. Construction is 40% complete. After a reorganisation, the council has appointed a director of environmental services, a post that did not exist when the project was planned. The station will be handed over to her department. She has had no contact with the project so far."
+  },
+  "stem": "Three months later the director receives the 30-page monthly status report. She tells the project manager that she has not read the last two and was surprised by a decision on the odour-control system that they described. What should the project manager do?",
+  "options": [
+   {
+    "text": "Send her an email after each report pointing out the sections she should read.",
+    "correct": false,
+    "why": "This adds more written material to a channel that is already not working for her."
+   },
+   {
+    "text": "Meet her to agree which information she needs and in what form she wants it.",
+    "correct": true,
+    "why": "Communication is tailored to the stakeholder; a conversation establishes her needs, and the communications management plan is then updated."
+   },
+   {
+    "text": "Ask her to confirm in writing that she has received each monthly report.",
+    "correct": false,
+    "why": "This protects the project manager and does nothing to get the information understood."
+   },
+   {
+    "text": "Invite her to the weekly site progress meetings held with the contractors.",
+    "correct": false,
+    "why": "This guesses at a solution and gives her more detail, when her actual needs have not been established."
+   }
+  ],
+  "rules": [
+   "R22"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "The report was sent, so it is tempting to treat her surprise as her own omission. Sending is not the same as communicating; the measure is whether the stakeholder has the information she needs."
+ },
+ {
+  "id": "m7-q11",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A logistics park is being built under approved baselines. During excavation the contractor uncovered buried fuel tanks that no survey had shown and that the risk register did not anticipate. The area has been fenced off and work resequenced as a workaround. The team has assessed the cost of removal, which is within the project scope. The contingency reserve is allocated to identified risks; a management reserve exists. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Fund the removal from the contingency reserve set aside for identified risks.",
+    "correct": false,
+    "why": "That reserve covers the identified risks; spending it on an unforeseen event leaves them unfunded."
+   },
+   {
+    "text": "Enter the tanks in the risk register and assess their probability and impact.",
+    "correct": false,
+    "why": "The tanks have been found and the cost is assessed; there is no probability left to analyse."
+   },
+   {
+    "text": "Ask the sponsor to release management reserve, presenting the assessment.",
+    "correct": true,
+    "why": "Unforeseen in-scope work is what management reserve is for, and its release is a management decision, requested with the analysis."
+   },
+   {
+    "text": "Offset the cost by removing the landscaping work from the project scope.",
+    "correct": false,
+    "why": "This changes the scope baseline without a decision from the change authority."
+   }
+  ],
+  "rules": [
+   "R20",
+   "R07"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Contingency reserve is used for identified risks within the plan; management reserve for unforeseen work needs approval.",
+  "trap": "Money is money, and the contingency reserve is the pot the project manager can reach without asking. It was sized for the identified risks, which are still open."
+ },
+ {
+  "id": "m7-q12",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A retail bank's agile team agreed in its team charter that every code change is reviewed by a colleague within one working day. During the last two sprints one developer has merged changes without review. Two colleagues have complained to the team lead that the agreement is being ignored, and tension in the team is growing. What should the team lead do first?",
+  "options": [
+   {
+    "text": "Discuss the charter's review agreement with the developer in private.",
+    "correct": true,
+    "why": "A ground-rule breach is addressed with the person, privately, by reference to the agreement the team made."
+   },
+   {
+    "text": "Remind the whole team of the review agreement at the next daily meeting.",
+    "correct": false,
+    "why": "A general reminder in public avoids the person concerned and does not find out why reviews are skipped."
+   },
+   {
+    "text": "Report the developer's behaviour to the developer's functional manager.",
+    "correct": false,
+    "why": "Escalation comes after the team lead's own attempt, and no conversation has yet taken place."
+   },
+   {
+    "text": "Withdraw the developer's merge rights until the reviews are being done.",
+    "correct": false,
+    "why": "This punishes before anyone has spoken to the developer, and damages trust in the team."
+   }
+  ],
+  "rules": [
+   "R12",
+   "R10"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A ground-rule breach is handled by referring to the team charter the team agreed; repeated breaches are addressed privately first.",
+  "trap": "A reminder to everyone feels tactful because nobody is singled out. Everyone knows whom it is aimed at, and the person concerned has still not been asked."
+ },
+ {
+  "id": "m7-q13",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "An energy company's agile team is building an inspection app for wind turbine technicians, working in two-week iterations. The product owner has written the first stories, but the technicians give conflicting descriptions of how an inspection should be recorded, and two workshops have not settled the matter. The technicians are available to try software on site. What is the best course of action?",
+  "options": [
+   {
+    "text": "Hold further workshops until the technicians approve a full specification.",
+    "correct": false,
+    "why": "Two workshops have not produced clarity; more discussion without something to try repeats the same approach."
+   },
+   {
+    "text": "Ask the product owner to choose one description and build the complete app.",
+    "correct": false,
+    "why": "Building everything on an untested choice risks large rework when the technicians first use it."
+   },
+   {
+    "text": "Postpone development until the technicians agree among themselves.",
+    "correct": false,
+    "why": "This waits for an agreement that discussion has already failed to produce."
+   },
+   {
+    "text": "Build one simple inspection flow first and get the technicians' feedback.",
+    "correct": true,
+    "why": "When requirements are unclear, a small working increment gives people something concrete to react to."
+   }
+  ],
+  "rules": [
+   "R17",
+   "R08"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "In engineering the habit is to settle the requirements before building, so one more workshop feels diligent. People who cannot describe what they need can usually tell you what is wrong with what they are shown."
+ },
+ {
+  "id": "m7-q14",
+  "pool": "module",
+  "module": "m7",
+  "type": "single",
+  "stem": "A grid operator is modernising a substation. Protection equipment is installed to a certified design under a baselined contract with a change control board. The operators' monitoring screens are developed in iterations by an in-house team, with the control-room manager as product owner. Operators now ask to adjust a trip setting from the screens, which would alter the certified protection design. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the product owner to add the request to the backlog and prioritise it.",
+    "correct": false,
+    "why": "That is sufficient for a change within the screens; this one alters the certified design, which the backlog does not govern."
+   },
+   {
+    "text": "Explain to the operators that a certified protection design cannot be changed.",
+    "correct": false,
+    "why": "This refuses by reflex; a certified design can be changed through the proper process if the change is justified."
+   },
+   {
+    "text": "Assess the impact with the team and take the request through change control.",
+    "correct": true,
+    "why": "The request arises in the adaptive part but touches the certified, baselined design, so formal change control applies."
+   },
+   {
+    "text": "Have the screen team build the function in the next iteration and recertify.",
+    "correct": false,
+    "why": "This starts work on a baselined, certified design before the change authority has decided."
+   }
+  ],
+  "rules": [
+   "R18",
+   "R13"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "A change in the agile part that touches a contractual or regulatory baseline needs formal change control as well.",
+  "trap": "The request comes from the screen team's users, so it looks like ordinary backlog material. What matters is what the change touches, not where it was raised."
+ }
+]

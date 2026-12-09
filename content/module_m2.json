@@ -1,0 +1,123 @@
+{
+ "id": "m2",
+ "order": 2,
+ "title": "Assess before you act",
+ "short": "Assess before acting",
+ "minutes": 17,
+ "intro": "Something new happens, a problem keeps coming back, a stakeholder wants something. PMI's first move is the same in all three: understand before you decide. This module also trains the cases where that move is wrong.",
+ "objectives": [
+  {
+   "text": "Choose the **understand-first** step for a new event, and recognise the three situations in which it no longer applies.",
+   "rules": [
+    "R04"
+   ]
+  },
+  {
+   "text": "Separate a **recurring or unexplained** problem, which needs its root cause found, from one whose cause the stem already states.",
+   "rules": [
+    "R05"
+   ]
+  },
+  {
+   "text": "Handle a request without refusing or agreeing by reflex, and refuse the one kind of request that must be refused.",
+   "rules": [
+    "R06"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R04",
+   "body": "Assessing is an action, not a delay: you look at the facts, with the people who have them, so that the next decision is the right one. An option that fixes, reports or requests before anyone understands is premature."
+  },
+  {
+   "kicker": "Limits of R04",
+   "title": "When assess-first stops applying",
+   "body": "Before choosing the 'assess' option, check the stem for one of these three facts.",
+   "list": [
+    "**Already analysed** or cause known: take the action that follows (submit the request, decide, fix).",
+    "**Approved response exists** for this event: carry it out; do not analyse again.",
+    "**Immediate danger or legal breach:** make it safe first, then find out why."
+   ]
+  },
+  {
+   "rule": "R05",
+   "body": "The signal is repetition: 'again', 'for the third time', 'keeps'. A fix that has already been tried and has not held is a fix aimed at the symptom."
+  },
+  {
+   "rule": "R06",
+   "body": "Two reflexes are wrong: 'no, it is not in scope' and 'yes, of course'. Between them lies the assessment. The one request you do refuse is an unsafe, illegal or unethical one, and you offer a compliant alternative."
+  },
+  {
+   "kicker": "Vocabulary",
+   "title": "Impact assessment or root cause analysis?",
+   "body": "Both are ways of understanding first. They answer different questions.",
+   "list": [
+    "**Impact assessment** looks forward: what would this event or request do to scope, schedule, cost, quality and risk?",
+    "**Root cause analysis** looks backward: why does this problem exist or keep returning?",
+    "A new request needs impact assessment. A repeated defect needs root cause analysis."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A university is refurbishing a chemistry teaching laboratory during the summer break under a baselined schedule. Three weeks before term starts, the fume cupboard installer tells the project manager that the extraction duct route on the drawings clashes with a structural beam. The laboratory manager hears of this and demands that the installer be replaced. What should the project manager do first?",
+   "options": [
+    {
+     "text": "Start the process of replacing the installer, as the laboratory manager demands."
+    },
+    {
+     "text": "Submit a change request to move the opening date of the laboratory."
+    },
+    {
+     "text": "Review the clash on site with the installer and the designer.",
+     "correct": true
+    },
+    {
+     "text": "Tell the installer to route the duct around the structural beam."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "**First**: several of these actions may be right later. Find the earliest sensible one."
+    },
+    {
+     "label": "Approach",
+     "text": "**Baselined schedule**: predictive. Any change to the dates will need a change request, but only once its content is known."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: a clash has **just been reported**, nobody knows its extent, and a stakeholder is already demanding a remedy."
+    },
+    {
+     "label": "Eliminate",
+     "text": "Replacing the installer agrees to a demand by reflex; nothing says the installer is at fault. Rerouting the duct is a fix chosen before anyone knows what the clash involves.",
+     "eliminate": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "A change request needs a known impact, and nothing yet shows the date is lost. No analysis is done, no approved response exists, nobody is in danger: assess-first applies. Review the clash on site."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m2-q01",
+  "m2-q02",
+  "m2-q03",
+  "m2-q04",
+  "m2-q05",
+  "m2-q06",
+  "m2-q07",
+  "m2-q08",
+  "m2-q09",
+  "m2-q10",
+  "m2-q11",
+  "m2-q12"
+ ],
+ "interleaved": []
+}

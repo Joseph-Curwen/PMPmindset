@@ -1,0 +1,126 @@
+{
+ "id": "m3",
+ "order": 3,
+ "title": "Authority, urgency and the schedule",
+ "short": "Authority and escalation",
+ "minutes": 19,
+ "intro": "Three questions decide most 'what now?' items: is this mine to solve, does it need action today, and does it really threaten the finish date? Each has exceptions that the exam likes to test.",
+ "objectives": [
+  {
+   "text": "Separate problems the project manager **solves** from decisions that are **escalated** with analysis and a recommendation.",
+   "rules": [
+    "R07"
+   ]
+  },
+  {
+   "text": "Recognise when waiting or stopping is avoidance and when it is the **plan**: safety, a timeboxed event, an agreed risk response.",
+   "rules": [
+    "R08"
+   ]
+  },
+  {
+   "text": "Check the **critical path** and **float** first, then choose crashing or fast tracking from the constraint the stem fixes.",
+   "rules": [
+    "R09"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R07",
+   "body": "Ask two things: who has the authority to decide this, and have I done my part? Going to the sponsor with analysis and a recommendation for the sponsor's own decision is not handing the problem upward."
+  },
+  {
+   "kicker": "Vocabulary",
+   "title": "Contingency reserve or management reserve?",
+   "body": "Both are money set aside for uncertainty. The question usually tests who may spend it.",
+   "list": [
+    "**Contingency reserve:** for **identified** risks. Using it when such a risk occurs is within the plan, so the project manager acts.",
+    "**Management reserve:** outside the baseline, under management's control. The project manager **requests** it.",
+    "Check the stem: was the event in the risk register, and who releases the money?"
+   ]
+  },
+  {
+   "rule": "R08",
+   "body": "Test for a legitimate wait: can you name what you are waiting **for** (the sprint review, the wind dropping, the area being made safe)? 'To see what happens' is not an answer."
+  },
+  {
+   "rule": "R09"
+  },
+  {
+   "kicker": "Comparison",
+   "title": "Crashing or fast tracking?",
+   "body": "PMI states no preference. The constraint that the stem fixes decides.",
+   "list": [
+    "**Crashing:** add resources to critical activities. It costs money.",
+    "**Fast tracking:** overlap work planned in sequence. It costs little and adds risk of rework.",
+    "**Budget fixed:** do not buy time. **Date fixed** and funds available: extra cost is the lesser evil.",
+    "Nothing stated, or the activity has **float**: analyse before choosing."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A city council is digitising its building-permit archive under a baselined plan. The legal department now advises that a second archive, held by the planning office, must also be digitised. The project manager and the team have analysed the impact: the work would double and need funds beyond the approved budget. The charter names the sponsor as the authority for changes to the project's objectives. What should the project manager do next?",
+   "options": [
+    {
+     "text": "Add the second archive to the plan and set a new baseline."
+    },
+    {
+     "text": "Present the analysis and a recommendation to the sponsor for a decision.",
+     "correct": true
+    },
+    {
+     "text": "Tell the legal department that the scope was fixed in the charter."
+    },
+    {
+     "text": "Work with the team to fit the second archive into the current budget."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "**Next**: find what the stem says is already done. The impact has been **analysed**, so the answer is the step after analysis."
+    },
+    {
+     "label": "Approach",
+     "text": "Baselined plan, charter, approved budget: **predictive**."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: a request that doubles the work and needs money beyond the approved budget, and the charter says who decides such changes."
+    },
+    {
+     "label": "Eliminate",
+     "text": "A changes the baseline on the project manager's own authority. C refuses the request by reflex. Both break a rule.",
+     "eliminate": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "D sounds like owning the problem, and inside your authority it would be right. Doubling the work beyond the approved budget changes the project's objectives: the **sponsor** decides. You bring analysis and a recommendation: B."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m3-q01",
+  "m3-q02",
+  "m3-q03",
+  "m3-q04",
+  "m3-q05",
+  "m3-q06",
+  "m3-q07",
+  "m3-q08",
+  "m3-q09",
+  "m3-q10",
+  "m3-q11"
+ ],
+ "interleaved": [
+  "m3-q12",
+  "m3-q13",
+  "m3-q14"
+ ]
+}

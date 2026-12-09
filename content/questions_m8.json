@@ -1,0 +1,597 @@
+[
+ {
+  "id": "m8-q01",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A logistics company is extending a parcel-sorting hub under a baselined plan. The business case assumed volumes from a retail client that has now confirmed it will not renew its contract. The project manager and the finance controller have analysed the effect: the forecast benefits no longer cover the remaining investment, and they have drafted options. The extension itself is on schedule and within budget. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Continue delivering to the baseline, since the project is performing to plan.",
+    "correct": false,
+    "why": "Being on schedule and within budget is not value; continuing without a decision spends money on benefits that are no longer expected."
+   },
+   {
+    "text": "Suspend the remaining contracts until the company's volumes have recovered.",
+    "correct": false,
+    "why": "Stopping or suspending the project is a governance decision, not the project manager's, and waiting for volumes to recover is not a plan."
+   },
+   {
+    "text": "Present the analysis and a recommendation to the sponsor for a decision.",
+    "correct": true,
+    "why": "The analysis is done and the business case no longer holds; the decision on the project's future belongs to the sponsor, informed by the project manager's evidence."
+   },
+   {
+    "text": "Reduce the hub's capacity in the design to bring the cost below the benefits.",
+    "correct": false,
+    "why": "This changes the project's objectives and baseline on the project manager's own authority; it may be one of the options, but governance decides."
+   }
+  ],
+  "rules": [
+   "R23",
+   "R07"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m8-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "**Next**: the analysis is **already done**, so look for the step that follows it, not for more analysis."
+   },
+   {
+    "label": "Approach",
+    "text": "**Baselined** plan, business case, sponsor: predictive. Decisions about the project's future sit with governance."
+   }
+  ],
+  "exception": "When the business case no longer holds, the project manager does not cancel or reshape the project; the evidence and a recommendation go to the sponsor.",
+  "trap": "A project that is on time and on budget feels healthy, so carrying on looks safe. The measure that matters is whether the benefits still justify the investment."
+ },
+ {
+  "id": "m8-q02",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A logistics company is extending a parcel-sorting hub under a baselined plan. A trade journal reports that a retail client, whose volumes underpin the business case, may switch to another carrier. The project manager checks with the finance controller and the account director: the client has just signed a five-year renewal, and the forecast benefits are unchanged. The plan already includes a business case review at the phase gate in two months. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Continue the work as planned and review the business case at the phase gate.",
+    "correct": true,
+    "why": "The check shows the business case still holds, and the plan already provides the next review; the work goes on and value keeps being examined."
+   },
+   {
+    "text": "Ask the sponsor to confirm that the project should continue before work goes on.",
+    "correct": false,
+    "why": "Nothing has changed, so there is no decision for the sponsor to take; this hands the project manager's own judgement upward and stalls the work."
+   },
+   {
+    "text": "Raise a change request to reduce the hub's capacity as a precaution.",
+    "correct": false,
+    "why": "The forecast is unchanged, so there is no impact to justify a baseline change; this reacts to a report the facts have contradicted."
+   },
+   {
+    "text": "Hold the remaining purchase orders until the client's volumes have been observed.",
+    "correct": false,
+    "why": "This delays the project on the strength of a report that the facts have already contradicted."
+   }
+  ],
+  "rules": [
+   "R23",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m8-1",
+  "trap": "After a worrying report, doing something visible feels more responsible than carrying on. Here the facts were checked and the report was wrong; the planned review keeps watch."
+ },
+ {
+  "id": "m8-q03",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A software company is building a route-planning product in two-week sprints. While reviewing newly submitted code, the team lead notices that one module carries header comments naming another company. Nothing else is known: the code may be open source under a permissive licence, or supplied by a partner. Company policy requires confirmed breaches of intellectual property to be reported to the legal department. What should the team lead do first?",
+  "options": [
+   {
+    "text": "Report the developer to the legal department for a breach of intellectual property.",
+    "correct": false,
+    "why": "A report must rest on facts; so far the origin of the code is unknown and there may be a legitimate explanation."
+   },
+   {
+    "text": "Ask the developer where the code came from and under what terms it may be used.",
+    "correct": true,
+    "why": "The origin is unknown and may be legitimate, so the first step is to establish the facts with the person who submitted the code."
+   },
+   {
+    "text": "Remove the module from the sprint and ask the team to rewrite it from scratch.",
+    "correct": false,
+    "why": "This assumes a breach that has not been established and costs the sprint work that may be unnecessary."
+   },
+   {
+    "text": "Accept the module for now and raise the question at the sprint retrospective.",
+    "correct": false,
+    "why": "A possible legal problem is not left in the product until a later event, and the retrospective is about how the team works."
+   }
+  ],
+  "rules": [
+   "R24",
+   "R04"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m8-2",
+  "exception": "Misconduct is reported on facts; where there may be a misunderstanding, clarify first.",
+  "trap": "Another company's name in the code looks like proof, and reporting at once feels like the ethical move. Without the facts it is an accusation."
+ },
+ {
+  "id": "m8-q04",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A software company is building a route-planning product in two-week sprints. While reviewing newly submitted code, the team lead notices that one module carries header comments naming another company. The developer who wrote it tells the team lead that he copied the code from his previous employer's product without permission. He asks the team lead to keep it quiet, because he can rewrite the module within the sprint. Company policy requires confirmed breaches of intellectual property to be reported to the legal department. What should the team lead do?",
+  "options": [
+   {
+    "text": "Agree that the developer rewrites the module before the sprint review takes place.",
+    "correct": false,
+    "why": "The breach is confirmed; a quiet rewrite conceals it and ignores a policy that requires a report."
+   },
+   {
+    "text": "Remove the module from the product and remind the team of the rules on reuse.",
+    "correct": false,
+    "why": "Removing the code deals with the product but still leaves a confirmed breach unreported."
+   },
+   {
+    "text": "Ask the product owner to decide whether the module stays in the increment.",
+    "correct": false,
+    "why": "The product owner orders the backlog by value; legal compliance is not a priority call, and the breach still goes unreported."
+   },
+   {
+    "text": "Report the facts to the legal department, as the company policy requires.",
+    "correct": true,
+    "why": "The developer has confirmed the facts, and both the policy and the duty to report illegal conduct require the matter to go to the appropriate authority."
+   }
+  ],
+  "rules": [
+   "R24"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m8-2",
+  "trap": "The developer is honest and offers to fix it, so keeping it inside the team feels fair and kind. Condoning a confirmed breach makes the team lead part of it."
+ },
+ {
+  "id": "m8-q05",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A retail bank is developing a mobile account-opening app in two-week sprints, with a product owner from the retail division. The bank announces that it will merge with a competitor next year. The announcement says nothing about individual projects, and team members are asking whether their work will continue. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Assess with the product owner what the merger could mean for the backlog and team.",
+    "correct": true,
+    "why": "A change in the organisation is assessed for its impact on the backlog and on the people affected before anything else is decided."
+   },
+   {
+    "text": "Continue the sprints as planned until management issues instructions for projects.",
+    "correct": false,
+    "why": "This waits to be told; evaluating the impact of organisational change on the project is the project manager's job."
+   },
+   {
+    "text": "Ask the sponsor to decide now whether the project should be continued or stopped.",
+    "correct": false,
+    "why": "The sponsor would be asked to decide with no analysis; escalation comes with evidence and a recommendation."
+   },
+   {
+    "text": "Suspend the current sprint until the merged bank's product strategy is published.",
+    "correct": false,
+    "why": "Nothing yet shows the work is obsolete, and suspending it is not the project manager's decision."
+   }
+  ],
+  "rules": [
+   "R25",
+   "R04"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m8-3",
+  "trap": "A merger is decided far above the project, so it seems natural to keep delivering until someone says otherwise. By then the team may have built the wrong thing."
+ },
+ {
+  "id": "m8-q06",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A retail bank is developing a mobile account-opening app in two-week sprints, with a product owner from the retail division. The bank has announced a merger with a competitor. The project manager and the product owner have assessed the impact: the merged bank will keep the competitor's identity-checking platform, so the objectives and budget approved by the steering committee in the charter no longer fit. They have prepared two options with costs. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Ask the product owner to reorder the backlog around the competitor's platform.",
+    "correct": false,
+    "why": "The product owner orders the backlog within the approved objectives; changing the objectives and budget in the charter is not a backlog decision."
+   },
+   {
+    "text": "Let the team replan the remaining sprints once the merger has been completed.",
+    "correct": false,
+    "why": "This defers a known problem and keeps the team building towards objectives that no longer fit."
+   },
+   {
+    "text": "Take the options and a recommendation to the steering committee for a decision.",
+    "correct": true,
+    "why": "The impact is analysed and it changes the chartered objectives and budget, so the decision belongs to the body that approved them."
+   },
+   {
+    "text": "Hold a workshop with the team to analyse the merger's effect on the product.",
+    "correct": false,
+    "why": "The impact has already been assessed and options prepared; more analysis delays the decision."
+   }
+  ],
+  "rules": [
+   "R25",
+   "R07",
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m8-3",
+  "exception": "A decision to change the project's objectives belongs to governance, on the project manager's analysis.",
+  "trap": "In an agile project, change normally means the product owner reorders the backlog, so that option looks right by habit. It stops being enough when the charter itself no longer fits."
+ },
+ {
+  "id": "m8-q07",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "case": {
+   "id": "C-m8",
+   "text": "A food manufacturer is building a chilled distribution warehouse. The building and its refrigeration plant are delivered by a contractor under a fixed-price agreement with baselined scope and schedule. The warehouse management software is configured by an internal team in two-week iterations, with the logistics manager as product owner. The business case promises 30% lower energy use and fewer picking errors."
+  },
+  "stem": "The environmental regulator publishes a draft rule for consultation that would ban the refrigerant specified for the plant from 2030. It is not known whether or when the rule will be adopted. What should the project manager do?",
+  "options": [
+   {
+    "text": "Raise a change request to replace the refrigerant in the contractor's design.",
+    "correct": false,
+    "why": "The rule is not in force and its effect has not been analysed; changing a fixed-price baseline now is premature, though it may later become the response."
+   },
+   {
+    "text": "Continue with the specified refrigerant until the rule has been adopted.",
+    "correct": false,
+    "why": "This ignores a known threat to the plant; monitoring the external environment and its possible impact is ongoing work."
+   },
+   {
+    "text": "Instruct the contractor to pause work on the plant until the rule is settled.",
+    "correct": false,
+    "why": "Nothing requires the work to stop, and the consultation could take a long time."
+   },
+   {
+    "text": "Record the draft rule as a risk and analyse it with the plant's designer.",
+    "correct": true,
+    "why": "A regulation that may come is an uncertain future event: it is registered and analysed so that a response can be planned."
+   }
+  ],
+  "rules": [
+   "R24",
+   "R20",
+   "R25"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A regulation that may change is a risk to assess and register; one that is in force is a requirement to implement.",
+  "trap": "Compliance is mandatory, so a regulator's document triggers the reflex to change the design at once. A draft is a risk; a rule in force is a requirement."
+ },
+ {
+  "id": "m8-q08",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "case": {
+   "id": "C-m8",
+   "text": "A food manufacturer is building a chilled distribution warehouse. The building and its refrigeration plant are delivered by a contractor under a fixed-price agreement with baselined scope and schedule. The warehouse management software is configured by an internal team in two-week iterations, with the logistics manager as product owner. The business case promises 30% lower energy use and fewer picking errors."
+  },
+  "stem": "To offset rising material prices, the contractor proposes thinner insulation panels for the cold rooms. The panels meet the building code and would cut the contract price by 4%. Nobody has calculated their effect on the warehouse's energy use. What should the project manager do?",
+  "options": [
+   {
+    "text": "Accept the proposal and adjust the contract price, since the panels comply.",
+    "correct": false,
+    "why": "Compliance and a lower price do not show that the promised energy benefit survives; the effect has not been assessed."
+   },
+   {
+    "text": "Have the energy effect assessed, then use the agreement's change control process.",
+    "correct": true,
+    "why": "The proposal is judged against the benefit in the business case, and a change to the contractual, baselined part is decided through formal change control."
+   },
+   {
+    "text": "Decline the proposal, since the business case depends on lower energy use.",
+    "correct": false,
+    "why": "This refuses by reflex; the effect on energy use is unknown and the proposal may still be worthwhile."
+   },
+   {
+    "text": "Ask the product owner to weigh the saving against other items in the backlog.",
+    "correct": false,
+    "why": "The panels belong to the fixed-price, baselined component, which is not governed through the software backlog."
+   }
+  ],
+  "rules": [
+   "R23",
+   "R18",
+   "R13"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "trap": "A compliant change that saves money looks like an easy yes, and one that touches the headline benefit looks like an easy no. Neither is known until the effect on the benefit is assessed."
+ },
+ {
+  "id": "m8-q09",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "case": {
+   "id": "C-m8",
+   "text": "A food manufacturer is building a chilled distribution warehouse. The building and its refrigeration plant are delivered by a contractor under a fixed-price agreement with baselined scope and schedule. The warehouse management software is configured by an internal team in two-week iterations, with the logistics manager as product owner. The business case promises 30% lower energy use and fewer picking errors."
+  },
+  "stem": "The software has passed acceptance and gone live in the first cold room. Four weeks later, reports show that most pickers still work from printed lists and enter the data into the handheld terminals at the end of the shift. Picking errors have not fallen. The reasons are not known. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Ask the warehouse director to make use of the terminals mandatory on every shift.",
+    "correct": false,
+    "why": "An order from above treats the symptom; the reason people avoid the terminals is still unknown."
+   },
+   {
+    "text": "Proceed to the next cold room, since the software has met its acceptance criteria.",
+    "correct": false,
+    "why": "An accepted system that people do not use delivers none of the promised benefit; rolling it out further repeats the problem."
+   },
+   {
+    "text": "Find out from the pickers and the product owner why the terminals are not used.",
+    "correct": true,
+    "why": "Adoption is part of the project, and the cause is unknown, so the first step is to understand it with the people who do the work."
+   },
+   {
+    "text": "Add extra training sessions on the terminals to the plan for the next cold room.",
+    "correct": false,
+    "why": "Training is a fix chosen before the cause is known; the obstacle may be something else, such as the device or the process."
+   }
+  ],
+  "rules": [
+   "R25",
+   "R23",
+   "R05"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Acceptance was signed, so use of the system feels like an operations matter. The business case promised fewer picking errors, not installed software."
+ },
+ {
+  "id": "m8-q10",
+  "pool": "module",
+  "module": "m8",
+  "type": "multi",
+  "stem": "A project manager is preparing a bid evaluation report for the steering committee of a plant upgrade with a baselined budget. The three bids run to 900 pages and include the suppliers' confidential pricing. Company policy allows confidential data to be processed in the company's approved internal AI assistant, but not in public AI tools. The project manager wants to use AI to summarise the bids. Which two actions should the project manager take? (Choose two)",
+  "options": [
+   {
+    "text": "Remove the supplier names and use a faster public AI tool.",
+    "correct": false,
+    "why": "The pricing remains confidential without the names, and the policy excludes public tools for such data."
+   },
+   {
+    "text": "Use the approved internal assistant for the bid documents.",
+    "correct": true,
+    "why": "The policy allows confidential data in the approved tool, so using it protects the suppliers' information."
+   },
+   {
+    "text": "Submit the summary as produced, since the tool is approved.",
+    "correct": false,
+    "why": "Approval covers how the tool handles data, not the accuracy of what it writes; the project manager remains accountable for the report."
+   },
+   {
+    "text": "Check the summary against the bids before relying on it.",
+    "correct": true,
+    "why": "The output of an AI tool is verified by the person who uses it, because that person stays accountable for the result."
+   },
+   {
+    "text": "Avoid AI for this report, since the bids are confidential.",
+    "correct": false,
+    "why": "The policy provides a compliant way to use AI here; avoiding it is not required."
+   }
+  ],
+  "rules": [
+   "R24"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Once a tool is approved by the company, its output feels approved too. The approval concerns data protection; accuracy remains the user's responsibility."
+ },
+ {
+  "id": "m8-q11",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A hybrid project combines a baselined data-centre fit-out with monitoring software delivered in sprints. The project manager chairs the panel that will select the cabling supplier next week. The project manager's sister has just become sales director at one of the three shortlisted suppliers. She has no part in the bid, and the project manager is confident of judging all bids fairly. What should the project manager do?",
+  "options": [
+   {
+    "text": "Disclose the relationship to the sponsor and step back from the selection.",
+    "correct": true,
+    "why": "Even the appearance of a conflict of interest is disclosed, and the person concerned stays out of the decision until the stakeholders have agreed how to handle it."
+   },
+   {
+    "text": "Remain on the panel and score all bids strictly against the agreed criteria.",
+    "correct": false,
+    "why": "Staying objective in private is not disclosure; the conflict, real or apparent, remains hidden from those relying on the decision."
+   },
+   {
+    "text": "Remove the sister's company from the shortlist to avoid any doubt.",
+    "correct": false,
+    "why": "This penalises a bidder for the project manager's own conflict and is not the project manager's decision to take alone."
+   },
+   {
+    "text": "Obtain the sister's written confirmation and keep it on the bid file.",
+    "correct": false,
+    "why": "This handles the conflict privately; the stakeholders still have not been told and the project manager still decides."
+   }
+  ],
+  "rules": [
+   "R24"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A real or apparent conflict of interest is disclosed and the person steps back; quietly staying objective is not enough.",
+  "trap": "People who know they are fair see no reason to make a fuss. The test is whether the decision could appear compromised to others."
+ },
+ {
+  "id": "m8-q12",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "An insurance company is building a claims portal in two-week sprints. The only developer who understands the interface to the legacy policy system has resigned and will leave in four weeks. Interface work for the next release is spread over the coming three sprints. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the functional manager for a replacement developer with similar skills.",
+    "correct": false,
+    "why": "A replacement may be needed, but would arrive without the specific knowledge, which leaves with the developer."
+   },
+   {
+    "text": "Ask the product owner to move the interface items to a later release.",
+    "correct": false,
+    "why": "Postponing the work does not keep the knowledge; it only moves the problem to a time when the developer is gone."
+   },
+   {
+    "text": "Schedule a handover document as the developer's last task before leaving.",
+    "correct": false,
+    "why": "A document written at the last moment leaves no time for colleagues to apply the knowledge and ask questions."
+   },
+   {
+    "text": "Arrange for the developer to pair with colleagues on the interface from now.",
+    "correct": true,
+    "why": "Knowledge critical to the project is transferred before the person leaves, while there is still time to work on it together."
+   }
+  ],
+  "rules": [
+   "R21",
+   "R10"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "A resignation reads as a staffing problem, so the first thought is a replacement. The scarce thing is what the developer knows."
+ },
+ {
+  "id": "m8-q13",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A hospital trust is building a new radiology wing under a baselined schedule. After the monthly status report is issued, the head of radiology replies by email, copying two directors, that the commissioning sequence 'ignores clinical reality'. She has not raised concerns before, and her message does not say what she objects to. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Reply to all with the reasoning behind the approved commissioning sequence.",
+    "correct": false,
+    "why": "A written defence to a wide audience answers an objection that is not yet understood and tends to harden positions."
+   },
+   {
+    "text": "Meet the head of radiology in person to understand what she objects to.",
+    "correct": true,
+    "why": "A sensitive and unclear matter is handled in conversation, and the concern has to be understood before anything is changed or defended."
+   },
+   {
+    "text": "Forward her message to the sponsor and ask how the project should respond.",
+    "correct": false,
+    "why": "Engaging a stakeholder is the project manager's own job; nothing here exceeds the project manager's authority."
+   },
+   {
+    "text": "Raise a change request to revise the commissioning sequence she disputes.",
+    "correct": false,
+    "why": "A change request needs a known problem and an assessed impact; the objection has not even been explained."
+   }
+  ],
+  "rules": [
+   "R22",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "An email copied to directors invites an equally public reply. The audience makes it tempting to defend the plan before finding out what is wrong."
+ },
+ {
+  "id": "m8-q14",
+  "pool": "module",
+  "module": "m8",
+  "type": "single",
+  "stem": "A port authority is dredging a new berth under a baselined budget. The risk register lists 'rock above dredging depth' with an approved response: mobilise a rock-breaking vessel, funded from the contingency reserve. Survey results now confirm rock in one corner of the berth. The cost of the vessel is within the amount set aside for this risk. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the sponsor to release management reserve for the rock-breaking vessel.",
+    "correct": false,
+    "why": "Management reserve is for unforeseen work; this risk was identified and its response is funded from the contingency reserve inside the baseline."
+   },
+   {
+    "text": "Meet the dredging team and analyse other ways of removing the rock.",
+    "correct": false,
+    "why": "An approved response already covers this event; analysing it again delays the work without reason."
+   },
+   {
+    "text": "Implement the planned response and update the risk register and issue log.",
+    "correct": true,
+    "why": "An identified risk has occurred, so its approved response is carried out, using the contingency set aside for it, and the records are updated."
+   },
+   {
+    "text": "Raise a change request to increase the budget by the cost of the vessel.",
+    "correct": false,
+    "why": "The contingency reserve is part of the baseline, so using it for its risk does not change the budget."
+   }
+  ],
+  "rules": [
+   "R20",
+   "R07",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "When an agreed response already covers the event, follow it; contingency reserve for an identified risk is within the plan.",
+  "trap": "Extra cost usually means asking someone for money, and a new finding usually means analysing first. Both habits are wrong when an approved, funded response is waiting."
+ }
+]

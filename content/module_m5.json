@@ -1,0 +1,129 @@
+{
+ "id": "m5",
+ "order": 5,
+ "title": "Predictive governance: change, plans and closure",
+ "short": "Predictive governance",
+ "minutes": 19,
+ "intro": "Predictive projects run on agreed baselines and documents. This module trains three moves: taking a change through the process, finding the plan that already answers the question, and closing properly, including when a project is cancelled.",
+ "objectives": [
+  {
+   "text": "Place a scenario in the change sequence (**assess → request → decision → update**) and recognise when a step is already done or the decision is the project manager's.",
+   "rules": [
+    "R13"
+   ]
+  },
+  {
+   "text": "Choose the **plan or artefact** that governs a gap, and tell a plan that was not followed from one that needs updating.",
+   "rules": [
+    "R14"
+   ]
+  },
+  {
+   "text": "Apply **formal closure** to completed and terminated projects, with acceptance first and benefit tracking handed over.",
+   "rules": [
+    "R15"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R13",
+   "body": "Ask where the stem stands in the sequence. Not assessed: assess. Assessed: submit. Approved: update and implement. Then check **who decides**: the change management plan may give small changes to the project manager."
+  },
+  {
+   "rule": "R14",
+   "body": "Two different faults. Plan **not followed**: carry it out. Plan followed and **still failing**: change it with the people affected. The stem tells you which one you have."
+  },
+  {
+   "kicker": "Artefacts",
+   "title": "Which document answers which question",
+   "body": "Match the gap in the stem to the artefact that governs it.",
+   "list": [
+    "**How should this stakeholder be involved?** Stakeholder engagement plan.",
+    "**Who gets which information, when and how?** Communications management plan.",
+    "**What does the vendor owe?** The contract or agreement.",
+    "**Is the deliverable complete?** Scope statement and acceptance criteria.",
+    "**How did the team agree to work together?** Team charter."
+   ]
+  },
+  {
+   "kicker": "Look-alikes",
+   "title": "Plans say how; logs and registers say what",
+   "body": "A plan describes the method. A log or register holds the entries.",
+   "list": [
+    "**Risk management plan:** how risks are scored and handled. **Risk register:** the risks themselves.",
+    "**Change management plan:** who may approve what. **Change log:** each request and its status.",
+    "**Issue log:** problems that have happened, each with an owner.",
+    "**Lessons learned register:** filled throughout the project, completed at closure."
+   ]
+  },
+  {
+   "rule": "R15",
+   "body": "Closure is a set of activities, not a date. Completed or **cancelled**, the list is the same; for a cancelled project you also record why it stopped and what state the deliverables are in."
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A shipyard is refitting a ferry under a fixed-price contract with baselined scope; a change control board decides on changes. On a site walk, the project manager learns that an electrician, asked directly by the ferry operator's chief engineer, has already installed four extra charging points on the car deck. No change request exists. What should the project manager do?",
+   "options": [
+    {
+     "text": "Instruct the electrician to remove the charging points."
+    },
+    {
+     "text": "Update the scope statement to include the charging points."
+    },
+    {
+     "text": "Assess the impact and raise a change request for the work done.",
+     "correct": true
+    },
+    {
+     "text": "Report the electrician to the functional manager for discipline."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the project manager do**: the single best action. Note 'has **already installed**' and 'no change request exists'."
+    },
+    {
+     "label": "Approach",
+     "text": "Fixed-price contract, **baselined** scope, a **change control board**: predictive. Changes to the baseline need a decision by the board."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: a change to the baselined scope was built **without approval**."
+    },
+    {
+     "label": "Eliminate",
+     "text": "B edits the baseline with no decision by the board, which simply accepts the change. D deals with a person and leaves the unapproved change where it is.",
+     "eliminate": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "A looks disciplined, but removal is itself unassessed work, and the operator may want the charging points. The rule's exception: assess what was done and regularise it through the process. The board then decides whether it stays: C."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m5-q01",
+  "m5-q02",
+  "m5-q03",
+  "m5-q04",
+  "m5-q05",
+  "m5-q06",
+  "m5-q07",
+  "m5-q08",
+  "m5-q09",
+  "m5-q10",
+  "m5-q11"
+ ],
+ "interleaved": [
+  "m5-q12",
+  "m5-q13",
+  "m5-q14"
+ ]
+}

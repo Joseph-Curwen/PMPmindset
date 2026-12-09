@@ -1,0 +1,589 @@
+[
+ {
+  "id": "m5-q01",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A logistics company is building an automated distribution centre. Scope, schedule and budget are baselined, and a change control board decides on changes. During racking installation, the operations director asks the project manager to add a second packing line so that the centre can handle next year's volumes. Nobody has yet looked at what the addition would involve. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Submit a change request for the packing line to the change control board.",
+    "correct": false,
+    "why": "The board decides on the basis of the impact; a request with no assessment behind it gives the board nothing to decide on."
+   },
+   {
+    "text": "Assess the effect of the packing line on scope, schedule and cost with the team.",
+    "correct": true,
+    "why": "The request is new and its consequences are unknown, so the sequence starts with the impact assessment; the change request follows from it."
+   },
+   {
+    "text": "Explain to the operations director that the scope of the centre is baselined.",
+    "correct": false,
+    "why": "A baseline does not forbid change; refusing before any assessment is the reflex the change control process exists to replace."
+   },
+   {
+    "text": "Instruct the installation contractor to keep floor space free for a second line.",
+    "correct": false,
+    "why": "This starts adapting the work to a change that nobody has assessed or approved."
+   }
+  ],
+  "rules": [
+   "R13",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m5-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "**First**: more than one option belongs to the process; find the earliest step. Note 'nobody has yet looked'."
+   },
+   {
+    "label": "Approach",
+    "text": "**Baselined** scope, schedule and budget and a **change control board**: predictive."
+   }
+  ],
+  "trap": "When a senior manager asks, filing the change request at once looks like the proper formal answer. The request is the second step; it carries the impact assessment with it."
+ },
+ {
+  "id": "m5-q02",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A logistics company is building an automated distribution centre. Scope, schedule and budget are baselined, and a change control board decides on changes. The operations director's request for a second packing line was assessed and submitted last month. Yesterday the board approved it, with eight extra weeks and additional budget. The installation contractor asks when to begin. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Review the impact assessment with the team once more before work begins.",
+    "correct": false,
+    "why": "The assessment was done and the board has decided; analysing again only delays an approved change."
+   },
+   {
+    "text": "Ask the sponsor to confirm the board's decision before anything is changed.",
+    "correct": false,
+    "why": "The board is the change authority and has decided; a second confirmation is an escalation nobody needs."
+   },
+   {
+    "text": "Tell the contractor to begin now and revise the plans at the phase end.",
+    "correct": false,
+    "why": "Work would run for weeks against an outdated baseline, and stakeholders would not know the dates and budget had changed."
+   },
+   {
+    "text": "Update the baselines and plans and communicate the approved change.",
+    "correct": true,
+    "why": "After approval the sequence continues: the plans are updated and stakeholders informed, and the work proceeds on that basis."
+   }
+  ],
+  "rules": [
+   "R13",
+   "R01"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m5-1",
+  "exception": "The change request is already approved: implement it and update the documents rather than analysing it again.",
+  "trap": "Careful managers like to check once more before committing money, and impatient ones start work and tidy the paperwork later. After an approval, the next step is the update."
+ },
+ {
+  "id": "m5-q03",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A hospital is installing a dispensing robot in its pharmacy under a baselined plan. The approved change management plan lets the project manager approve changes that cost less than 5,000 euros and do not affect the schedule; all other changes go to the change control board. The chief pharmacist requests an additional barcode scanner. The team's assessment shows a cost of 3,200 euros and no effect on the schedule. What should the project manager do?",
+  "options": [
+   {
+    "text": "Approve the change and record the decision in the change log.",
+    "correct": true,
+    "why": "The assessed change is below both limits in the change management plan, so the decision belongs to the project manager and is documented."
+   },
+   {
+    "text": "Submit the change request to the change control board for a decision.",
+    "correct": false,
+    "why": "The approved plan gives this decision to the project manager; sending it to the board hands a delegated decision upward."
+   },
+   {
+    "text": "Ask the sponsor to authorise the additional 3,200 euros of spending.",
+    "correct": false,
+    "why": "The change management plan already grants this authority; the sponsor is not needed for a decision within it."
+   },
+   {
+    "text": "Tell the supplier to add the scanner, as the amount is too small to record.",
+    "correct": false,
+    "why": "Authority to approve does not remove the need to document the change and update the plan."
+   }
+  ],
+  "rules": [
+   "R13",
+   "R07"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m5-2",
+  "exception": "The change management plan may let the project manager approve changes below a threshold; then the project manager decides.",
+  "trap": "Many candidates learn 'every change goes to the change control board' as a fixed law. The change management plan defines who decides, and here it names the project manager."
+ },
+ {
+  "id": "m5-q04",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A hospital is installing a dispensing robot in its pharmacy under a baselined plan. The approved change management plan lets the project manager approve changes that cost less than 5,000 euros and do not affect the schedule; all other changes go to the change control board. The chief pharmacist requests a second output chute. The team's assessment shows a cost of 12,000 euros and no effect on the schedule. What should the project manager do?",
+  "options": [
+   {
+    "text": "Approve the change, because the schedule of the project is not affected.",
+    "correct": false,
+    "why": "Both conditions must be met; the cost is above the limit, so the decision is not the project manager's."
+   },
+   {
+    "text": "Split the request into three changes of less than 5,000 euros each.",
+    "correct": false,
+    "why": "Dividing one change to stay under the limit circumvents the governance that the change management plan sets."
+   },
+   {
+    "text": "Submit the change request to the change control board for a decision.",
+    "correct": true,
+    "why": "The assessment is done and the cost exceeds the project manager's limit, so the board is the change authority for this request."
+   },
+   {
+    "text": "Decline the request, because it exceeds the project manager's limit.",
+    "correct": false,
+    "why": "The limit determines who decides, not what the answer is; the request still deserves a decision from the board."
+   }
+  ],
+  "rules": [
+   "R13",
+   "R06"
+  ],
+  "approach": "predictive",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m5-2",
+  "trap": "With the schedule untouched, the change feels harmless enough to wave through. The threshold has two conditions, and the cost breaks one of them."
+ },
+ {
+  "id": "m5-q05",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A city council is building a footbridge under a baselined plan. The communications management plan states that the chair of the residents' association receives a printed progress summary by post every month. She tells the project manager that she has received nothing for three months. The project manager finds that the project administrator has only been publishing the summary on the council's internal network, which she cannot access. What should the project manager do?",
+  "options": [
+   {
+    "text": "Rewrite the communications management plan with a new reporting cycle.",
+    "correct": false,
+    "why": "Nothing shows the plan is wrong; it was not followed, so rewriting it fixes the wrong thing."
+   },
+   {
+    "text": "Invite the chair to attend the weekly site progress meetings.",
+    "correct": false,
+    "why": "This invents a new arrangement when the agreed one has simply not been carried out."
+   },
+   {
+    "text": "Report the administrator's mistake to the project sponsor.",
+    "correct": false,
+    "why": "Correcting how the team executes the plan is within the project manager's authority; the sponsor has no decision to make."
+   },
+   {
+    "text": "Have the printed summary posted to her as the plan states.",
+    "correct": true,
+    "why": "The plan already defines what she should receive; the gap is that it was not followed, so the fix is to follow it."
+   }
+  ],
+  "rules": [
+   "R14",
+   "R07"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m5-3",
+  "trap": "An unhappy stakeholder makes managers reach for something new: an extra meeting, a new plan. First check whether the existing plan was carried out."
+ },
+ {
+  "id": "m5-q06",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A city council is building a footbridge under a baselined plan. The communications management plan states that the chair of the residents' association receives a printed progress summary by post every month. She has received it every month as planned. She now tells the project manager that the summary is of little use to her: it arrives after the association's monthly meeting and says nothing about path closures, the residents' main concern. What should the project manager do?",
+  "options": [
+   {
+    "text": "Continue sending the summary, since the plan is being followed correctly.",
+    "correct": false,
+    "why": "The plan is followed and still fails its purpose; continuing unchanged leaves the stakeholder's need unmet."
+   },
+   {
+    "text": "Agree changes with her and update the communications management plan.",
+    "correct": true,
+    "why": "The plan was executed and does not work for her, so it is revised with the person affected."
+   },
+   {
+    "text": "Remind the chair of the reporting arrangements set out in the plan.",
+    "correct": false,
+    "why": "Pointing to the plan answers a complaint about compliance; her complaint is that the planned report does not serve her."
+   },
+   {
+    "text": "Add the chair to the distribution list for every project report.",
+    "correct": false,
+    "why": "More reports do not solve wrong timing and missing content; communication should fit her need."
+   }
+  ],
+  "rules": [
+   "R14",
+   "R22"
+  ],
+  "approach": "predictive",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m5-3",
+  "exception": "If the plan was followed and still fails, update the plan with the people affected instead of referring to it again.",
+  "trap": "'The answer is in the plan' becomes a habit, and a plan that is being followed looks like a closed case. A plan that is followed and still fails is the signal to change it."
+ },
+ {
+  "id": "m5-q07",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "case": {
+   "id": "C-m5",
+   "text": "A water utility is finishing a predictive project to replace the control system at a treatment plant. An integrator supplied and installed the system under a fixed-price contract. The project management plan lists the closure criteria, including an acceptance certificate signed by the plant operations manager, who will run the system."
+  },
+  "stem": "All site acceptance tests have passed, but the operations manager has not yet signed the certificate. Two functional managers ask for their engineers back this week, and the team considers the project finished. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Release the engineers to their departments, as the tests have passed.",
+    "correct": false,
+    "why": "Releasing resources is a closing activity; acceptance is still missing, and work may be needed to obtain it."
+   },
+   {
+    "text": "Issue the final project report and archive the project records.",
+    "correct": false,
+    "why": "These are closing activities, and a closure criterion in the plan, the signed certificate, is not yet met."
+   },
+   {
+    "text": "Meet the operations manager to obtain his signed acceptance.",
+    "correct": true,
+    "why": "The plan makes the signed certificate a closure criterion, so formal acceptance comes before any other closing activity."
+   },
+   {
+    "text": "Ask the sponsor to sign the certificate in place of the manager.",
+    "correct": false,
+    "why": "The plan names the operations manager; nothing shows he refuses, so going around him is premature and outside the criteria."
+   }
+  ],
+  "rules": [
+   "R15",
+   "R14"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 10,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A project cannot be closed while acceptance is missing: obtain formal acceptance first.",
+  "trap": "Passed tests feel like acceptance, and everyone is pulling the team towards the next job. Tests show the system works; the signature is the formal acceptance the plan requires."
+ },
+ {
+  "id": "m5-q08",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "case": {
+   "id": "C-m5",
+   "text": "A water utility is finishing a predictive project to replace the control system at a treatment plant. An integrator supplied and installed the system under a fixed-price contract. The project management plan lists the closure criteria, including an acceptance certificate signed by the plant operations manager, who will run the system."
+  },
+  "stem": "The certificate is signed and the integrator's contract is closed. The business case promised a 10% reduction in chemical use, which can be measured only after a full year of operation. The sponsor asks whether the project should stay open until the saving is confirmed. What should the project manager recommend?",
+  "options": [
+   {
+    "text": "Close the project once an owner for tracking the saving is agreed.",
+    "correct": true,
+    "why": "Closure does not wait for benefits that arrive later; it needs someone accountable for measuring them after handover."
+   },
+   {
+    "text": "Keep the project open with a small team until the saving is measured.",
+    "correct": false,
+    "why": "The deliverables are accepted; holding people and budget for a year confuses delivering the system with realising its benefit."
+   },
+   {
+    "text": "Extend the integrator's contract to cover measurement of the saving.",
+    "correct": false,
+    "why": "The contract's scope was supply and installation and it is closed; measuring the benefit is the organisation's job."
+   },
+   {
+    "text": "Raise a change request to move the closure date back by one year.",
+    "correct": false,
+    "why": "This formalises keeping the project open; the closure criteria are met and the benefit can be tracked without it."
+   }
+  ],
+  "rules": [
+   "R15",
+   "R23"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 10,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Closure does not wait for benefits that arrive after the project; make sure someone owns tracking them.",
+  "trap": "If success means the benefit, it seems logical to stay open until the benefit is proven. The project closes when its closure criteria are met, with benefit tracking handed to a named owner."
+ },
+ {
+  "id": "m5-q09",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A university is fitting out a chemistry teaching laboratory under a baselined scope and a fixed budget. At the pre-handover inspection, the head of department states that every workbench should have a network socket and says this was expected from the start. The site supervisor believes that sockets were not included. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Raise a change request to add network sockets to the workbenches.",
+    "correct": false,
+    "why": "A change request presumes the sockets are an addition; whether they are in the baseline has not been checked."
+   },
+   {
+    "text": "Tell the head of department that sockets are outside the agreed scope.",
+    "correct": false,
+    "why": "This rests on the supervisor's belief; the approved documents, not memory, settle what was agreed."
+   },
+   {
+    "text": "Instruct the contractor to fit the sockets before the handover date.",
+    "correct": false,
+    "why": "If the sockets are not in the baseline, this is an unapproved change to scope and budget."
+   },
+   {
+    "text": "Check the approved scope statement and its acceptance criteria.",
+    "correct": true,
+    "why": "Two people remember the scope differently; the approved scope documents govern what is included, so they are consulted first."
+   }
+  ],
+  "rules": [
+   "R14",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Any request near handover looks like a late change, so the change request seems the disciplined answer. First establish from the baseline whether it is a change at all."
+ },
+ {
+  "id": "m5-q10",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A food manufacturer is installing a bottling line under a baselined plan. A vendor supplies and commissions the line under a signed agreement. After delivery, the vendor states that operator training is an extra service and sends a quotation for it. The manufacturer's production manager insists that training was included. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Raise a change request to fund the operator training.",
+    "correct": false,
+    "why": "This accepts the vendor's position before anyone has checked whether training is already part of the agreement."
+   },
+   {
+    "text": "Review what the agreement says about operator training.",
+    "correct": true,
+    "why": "A dispute about what a vendor owes is governed by the agreement, so its terms are checked before any other step."
+   },
+   {
+    "text": "Ask the sponsor to raise the matter with the vendor's management.",
+    "correct": false,
+    "why": "Managing the vendor is the project manager's job, and there are no facts yet on which to escalate."
+   },
+   {
+    "text": "Withhold the vendor's next payment until the training is delivered.",
+    "correct": false,
+    "why": "This takes the production manager's side without evidence and may itself breach the agreement."
+   }
+  ],
+  "rules": [
+   "R14"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 5,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "With the vendor and an internal manager each certain of their position, it is tempting to pick a side or find the money. The signed agreement decides what is owed."
+ },
+ {
+  "id": "m5-q11",
+  "pool": "module",
+  "module": "m5",
+  "type": "multi",
+  "stem": "After a strategic review, a pharmaceutical company cancels a predictive project to build a pilot production suite; construction is 60% complete. The sponsor has confirmed the decision in writing. A construction contractor is still engaged under an agreement. The team proposes simply filing the documents, since nothing will be handed over. Which two actions should the project manager take? (Choose two)",
+  "options": [
+   {
+    "text": "Document the status of the deliverables and the reason for termination.",
+    "correct": true,
+    "why": "A cancelled project is still closed formally, and the record of what exists and why work stopped is part of that closure."
+   },
+   {
+    "text": "Complete the current construction stage so that the work is not wasted.",
+    "correct": false,
+    "why": "The project is cancelled; continuing to build spends money that nobody has authorised any longer."
+   },
+   {
+    "text": "Close the contractor's agreement according to its termination terms.",
+    "correct": true,
+    "why": "Contract and financial closure belong to formal closure, and the agreement defines how an early end is handled."
+   },
+   {
+    "text": "Ask the sponsor to reconsider, given that 60% is already built.",
+    "correct": false,
+    "why": "The decision belongs to governance and is confirmed in writing; money already spent is not an argument to reopen it."
+   },
+   {
+    "text": "Archive the files without a lessons review, as nothing was delivered.",
+    "correct": false,
+    "why": "Final lessons learned are a closing activity for terminated projects too, and an early end usually has much to teach."
+   }
+  ],
+  "rules": [
+   "R15"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 10,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "A cancelled project feels like something to leave behind quickly, and 60% built feels too valuable to drop. Termination changes the reason for closing, not the need to close properly."
+ },
+ {
+  "id": "m5-q12",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A bank's team is developing a mobile payments feature in two-week sprints, with a product owner who orders the backlog. The project manager, who previously led predictive projects, sees that the developers choose their own tasks at sprint planning. A department head asks the project manager to assign each task to a named developer so that she knows whom to contact. What should the project manager do?",
+  "options": [
+   {
+    "text": "Keep task selection with the developers and show her the task board.",
+    "correct": true,
+    "why": "In an agile team the developers organise their own work; the task board gives the department head the visibility she is asking for."
+   },
+   {
+    "text": "Assign the tasks by skill and publish the list of named owners.",
+    "correct": false,
+    "why": "Assigning work is the project manager's role in a predictive project; here it takes away the team's self-organisation."
+   },
+   {
+    "text": "Ask the product owner to allocate the tasks to individual developers.",
+    "correct": false,
+    "why": "The product owner decides what is built and in which order; how the work is shared out belongs to the developers."
+   },
+   {
+    "text": "Assign the tasks just for this sprint, to meet the department head's need.",
+    "correct": false,
+    "why": "A temporary override still removes the team's ownership, and her need for a contact can be met without it."
+   }
+  ],
+  "rules": [
+   "R11",
+   "R02"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "In predictive projects the project manager assigns work, and a named owner per task looks like plain good management. In an agile team the developers decide who does what."
+ },
+ {
+  "id": "m5-q13",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "A rail operator is upgrading a signalling control room. Equipment installation follows a baselined schedule; the operator display software is developed in sprints from a backlog. The supplier of the equipment racks, which belong to the baselined installation, announces that delivery will be ten days late. The schedule has not yet been checked. Department heads ask for a revised opening date. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Give the department heads an opening date that is ten days later.",
+    "correct": false,
+    "why": "A ten-day late delivery is not yet a ten-day late opening; that depends on float, which has not been checked."
+   },
+   {
+    "text": "Pay the supplier for express delivery to recover the ten days.",
+    "correct": false,
+    "why": "Buying time before knowing whether the delay matters may spend money on an activity that has float."
+   },
+   {
+    "text": "Check whether rack installation has float or is on the critical path.",
+    "correct": true,
+    "why": "The delay touches the baselined schedule, so its effect on the critical path is analysed before any recovery or new date."
+   },
+   {
+    "text": "Ask the product owner to reorder the backlog to absorb the delay.",
+    "correct": false,
+    "why": "The racks belong to the baselined installation; the software backlog does not govern that component."
+   }
+  ],
+  "rules": [
+   "R09",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "When people ask for a date, managers want to give one, so adding ten days seems honest. A delay on an activity with float may not move the end date at all."
+ },
+ {
+  "id": "m5-q14",
+  "pool": "module",
+  "module": "m5",
+  "type": "single",
+  "stem": "An energy company is building a battery storage site. The civil and electrical works are baselined, with a contingency reserve for the risks in the risk register; the control software is developed in iterations. The sponsor controls a management reserve. During excavation, an undocumented drainage culvert is found, an event that is not in the risk register. The team's analysis shows that diverting it costs 180,000 euros. What should the project manager do?",
+  "options": [
+   {
+    "text": "Fund the diversion from the contingency reserve held for other risks.",
+    "correct": false,
+    "why": "Contingency reserve is set aside for identified risks; this event was not among them, and those risks remain."
+   },
+   {
+    "text": "Ask the product owner to drop backlog items to free 180,000 euros.",
+    "correct": false,
+    "why": "This moves money between components without authority and cuts software value to pay for a civil works event."
+   },
+   {
+    "text": "Instruct the contractor to proceed and settle the cost at project end.",
+    "correct": false,
+    "why": "This commits 180,000 euros with no approved funding and postpones a decision that is not the project manager's."
+   },
+   {
+    "text": "Request management reserve from the sponsor, with the team's analysis.",
+    "correct": true,
+    "why": "Management reserve covers unforeseen work and is under the sponsor's control, so the project manager brings the analysis and asks for it."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R20"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Funds beyond the approved budget or from management reserve are the sponsor's decision; the project manager escalates with analysis and a request.",
+  "trap": "A reserve is sitting in the project budget and the work is clearly needed, so using it feels like ownership. Contingency belongs to identified risks; funds for an unforeseen event need the sponsor's approval."
+ }
+]

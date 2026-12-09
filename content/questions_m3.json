@@ -1,0 +1,587 @@
+[
+ {
+  "id": "m3-q01",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A hospital is refurbishing a surgical ward under a baselined budget. The risk register lists the possibility that the old medical gas pipework fails its pressure test, with a planned response and an amount in the contingency reserve. The pipework has now failed the test, and replacing it will cost less than the amount set aside. The project management plan authorises the project manager to use contingency reserve for identified risks. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the sponsor to approve the replacement cost before work continues.",
+    "correct": false,
+    "why": "The plan gives this decision to the project manager; sending it upward hands over the manager's own job and delays the response."
+   },
+   {
+    "text": "Implement the planned response using the contingency reserve.",
+    "correct": true,
+    "why": "An identified risk has occurred, a response is planned and the plan authorises the spend, so this is inside the project manager's authority."
+   },
+   {
+    "text": "Submit a change request to increase the approved budget.",
+    "correct": false,
+    "why": "The money is already set aside for this risk and the cost is below it, so the budget does not need to change."
+   },
+   {
+    "text": "Ask the team to analyse other ways of dealing with the pipework.",
+    "correct": false,
+    "why": "A planned response already covers the event; analysing again delays work that the plan has already decided."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R20"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": "P-m3-1",
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "A plain **what should the project manager do**: the single best action. Notice what the stem says is already **planned** and **authorised**."
+   },
+   {
+    "label": "Approach",
+    "text": "Baselined budget, risk register, contingency reserve: **predictive**."
+   }
+  ],
+  "trap": "Many managers ask the sponsor before spending any unplanned-looking sum, to be safe. Here the sum was planned and the authority is written down, so asking is handing your own decision upward."
+ },
+ {
+  "id": "m3-q02",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A hospital is refurbishing a surgical ward under a baselined budget. The ventilation contractor has become insolvent, an event that was not in the risk register. The project manager and the team have analysed the options, and the best replacement contractor costs more than the remaining contingency reserve. Under the project's governance, management reserve is released by the sponsor. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Appoint the replacement contractor and report the overrun at the next review.",
+    "correct": false,
+    "why": "This commits money beyond the approved budget, a decision the stem gives to the sponsor."
+   },
+   {
+    "text": "Ask the team to analyse the replacement options in more detail.",
+    "correct": false,
+    "why": "The stem says the options have been analysed; repeating the analysis postpones a decision that is now needed."
+   },
+   {
+    "text": "Reduce the scope of the later ward works to free the money needed.",
+    "correct": false,
+    "why": "This changes the approved scope to avoid asking for a decision that belongs to the sponsor."
+   },
+   {
+    "text": "Present the analysis and a recommendation to the sponsor to request reserve.",
+    "correct": true,
+    "why": "The cost exceeds what the project manager may spend and the sponsor releases management reserve, so the matter is escalated with analysis and a recommendation."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R04"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m3-1",
+  "exception": "Funds beyond the approved budget or from management reserve are the sponsor's decision, so escalating with analysis and a recommendation is the correct move here.",
+  "trap": "A manager who was told to bring solutions rather than problems feels that going to the sponsor is weakness. Bringing the analysis and a recommendation for a decision that is the sponsor's is the solution."
+ },
+ {
+  "id": "m3-q03",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A university is building a research laboratory. The fit-out follows a baselined schedule, while the laboratory booking software is developed in sprints. During the fit-out, a technician reports a smell of gas beside a newly installed supply line where two crews are working. The fit-out milestone is due tomorrow. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Ask the installer to inspect the supply line after the current shift.",
+    "correct": false,
+    "why": "People stay exposed to a possible gas leak for the rest of the shift; safety is not traded against the milestone."
+   },
+   {
+    "text": "Assess the effect of a stoppage on tomorrow's fit-out milestone.",
+    "correct": false,
+    "why": "Assessing first is the usual order, but with immediate danger to people the area is made safe first and the analysis follows."
+   },
+   {
+    "text": "Stop work in the affected area and have it made safe.",
+    "correct": true,
+    "why": "A possible gas leak is an immediate danger to the crews, so stopping the affected work is the correct first action."
+   },
+   {
+    "text": "Record the report in the issue log for the weekly site meeting.",
+    "correct": false,
+    "why": "Logging is needed, but leaving the crews at work until a weekly meeting defers a danger that exists now."
+   }
+  ],
+  "rules": [
+   "R08",
+   "R24"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Stopping the affected work immediately is correct for a safety problem; it is not the same as pausing the project to avoid a decision.",
+  "trap": "With a milestone due tomorrow, checking the schedule effect before interrupting work feels disciplined. When people may be in danger, the order reverses: make it safe, then analyse."
+ },
+ {
+  "id": "m3-q04",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A logistics company is developing a warehouse picking app in two-week sprints. During the sprint, a warehouse supervisor who has seen an early build tells the project manager that larger buttons would make the picking screen easier to use. The supervisor says it is not urgent. The sprint review, which the product owner attends, is in two days. What should the project manager do?",
+  "options": [
+   {
+    "text": "Invite the supervisor to raise the idea at the sprint review.",
+    "correct": true,
+    "why": "The idea is not urgent and the sprint review is in two days; that event is where product feedback is collected for the product owner."
+   },
+   {
+    "text": "Ask the developers to enlarge the buttons during this sprint.",
+    "correct": false,
+    "why": "This puts unprioritised work into the running sprint on the project manager's own decision."
+   },
+   {
+    "text": "Place the idea at the top of the backlog for the next sprint.",
+    "correct": false,
+    "why": "Ordering the backlog is the product owner's decision, not the project manager's."
+   },
+   {
+    "text": "Explain to the supervisor that the screen design is already agreed.",
+    "correct": false,
+    "why": "This refuses useful feedback by reflex instead of sending it to the place where it is assessed."
+   }
+  ],
+  "rules": [
+   "R08",
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m3-2",
+  "exception": "Non-urgent feedback and new ideas wait for the sprint review; waiting inside a timebox is the process, not avoidance.",
+  "trap": "If you have learned that waiting is the wrong answer, bringing the idea to an event two days away looks like avoidance. For non-urgent feedback inside a sprint, the review is the process working."
+ },
+ {
+  "id": "m3-q05",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A logistics company is developing a warehouse picking app in two-week sprints. During the sprint, a warehouse supervisor tells the project manager that the handheld scanners the developers need for testing will not be released this week because of a stock count. Without scanners the sprint's stories cannot be tested. A developer suggests raising the matter at the sprint review in two days. What should the project manager do?",
+  "options": [
+   {
+    "text": "Raise the scanner problem at the sprint review as the developer suggests.",
+    "correct": false,
+    "why": "The review collects feedback on the product; a blocker that stops testing today is not left for two days."
+   },
+   {
+    "text": "Ask the product owner to remove the untested stories from the sprint.",
+    "correct": false,
+    "why": "This accepts the loss before anyone has tried to remove the impediment."
+   },
+   {
+    "text": "Tell the developers to mark the stories as done and test them later.",
+    "correct": false,
+    "why": "Untested stories are not done; this hides the problem instead of removing it."
+   },
+   {
+    "text": "Agree with the supervisor today how the developers can get scanners.",
+    "correct": true,
+    "why": "The team is blocked now and the supervisor controls the scanners, so the project manager works with that unit to remove the impediment at once."
+   }
+  ],
+  "rules": [
+   "R08",
+   "R10"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m3-2",
+  "trap": "Agile events are a convenient place to park anything uncomfortable. A blocker is not feedback: it is removed when it appears, not presented at the next event."
+ },
+ {
+  "id": "m3-q06",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A utility is building a substation under a baselined schedule. The fencing supplier announces a ten-day delay. The scheduler confirms that the fencing activity has 18 days of total float and that no other activity is affected. The site manager proposes paying for a second fencing crew to keep the original dates. What should the project manager do?",
+  "options": [
+   {
+    "text": "Record the new fencing dates and monitor the remaining float.",
+    "correct": true,
+    "why": "The delay is smaller than the float and nothing else is affected, so no recovery action is needed; the remaining float is watched."
+   },
+   {
+    "text": "Approve the second fencing crew to keep the original dates.",
+    "correct": false,
+    "why": "This spends money to protect dates that do not affect completion."
+   },
+   {
+    "text": "Submit a change request to move the project completion date.",
+    "correct": false,
+    "why": "The completion date is not affected, so there is no baseline change to request."
+   },
+   {
+    "text": "Start the security system installation in parallel to save time.",
+    "correct": false,
+    "why": "Overlapping work adds risk of rework to recover time that the project does not need."
+   }
+  ],
+  "rules": [
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A delay on an activity with float may need no recovery action; the stem states that the float exceeds the delay.",
+  "trap": "A supplier delay triggers the urge to recover it. On an activity with enough float, paying to recover it buys nothing."
+ },
+ {
+  "id": "m3-q07",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "An airport is replacing its baggage control system under a baselined schedule and budget. Integration testing, on the critical path, is three weeks behind. The team has analysed two ways to recover the time: adding contract testers at extra cost, or running operator training in parallel with the final test cycle at no extra cost but with some risk of rework. The sponsor has stated that no additional funds are available. What is the best course of action?",
+  "options": [
+   {
+    "text": "Ask the sponsor to move the opening date by three weeks.",
+    "correct": false,
+    "why": "Recovery is possible within the constraints, so asking for a later date accepts a delay that can be avoided."
+   },
+   {
+    "text": "Add contract testers to the critical testing activities.",
+    "correct": false,
+    "why": "Adding resources costs money, and the stem says no additional funds are available."
+   },
+   {
+    "text": "Run operator training in parallel with final testing.",
+    "correct": true,
+    "why": "With the budget fixed, overlapping the work recovers the time without extra cost; the rework risk is the price and has to be managed."
+   },
+   {
+    "text": "Shorten the final test cycle to recover the three weeks.",
+    "correct": false,
+    "why": "Cutting testing changes the agreed quality work to gain time; it is not one of the analysed recovery options."
+   }
+  ],
+  "rules": [
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m3-3",
+  "exception": "When the stem fixes the budget, do not buy time: re-sequence or overlap the work instead.",
+  "trap": "Under time pressure the instinct is to add people. That is crashing, and it needs money the stem says is not there."
+ },
+ {
+  "id": "m3-q08",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "An airport is replacing its baggage control system under a baselined schedule and budget. Integration testing, on the critical path, is three weeks behind. The team has analysed two ways to recover the time: adding contract testers at extra cost, or running operator training in parallel with the final test cycle at no extra cost but with some risk of rework. The sponsor has approved additional funds for recovery and has stated that added rework risk before opening is not acceptable. What is the best course of action?",
+  "options": [
+   {
+    "text": "Ask the sponsor to move the opening date by three weeks.",
+    "correct": false,
+    "why": "Recovery is possible and funded, so asking for a later date accepts a delay that can be avoided."
+   },
+   {
+    "text": "Add contract testers to the critical testing activities.",
+    "correct": true,
+    "why": "Funds are approved and rework risk is ruled out, so adding resources to the critical activities fits the stated constraints."
+   },
+   {
+    "text": "Run operator training in parallel with final testing.",
+    "correct": false,
+    "why": "Overlapping costs nothing but adds the rework risk that the sponsor has said is not acceptable."
+   },
+   {
+    "text": "Shorten the final test cycle to recover the three weeks.",
+    "correct": false,
+    "why": "Cutting testing changes the agreed quality work to gain time; it is not one of the analysed recovery options."
+   }
+  ],
+  "rules": [
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m3-3",
+  "exception": "Crashing is chosen when funds are available or the date matters more than cost; here the funds are approved and the risk of overlapping is excluded.",
+  "trap": "The free option looks like the responsible one, and some courses teach a preference for fast tracking. PMI states no preference; the constraints in the stem decide."
+ },
+ {
+  "id": "m3-q09",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "case": {
+   "id": "C-m3",
+   "text": "A food manufacturer is installing a bottling line under a baselined schedule and budget. The filling machine, on the critical path, will arrive four weeks late; this was not an identified risk. The commissioning date is fixed by a supply agreement with a retailer. The sponsor controls the management reserve."
+  },
+  "stem": "The procurement lead suggests waiting until the machine has shipped before replanning, because the supplier's date may still improve. What should the project manager do?",
+  "options": [
+   {
+    "text": "Wait for the confirmed shipping date before changing the plan.",
+    "correct": false,
+    "why": "Waiting uses up the time in which recovery options are still open, on an activity that drives the fixed date."
+   },
+   {
+    "text": "Inform the retailer that commissioning will be four weeks late.",
+    "correct": false,
+    "why": "Nothing yet shows that the date is lost; this accepts the delay before any recovery has been examined."
+   },
+   {
+    "text": "Suspend the installation contractors until the machine arrives.",
+    "correct": false,
+    "why": "Pausing the work does nothing to recover the four weeks and may waste time on activities that could proceed."
+   },
+   {
+    "text": "Work with the team now on options to recover the four weeks.",
+    "correct": true,
+    "why": "The delay is on the critical path and the date is fixed, so the project manager acts now and looks for recovery with the team."
+   }
+  ],
+  "rules": [
+   "R08",
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "Replanning on an uncertain date feels like wasted effort, so waiting for firm information seems sensible. On the critical path every week of waiting removes recovery options."
+ },
+ {
+  "id": "m3-q10",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "case": {
+   "id": "C-m3",
+   "text": "A food manufacturer is installing a bottling line under a baselined schedule and budget. The filling machine, on the critical path, will arrive four weeks late; this was not an identified risk. The commissioning date is fixed by a supply agreement with a retailer. The sponsor controls the management reserve."
+  },
+  "stem": "The team finds that the installation activities cannot be overlapped. A second installation crew would recover the four weeks, at a cost above the remaining contingency reserve. The analysis is documented. What should the project manager do next?",
+  "options": [
+   {
+    "text": "Take the analysis and a recommendation to the sponsor to decide.",
+    "correct": true,
+    "why": "The date is fixed, so the extra cost is the lesser evil, but the money exceeds the project manager's authority and the sponsor controls the reserve."
+   },
+   {
+    "text": "Engage the second crew and report the extra cost at month end.",
+    "correct": false,
+    "why": "The technique fits the fixed date, but committing funds beyond the budget is not the project manager's decision."
+   },
+   {
+    "text": "Tell the retailer that the commissioning date can no longer be met.",
+    "correct": false,
+    "why": "A funded recovery may still be approved; giving up a fixed date is not the project manager's call."
+   },
+   {
+    "text": "Ask the team to look again for activities that could overlap.",
+    "correct": false,
+    "why": "The stem says the activities cannot be overlapped and the analysis is documented; repeating it delays the decision."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R09"
+  ],
+  "approach": "predictive",
+  "domain": "Process",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Funds beyond the approved budget or from management reserve belong to the sponsor, so the right technique still needs the sponsor's decision.",
+  "trap": "Having found the technical answer, a manager under a fixed date wants to place the order at once. The choice of technique is yours; money from the management reserve is not."
+ },
+ {
+  "id": "m3-q11",
+  "pool": "module",
+  "module": "m3",
+  "type": "multi",
+  "stem": "A project manager leads a hybrid project: a data centre fit-out under a baselined plan, and a data platform built in sprints with a product owner. The governance plan reserves changes to the charter and the release of management reserve for the steering committee. Five decisions are open before the next committee meeting. Which two decisions should the project manager take to the committee? (Choose two)",
+  "options": [
+   {
+    "text": "Extend the objectives in the charter to cover a second region.",
+    "correct": true,
+    "why": "Changing the charter's objectives is reserved for the steering committee."
+   },
+   {
+    "text": "Settle two engineers' disagreement about the cabling sequence.",
+    "correct": false,
+    "why": "A working disagreement inside the team is resolved within the project, not by a governance body."
+   },
+   {
+    "text": "Fund an unplanned licence cost from the management reserve.",
+    "correct": true,
+    "why": "The governance plan gives the release of management reserve to the steering committee."
+   },
+   {
+    "text": "Reorder the platform backlog after the latest sprint review.",
+    "correct": false,
+    "why": "The order of the backlog is the product owner's decision in the adaptive part."
+   },
+   {
+    "text": "Use contingency reserve for an identified risk that has occurred.",
+    "correct": false,
+    "why": "Using contingency reserve for an identified risk is within the plan and within the project manager's authority."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Some managers bring everything open to the steering committee to be covered; others bring nothing, to look in control. The governance plan says which decisions belong to it."
+ },
+ {
+  "id": "m3-q12",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "An insurer is building a claims portal in two-week iterations. For the third iteration in a row, stories accepted by the product owner have produced defects once they reached the shared test environment. Team members give different explanations for this. The next iteration starts tomorrow. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Ask the product owner to add a hardening iteration to the plan.",
+    "correct": false,
+    "why": "Extra time for fixing treats the defects that exist and leaves whatever produces them in place."
+   },
+   {
+    "text": "Bring in an additional tester to check stories before acceptance.",
+    "correct": false,
+    "why": "More inspection catches defects later in the same way; the reason they arise is still unknown."
+   },
+   {
+    "text": "Work with the team to find why the defects keep appearing.",
+    "correct": true,
+    "why": "The problem recurs and the explanations differ, so the cause is found with the people who do the work before a fix is chosen."
+   },
+   {
+    "text": "Tighten the definition of done to require a second code review.",
+    "correct": false,
+    "why": "This may be the right fix, but it is chosen before anyone knows whether reviews are the cause."
+   }
+  ],
+  "rules": [
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "Each of the fixes is something an experienced manager has seen work elsewhere, so picking one feels efficient. With three different explanations on the table, any fix is a guess."
+ },
+ {
+  "id": "m3-q13",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A clinic is being equipped under a fixed-price agreement with a baselined room layout, while its patient booking app is developed in sprints. The head nurse asks an installation technician to move two wall sockets in a treatment room, saying it is ten minutes' work. The technician asks the project manager what to do. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Tell the technician to move the sockets while the wall is open.",
+    "correct": false,
+    "why": "This accepts a change to the baselined layout by reflex, without knowing what it affects."
+   },
+   {
+    "text": "Review with the installation lead what moving the sockets affects.",
+    "correct": true,
+    "why": "The request touches the baselined layout, so it is neither refused nor accepted: its effect is assessed first, then it follows change control."
+   },
+   {
+    "text": "Explain to the head nurse that the layout is fixed by the agreement.",
+    "correct": false,
+    "why": "This refuses the request outright before anyone has assessed it."
+   },
+   {
+    "text": "Ask the product owner to add the socket move to the backlog.",
+    "correct": false,
+    "why": "The backlog governs the booking app; the sockets belong to the baselined, contractual part of the project."
+   }
+  ],
+  "rules": [
+   "R06",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "People",
+  "task": 6,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "A ten-minute job for a senior user is the kind of favour that keeps relations smooth on site. Small unassessed changes to a contractual layout are how scope and cost drift."
+ },
+ {
+  "id": "m3-q14",
+  "pool": "module",
+  "module": "m3",
+  "type": "single",
+  "stem": "A software team at a training provider works in sprints. After a user feedback session, the product owner tells the scrum master that one developer was dismissive towards two users. The scrum master was not present, and nobody has yet asked the developer about it. What should the scrum master do first?",
+  "options": [
+   {
+    "text": "Remove the developer from the remaining user feedback sessions.",
+    "correct": false,
+    "why": "This acts on one account of the session before the developer has been heard."
+   },
+   {
+    "text": "Remind the team of its working agreements at the daily scrum.",
+    "correct": false,
+    "why": "A public reminder responds to an account that has not been checked, and the team will guess whom it is about."
+   },
+   {
+    "text": "Report the incident to the developer's functional manager.",
+    "correct": false,
+    "why": "This passes the matter outside the team before the scrum master has understood what happened."
+   },
+   {
+    "text": "Talk privately with the developer to hear their account.",
+    "correct": true,
+    "why": "The scrum master has one second-hand account, so the first step is to understand what happened from the person involved."
+   }
+  ],
+  "rules": [
+   "R04"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "When a respected colleague reports bad behaviour, acting on it straight away feels like taking it seriously. Hearing the other person first is what makes any later action fair."
+ }
+]
