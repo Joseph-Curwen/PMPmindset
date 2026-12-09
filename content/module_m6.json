@@ -1,0 +1,175 @@
+{
+ "id": "m6",
+ "order": 6,
+ "title": "Agile and hybrid governance",
+ "short": "Agile and hybrid",
+ "minutes": 20,
+ "intro": "Agile and hybrid questions turn on who decides what, and through which channel. This module trains the backlog, the sprint goal, feedback loops, component-by-component governance, and how an organisation moves to agile.",
+ "objectives": [
+  {
+   "text": "Route new and changed requirements to the **product backlog** and the **product owner**, and judge mid-sprint requests against the **sprint goal**.",
+   "rules": [
+    "R16"
+   ]
+  },
+  {
+   "text": "Choose small increments and the right event for **feedback**, and prepare people for agile step by step.",
+   "rules": [
+    "R17",
+    "R19"
+   ]
+  },
+  {
+   "text": "Apply each component's own governance in a **hybrid** project, and spot a change that touches the contractual or regulatory baseline.",
+   "rules": [
+    "R18"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "rule": "R16",
+   "body": "Ask two questions of any mid-sprint request: who orders it (the product owner), and does it endanger the sprint goal? If the goal is safe, developers and product owner may agree a change; if not, it waits in the backlog."
+  },
+  {
+   "kicker": "Roles",
+   "title": "Who decides what",
+   "body": "Many wrong options give a decision to the wrong role.",
+   "list": [
+    "**Product owner:** what is built and in which order; whether to cancel a sprint.",
+    "**Developers:** how the work is done and how it is estimated.",
+    "**Scrum master or project manager:** coaches, facilitates, removes impediments; does not order the backlog.",
+    "**Change control board:** changes to a baselined or contractual component of a hybrid project."
+   ]
+  },
+  {
+   "rule": "R17"
+  },
+  {
+   "kicker": "Events",
+   "title": "Which meeting is for what",
+   "body": "Exam options often put the right topic in the wrong meeting.",
+   "list": [
+    "**Daily stand-up:** developers synchronise on progress towards the sprint goal and raise blockers.",
+    "**Backlog refinement:** items are clarified, split and estimated for coming sprints.",
+    "**Sprint review:** stakeholders inspect the increment and give **product** feedback.",
+    "**Retrospective:** the team improves **how it works**."
+   ]
+  },
+  {
+   "rule": "R18",
+   "body": "For every change in a hybrid stem, ask which component it touches. Agile part alone: backlog. Baselined or contractual part: formal change control. Agile part reaching into the contract or a certified design: both."
+  },
+  {
+   "rule": "R19"
+  }
+ ],
+ "worked": [
+  {
+   "stem": "A ticketing company develops its sales platform in two-week sprints. The current sprint goal is to let customers pay with a partner's digital wallet. On day three the partner withdraws from the market, so the goal no longer serves any purpose. The developers ask the scrum master whether they should carry on. What should the scrum master do?",
+   "options": [
+    {
+     "text": "Cancel the sprint and call a new sprint planning session."
+    },
+    {
+     "text": "Ask the product owner to decide whether to cancel the sprint.",
+     "correct": true
+    },
+    {
+     "text": "Tell the developers to complete the sprint as it was planned."
+    },
+    {
+     "text": "Ask the developers to pull the next items from the product backlog."
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the scrum master do**: the single best action."
+    },
+    {
+     "label": "Approach",
+     "text": "**Sprints**, a **sprint goal**, a scrum master: agile. The product backlog and the product owner govern what is built."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: the sprint goal has become **obsolete** in the middle of the sprint."
+    },
+    {
+     "label": "Eliminate",
+     "text": "C finishes work that no longer serves a purpose. D lets the developers choose what comes next, which is the product owner's ordering decision.",
+     "eliminate": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "A and B both may end the sprint; they differ in **who decides**. When the sprint goal becomes obsolete, only the product owner can cancel the sprint. The scrum master brings the question to that person: B."
+    }
+   ]
+  },
+  {
+   "stem": "A company makes an insulin pump. The pump's hardware and dosing limits form a certified design, and changes to it go through the company's change control board. The companion phone app is developed in two-week sprints with a product owner. The product owner asks for an app feature that lets clinicians adjust the dosing limits remotely, which alters the certified design. What should the project manager do?",
+   "options": [
+    {
+     "text": "Ask the product owner to order the feature in the backlog for the next sprint."
+    },
+    {
+     "text": "Ask the developers to start on the feature while approval is being sought."
+    },
+    {
+     "text": "Decline the feature because the dosing limits are part of a certified design."
+    },
+    {
+     "text": "Assess the impact and submit a change request for the certified design.",
+     "correct": true
+    }
+   ],
+   "steps": [
+    {
+     "label": "Stem",
+     "text": "A plain **what should the project manager do**: the single best action."
+    },
+    {
+     "label": "Approach",
+     "text": "A **certified design** under a **change control board**, and an app built in **sprints** with a product owner: hybrid. Note which component the request touches."
+    },
+    {
+     "label": "Problem",
+     "text": "In one line: a feature requested in the agile component would change the certified design."
+    },
+    {
+     "label": "Eliminate",
+     "text": "B starts work before the change is approved. C refuses by reflex: a certified design can change, through the proper process.",
+     "eliminate": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Last two",
+     "text": "A is right for a change that stays inside the app. This one **alters the certified design**, so backlog ordering is not enough: it needs formal change control as well. D."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  "m6-q01",
+  "m6-q02",
+  "m6-q03",
+  "m6-q04",
+  "m6-q05",
+  "m6-q06",
+  "m6-q07",
+  "m6-q08",
+  "m6-q09",
+  "m6-q10",
+  "m6-q11"
+ ],
+ "interleaved": [
+  "m6-q12",
+  "m6-q13",
+  "m6-q14"
+ ]
+}

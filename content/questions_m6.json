@@ -1,0 +1,589 @@
+[
+ {
+  "id": "m6-q01",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A retail bank is developing a mortgage-application app in two-week sprints. The product owner, a lending manager who is new to the role, has not ordered the product backlog for tomorrow's sprint planning. She tells the scrum master that he knows the product well enough and asks him to put the items in order for her. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Order the backlog items for her using feedback from recent sprint reviews.",
+    "correct": false,
+    "why": "Ordering the backlog is the product owner's accountability; a scrum master who does it replaces the business's judgement of value with his own."
+   },
+   {
+    "text": "Help her order the items by coaching her on how to judge their value.",
+    "correct": true,
+    "why": "She stays accountable for the order; the scrum master's part is to coach her so that she can make the decision herself."
+   },
+   {
+    "text": "Ask the developers to select the items they consider most valuable.",
+    "correct": false,
+    "why": "Developers decide how the work is done; which items matter most to the business is the product owner's decision."
+   },
+   {
+    "text": "Postpone sprint planning until she feels ready to order the backlog.",
+    "correct": false,
+    "why": "Postponing defers the problem and idles the team; coaching her today lets planning go ahead tomorrow."
+   }
+  ],
+  "rules": [
+   "R16",
+   "R10"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "hints": [
+   {
+    "label": "Stem",
+    "text": "A plain **what should the scrum master do**: the single best action, no 'first' and no 'not'."
+   },
+   {
+    "label": "Approach",
+    "text": "**Sprints**, **product owner**, **product backlog**, scrum master: agile."
+   }
+  ],
+  "exception": "The scrum master or project manager does not prioritise for an indecisive product owner; they coach the product owner or get them engaged.",
+  "trap": "When you know the product well, ordering the list yourself is the quickest way to keep things moving. It also leaves the product owner no more able to do it next time."
+ },
+ {
+  "id": "m6-q02",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A university is building an online admissions portal in two-week sprints. The sprint goal is that applicants can submit a complete application online. On day four the product owner asks to swap a planned summary page for an upload-status indicator that an open day next week makes more valuable. The developers confirm that the swap does not endanger the sprint goal. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Ask the product owner to order the new item in the backlog for later.",
+    "correct": false,
+    "why": "Deferral protects a sprint goal that is in danger; here the developers confirm it is not, so the value would be delayed for no reason."
+   },
+   {
+    "text": "Advise the product owner to cancel the sprint and plan a new one.",
+    "correct": false,
+    "why": "Cancelling is for a sprint goal that has become obsolete; this goal is still valid and still achievable."
+   },
+   {
+    "text": "Support the developers and the product owner in agreeing the swap.",
+    "correct": true,
+    "why": "Sprint scope may be renegotiated between the developers and the product owner while the sprint goal is not endangered."
+   },
+   {
+    "text": "Tell the developers to add the indicator and keep the summary page.",
+    "correct": false,
+    "why": "That adds work without removing any; nobody has confirmed that both fit, so it puts the sprint goal at risk."
+   }
+  ],
+  "rules": [
+   "R16"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m6-1",
+  "exception": "Sprint scope can be clarified and renegotiated between the developers and the product owner during the sprint, as long as the sprint goal is not endangered.",
+  "trap": "Many teams treat the sprint backlog as frozen once the sprint starts, so sending every request to a later sprint feels disciplined. The sprint goal is what is protected, not each planned item."
+ },
+ {
+  "id": "m6-q03",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A university is building an online admissions portal in two-week sprints. The sprint goal is that applicants can submit a complete application online. On day four the product owner asks to swap a planned summary page for an upload-status indicator that an open day next week makes more valuable. The developers find that taking the indicator on now would mean the sprint goal is not met. The product owner confirms that the goal is still valid. What should the scrum master do?",
+  "options": [
+   {
+    "text": "Ask the product owner to order the new item in the backlog for later.",
+    "correct": true,
+    "why": "The change would endanger a sprint goal that is still valid, so the item goes to the product backlog and the product owner decides its order."
+   },
+   {
+    "text": "Advise the product owner to cancel the sprint and plan a new one.",
+    "correct": false,
+    "why": "Cancelling is for a sprint goal that has become obsolete; the product owner has confirmed that this goal is still valid."
+   },
+   {
+    "text": "Support the developers and the product owner in agreeing the swap.",
+    "correct": false,
+    "why": "Renegotiating sprint scope is acceptable only while the sprint goal is safe; the developers have found that this swap would cost the goal."
+   },
+   {
+    "text": "Ask the developers to work extra hours so that the goal and the item fit.",
+    "correct": false,
+    "why": "Overloading the team to absorb new scope trades away its focus and quality instead of protecting the sprint goal."
+   }
+  ],
+  "rules": [
+   "R16",
+   "R08"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m6-1",
+  "trap": "When the product owner personally asks and the business reason is good, accommodating the request feels like being responsive. Here the same people who could agree a swap have established that it costs the sprint goal."
+ },
+ {
+  "id": "m6-q04",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A museum is developing a visitor-guide app in three-week iterations. The curators, who are the main users, give vague and changing descriptions of what the guide should do, and the product owner cannot turn them into clear backlog items. The product owner suggests pausing development for two months to write a complete requirements specification with the curators. What should the project manager recommend?",
+  "options": [
+   {
+    "text": "Agree to the pause so that requirements are complete before work resumes.",
+    "correct": false,
+    "why": "The curators cannot describe their needs in the abstract; two months of specification delays the feedback that would clarify them."
+   },
+   {
+    "text": "Ask the developers to build the features they judge most useful to visitors.",
+    "correct": false,
+    "why": "What to build is the business's decision; the developers would be guessing, with nothing checked against the curators."
+   },
+   {
+    "text": "Send the curators a detailed questionnaire about the functions they need.",
+    "correct": false,
+    "why": "A questionnaire asks again for what the curators have been unable to put into words, and gives them nothing to react to."
+   },
+   {
+    "text": "Build a simple prototype of one tour and review it with the curators.",
+    "correct": true,
+    "why": "Unclear requirements are clarified by delivering something small early and collecting feedback on it."
+   }
+  ],
+  "rules": [
+   "R17"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 2,
+  "pmbok8": "CHECK",
+  "difficulty": 1,
+  "pair": null,
+  "trap": "When requirements are vague, engineers tend to stop and write them down properly first. People who cannot describe what they want can usually say what is wrong with something they are shown."
+ },
+ {
+  "id": "m6-q05",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "An energy supplier is rolling out smart meters. A contractor installs and configures the meters under a fixed-price contract with a specified scope. The customer app is developed in-house in two-week sprints with a product owner. The product owner wants the app to show consumption per half hour instead of per day. The meters already transmit half-hourly data, so only the app is affected. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the product owner to add the item to the backlog and order it.",
+    "correct": true,
+    "why": "The change stays inside the adaptive component, so that component's governance applies: the backlog, ordered by the product owner."
+   },
+   {
+    "text": "Raise a change request under the meter contract's change control process.",
+    "correct": false,
+    "why": "Formal change control governs the contractual part; the stem says the contract's scope is not touched."
+   },
+   {
+    "text": "Ask the developers to include the new display in the current sprint.",
+    "correct": false,
+    "why": "This skips the product owner's ordering and changes the running sprint without the developers and product owner agreeing it."
+   },
+   {
+    "text": "Escalate the request to the project sponsor for a decision on scope.",
+    "correct": false,
+    "why": "A backlog item in the agile component is the product owner's decision; escalating it hands upward a decision that is already owned."
+   }
+  ],
+  "rules": [
+   "R18",
+   "R16"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m6-2",
+  "trap": "With a fixed-price contract in the project, routing every change through formal change control feels like the safe choice. Check first which component the change touches."
+ },
+ {
+  "id": "m6-q06",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "An energy supplier is rolling out smart meters. A contractor installs and configures the meters under a fixed-price contract with a specified scope. The customer app is developed in-house in two-week sprints with a product owner. The product owner wants the app to show consumption per half hour instead of per day. The product owner has placed the item in the backlog. The contract specifies meters that transmit daily totals only, and the contractor estimates two weeks' work to reconfigure them. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the developers to build the display now so that it is ready in time.",
+    "correct": false,
+    "why": "The display depends on data the meters are not contracted to deliver; building it settles nothing about the contract change."
+   },
+   {
+    "text": "Ask the contractor to reconfigure the meters while the paperwork follows.",
+    "correct": false,
+    "why": "That starts work on contractual scope before the change has been approved."
+   },
+   {
+    "text": "Raise a change request under the contract's change control process.",
+    "correct": true,
+    "why": "The backlog item now touches the fixed-price contract's specified scope, so that part needs formal change control as well."
+   },
+   {
+    "text": "Leave the decision to the product owner, who orders the backlog.",
+    "correct": false,
+    "why": "The product owner's authority covers the backlog, not the specified scope of a fixed-price contract."
+   }
+  ],
+  "rules": [
+   "R18",
+   "R13"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m6-2",
+  "exception": "A change in the agile part that touches a contractual baseline needs formal change control as well.",
+  "trap": "Once an item sits in the backlog it looks as if the agile process has dealt with it. The backlog cannot authorise a change to what a contractor is contracted to deliver."
+ },
+ {
+  "id": "m6-q07",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "An insurance company has chosen a claims-handling improvement as its first agile project. The seven team members have always worked from detailed predictive plans and none has had agile training. Several of them tell the project manager they are unsure how to work without a detailed plan. The sponsor wants the first sprint to start on Monday. What should the project manager do first?",
+  "options": [
+   {
+    "text": "Start the sprint on Monday and coach the team through its first events.",
+    "correct": false,
+    "why": "With no training and no check of readiness, this starts agile by decree; coaching builds on preparation that has not happened yet."
+   },
+   {
+    "text": "Assess the team's readiness and arrange training before the first sprint.",
+    "correct": true,
+    "why": "A team moves to agile step by step: readiness is assessed and people are trained before they are expected to work in sprints."
+   },
+   {
+    "text": "Give the team a detailed plan for the first three sprints to ease the change.",
+    "correct": false,
+    "why": "A detailed plan handed to the team keeps the predictive habit in place and leaves the team no better prepared."
+   },
+   {
+    "text": "Ask the sponsor to move the project back to a predictive approach for now.",
+    "correct": false,
+    "why": "The doubts come from lack of preparation; abandoning the chosen approach avoids the preparation instead of doing it."
+   }
+  ],
+  "rules": [
+   "R19"
+  ],
+  "approach": "agile",
+  "domain": "Business Environment",
+  "task": 7,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": "P-m6-3",
+  "trap": "A keen sponsor and a fixed start date make 'learn by doing' sound practical. An untrained team in its first sprint mostly learns that the new way does not work."
+ },
+ {
+  "id": "m6-q08",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "An insurance company decided to adopt agile after two successful pilot projects. A claims-handling improvement is now starting, and its seven team members, used to detailed predictive plans, completed agile training last month. Several of them tell the project manager they are unsure how to work without a detailed plan. The sponsor suggests running one more pilot with a smaller team first. What should the project manager do?",
+  "options": [
+   {
+    "text": "Agree to a further pilot with a smaller team before this project starts.",
+    "correct": false,
+    "why": "The organisation has already piloted, decided and trained; another pilot delays the project without making this team any readier."
+   },
+   {
+    "text": "Give the team a detailed plan for the first three sprints to ease the change.",
+    "correct": false,
+    "why": "A detailed plan handed to the team keeps the predictive habit in place, and the team does not learn to plan its own work."
+   },
+   {
+    "text": "Ask the sponsor to move the project back to a predictive approach for now.",
+    "correct": false,
+    "why": "Doubt at the start of a change is expected; switching back gives up a decision the organisation has prepared for."
+   },
+   {
+    "text": "Start the first sprint and coach the team through its early events.",
+    "correct": true,
+    "why": "The decision is made and the team is trained, so the task now is to coach and support the team as it starts."
+   }
+  ],
+  "rules": [
+   "R19",
+   "R10"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": "P-m6-3",
+  "exception": "If the organisation has already decided and trained, the task is to coach and support, not to re-run a pilot.",
+  "trap": "When people voice doubts, more preparation feels like the considerate response. After pilots and training, the doubts are answered by supported practice."
+ },
+ {
+  "id": "m6-q09",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "case": {
+   "id": "C-m6",
+   "text": "A pharmaceutical manufacturer is building a new sterile filling line. The cleanroom and the filling equipment are designed, installed and validated under a baselined plan with a regulator-approved design. The batch-record software that operators will use on the line is developed by an internal team in two-week sprints, with the production supervisor as product owner."
+  },
+  "stem": "The quality director finds it confusing that the two parts of the project are run differently. She asks the project manager to bring the software team under the baselined plan too, with a fixed specification and phase gates, so that the whole project is managed in one way. The operators' needs for the software are still emerging. What should the project manager do?",
+  "options": [
+   {
+    "text": "Move the software team to the baselined plan to give the project one method.",
+    "correct": false,
+    "why": "This forces one method on the whole project for consistency, although the software requirements are still emerging."
+   },
+   {
+    "text": "Move the equipment work into sprints so that both parts use a backlog.",
+    "correct": false,
+    "why": "The equipment has a regulator-approved design and formal validation; it needs its baseline and formal change control."
+   },
+   {
+    "text": "Explain to her why each part keeps the approach that fits its work.",
+    "correct": true,
+    "why": "In a hybrid project each component keeps its own governance; a stakeholder who is uneasy about that is engaged and informed."
+   },
+   {
+    "text": "Ask the sponsor to decide which single approach the project should use.",
+    "correct": false,
+    "why": "This hands upward a tailoring question the project manager can answer, and it accepts that there must be a single method."
+   }
+  ],
+  "rules": [
+   "R18",
+   "R19"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "Do not force one method on the whole project for the sake of consistency.",
+  "trap": "One method for the whole project looks tidy and is easier to report on. Uniformity is not a goal in itself; the approach follows the nature of each component."
+ },
+ {
+  "id": "m6-q10",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "case": {
+   "id": "C-m6",
+   "text": "A pharmaceutical manufacturer is building a new sterile filling line. The cleanroom and the filling equipment are designed, installed and validated under a baselined plan with a regulator-approved design. The batch-record software that operators will use on the line is developed by an internal team in two-week sprints, with the production supervisor as product owner."
+  },
+  "stem": "Operators who tried the batch-record software at a training session say that several screens do not match how they work on the line. Until now each increment has been shown to the product owner alone. The product owner agrees that the operators' input is needed. What should the project manager do?",
+  "options": [
+   {
+    "text": "Invite the operators to the sprint reviews to give feedback on each increment.",
+    "correct": true,
+    "why": "Product feedback belongs in the sprint review, where the people who will use the increment can inspect it."
+   },
+   {
+    "text": "Invite the operators to the next retrospective to give feedback on the screens.",
+    "correct": false,
+    "why": "The retrospective is about how the team works; feedback on the product belongs in the sprint review."
+   },
+   {
+    "text": "Raise a change request to redesign the screens that the operators criticised.",
+    "correct": false,
+    "why": "The software is the adaptive component; changes to it go into the backlog for the product owner to order."
+   },
+   {
+    "text": "Ask the operators to submit their comments on the screens in a written report.",
+    "correct": false,
+    "why": "A written report is a slower and poorer feedback loop than letting the operators see working software."
+   }
+  ],
+  "rules": [
+   "R17",
+   "R18"
+  ],
+  "approach": "hybrid",
+  "domain": "Process",
+  "task": 3,
+  "pmbok8": "CHECK",
+  "difficulty": 3,
+  "pair": null,
+  "exception": "Product feedback belongs in the sprint review; the retrospective is for how the team works.",
+  "trap": "Both events sound like 'the meeting where we look back', and in a regulated plant a change request feels like the proper route for any complaint. Match the feedback to the event and the change to the component."
+ },
+ {
+  "id": "m6-q11",
+  "pool": "module",
+  "module": "m6",
+  "type": "multi",
+  "stem": "A logistics company is developing a parcel-tracking service in two-week sprints with a product owner. The finance controller, who is used to predictive projects, says he cannot forecast spending without a fixed 18-month task plan. He asks the project manager to replace the backlog with such a plan and has stopped attending sprint reviews. Which two actions should the project manager take? (Choose two)",
+  "options": [
+   {
+    "text": "Meet the controller to understand what he needs for his forecasts.",
+    "correct": true,
+    "why": "A stakeholder who resists agile is engaged, starting with a conversation about the need behind the demand."
+   },
+   {
+    "text": "Convert the backlog into a fixed 18-month task plan as he requests.",
+    "correct": false,
+    "why": "Switching back to satisfy one stakeholder's habit obeys the resistance instead of addressing his need."
+   },
+   {
+    "text": "Show him how the release roadmap and reviews support his forecasting.",
+    "correct": true,
+    "why": "He is educated in how the agile approach gives him the visibility he is used to getting from a task plan."
+   },
+   {
+    "text": "Send financial reports to the sponsor alone until the first release.",
+    "correct": false,
+    "why": "This bypasses the controller, who remains a stakeholder with a legitimate need for financial information."
+   },
+   {
+    "text": "Ask the sponsor to instruct the controller to accept the agile approach.",
+    "correct": false,
+    "why": "An instruction from above imposes agile by decree and hands the project manager's own engagement work upward."
+   }
+  ],
+  "rules": [
+   "R19",
+   "R22"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "exception": "A stakeholder who resists agile is engaged and educated, not bypassed and not obeyed by switching back.",
+  "trap": "A controller who withholds support is a strong reason to give him the plan he asks for, and a sponsor's instruction is a quick way round him. Neither leaves him understanding or supporting the approach."
+ },
+ {
+  "id": "m6-q12",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A software team at a tax authority builds an e-filing service in two-week sprints. To save the developers' time, the solution architect, who does not build the items, sizes every backlog item alone before sprint planning. In four consecutive sprints the team has finished barely half of what was planned, and the developers say the sizes do not reflect the real work. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the architect to add a safety margin to each of the estimates.",
+    "correct": false,
+    "why": "A margin pads a guess; the estimates would still come from someone who does not do the work."
+   },
+   {
+    "text": "Plan half as many items per sprint until the completion rate recovers.",
+    "correct": false,
+    "why": "That makes the plan look achievable but treats the symptom; the sizes would still not reflect the real work."
+   },
+   {
+    "text": "Review each developer's output to find where the time is being lost.",
+    "correct": false,
+    "why": "The stem gives the cause as the estimating, so searching for a slow individual misplaces the problem."
+   },
+   {
+    "text": "Have the developers estimate the backlog items during refinement.",
+    "correct": true,
+    "why": "The people who do the work estimate it; in refinement they can also split items that are too large to size."
+   }
+  ],
+  "rules": [
+   "R11",
+   "R05"
+  ],
+  "approach": "agile",
+  "domain": "Process",
+  "task": 8,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "Letting one senior person estimate looks efficient and protects the developers' time. Estimates from someone who does not do the work cost more time later, in sprints that fail."
+ },
+ {
+  "id": "m6-q13",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A city council is developing a citizen-reporting app in two-week sprints with a product owner. Every backlog item delivered so far has met its acceptance criteria, yet at three sprint reviews council stakeholders have said the increments miss the point. When the project manager asks, the product owner and each developer describe the purpose of the app differently. What should the project manager do?",
+  "options": [
+   {
+    "text": "Ask the product owner to write more detailed acceptance criteria per item.",
+    "correct": false,
+    "why": "The items already meet their criteria; the gap is in the shared purpose behind the items."
+   },
+   {
+    "text": "Facilitate a session for the team and stakeholders to agree the vision.",
+    "correct": true,
+    "why": "The cause is known: no shared understanding of the purpose. It is addressed with the people involved, team and stakeholders together."
+   },
+   {
+    "text": "Write a product vision statement and present it at the next daily meeting.",
+    "correct": false,
+    "why": "A vision written by the project manager alone is one more version of the purpose, not one the team and stakeholders share."
+   },
+   {
+    "text": "Analyse the review feedback further to find why stakeholders are unhappy.",
+    "correct": false,
+    "why": "The stem already gives the cause, so more analysis delays acting on it."
+   }
+  ],
+  "rules": [
+   "R05",
+   "R11"
+  ],
+  "approach": "agile",
+  "domain": "People",
+  "task": 1,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "When stakeholders reject increments, tightening the specification of each item is the usual reflex. Items can be built exactly as specified and still serve a purpose nobody agreed."
+ },
+ {
+  "id": "m6-q14",
+  "pool": "module",
+  "module": "m6",
+  "type": "single",
+  "stem": "A port operator is automating a container terminal. The crane installation follows a baselined schedule, while the yard-planning software is developed in two-week sprints. Backlog items regularly wait several days for two database specialists who report to the IT operations manager and are shared with other projects. The developers have raised this as an impediment at three consecutive retrospectives. What should the project manager do?",
+  "options": [
+   {
+    "text": "Escalate the impediment to the sponsor and request dedicated specialists.",
+    "correct": false,
+    "why": "A resource problem with shared staff goes first to their functional manager; nothing in the stem says that has been tried."
+   },
+   {
+    "text": "Ask the developers to select fewer items that need database work.",
+    "correct": false,
+    "why": "That makes the team work around an impediment that the specialists' own unit could remove."
+   },
+   {
+    "text": "Ask the two specialists to give this project's items priority over others.",
+    "correct": false,
+    "why": "Their priorities are set by their manager; going round him puts the specialists in conflict with their other commitments."
+   },
+   {
+    "text": "Negotiate dedicated specialist time with the IT operations manager.",
+    "correct": true,
+    "why": "Shared specialists are a resource matter for their functional manager; the project manager negotiates with him to remove the impediment."
+   }
+  ],
+  "rules": [
+   "R07",
+   "R10"
+  ],
+  "approach": "hybrid",
+  "domain": "Business Environment",
+  "task": 4,
+  "pmbok8": "CHECK",
+  "difficulty": 2,
+  "pair": null,
+  "trap": "An impediment raised three times feels serious enough for the sponsor. The person who can remove it is the specialists' own manager, and asking him is negotiation, not escalation."
+ }
+]
