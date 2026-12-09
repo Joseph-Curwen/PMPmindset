@@ -1,0 +1,303 @@
+[
+ {
+  "id": "m8-q01",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R23/R07 with R01/R04 exception: analysis done and business case no longer holds, so evidence and recommendation go to the sponsor."
+ },
+ {
+  "id": "m8-q02",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R23: the PM checked and the business case still holds, so continue and review value at the planned phase gate."
+ },
+ {
+  "id": "m8-q03",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception and R04: report only on facts; clarify first as it may be a misunderstanding (policy covers confirmed breaches only)."
+ },
+ {
+  "id": "m8-q04",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24/R07: the breach is confirmed by the developer's own admission, so it is reported through the channel the policy names."
+ },
+ {
+  "id": "m8-q05",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R25/R04: assess the impact of the external change on backlog and people first; do not wait to be told, do not escalate without analysis."
+ },
+ {
+  "id": "m8-q06",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R25 exception and R07: impact is assessed and charter objectives/budget no longer fit, so it is a governance decision with options and recommendation."
+ },
+ {
+  "id": "m8-q07",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 exception and R20: a regulation that may change is a risk - record and analyse before responding."
+ },
+ {
+  "id": "m8-q08",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06/R04/R23/R13: neither accept nor refuse by reflex; assess the energy effect against the business case, then use the contract's change control (R18)."
+ },
+ {
+  "id": "m8-q09",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05/R25/R23: cause of non-adoption is unknown, so find the root cause with the people who do the work before choosing a fix."
+ },
+ {
+  "id": "m8-q10",
+  "answer": "BD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24 AI exception: protect confidential data per policy (approved internal tool) and verify the output, since the PM stays accountable."
+ },
+ {
+  "id": "m8-q11",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24: a real or apparent conflict of interest is disclosed and the PM steps back; not quietly staying objective."
+ },
+ {
+  "id": "m8-q12",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R21 exception: a member leaving means knowledge transfer before they go; pairing from now transfers it during the three sprints of interface work (R10)."
+ },
+ {
+  "id": "m8-q13",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R22/R04: an unclear, sensitive objection is handled in conversation to understand it before replying or changing anything."
+ },
+ {
+  "id": "m8-q14",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R04 exception: an identified risk occurred with an approved response and contingency, so execute it and update the logs."
+ },
+ {
+  "id": "rv-a-01",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R01: 'first' with a new claim - understand the requirement with compliance and the product owner before backlog action (R16)."
+ },
+ {
+  "id": "rv-a-02",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R01 'should have done' asks for prevention; R22: identify and engage stakeholders early and continuously."
+ },
+ {
+  "id": "rv-a-03",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09 agile exception and R16: cause known, no critical path; the lever is release scope/backlog priority with the product owner."
+ },
+ {
+  "id": "rv-a-04",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R17/R02: in agile the inspection and feedback point is the sprint review, not a phase gate or the retrospective; R19 engage and educate."
+ },
+ {
+  "id": "rv-a-05",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24: conflict of interest is disclosed and the PM refrains from the decision."
+ },
+ {
+  "id": "rv-a-06",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07 exception/R20: a risk outside the project's scope and authority is escalated to its owner with analysis."
+ },
+ {
+  "id": "rv-a-07",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R04/R06: an unverified claim - review the data with the people involved before acting; product owner decides order (R16)."
+ },
+ {
+  "id": "rv-a-08",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R01/R04 exception and R14/R22: nonconformance is confirmed and the agreement prescribes written rejection, so follow it."
+ },
+ {
+  "id": "rv-a-09",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24/R08/R04 exception: immediate danger to people - make it safe first, analyse afterwards."
+ },
+ {
+  "id": "rv-a-10",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05: recurring, unexplained fault with disputed cause - find the root cause with those doing the work rather than treat the symptom."
+ },
+ {
+  "id": "rv-a-11",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R05 exception and R10/R11: cause already known and the team agreed the fix; act on it and support the team."
+ },
+ {
+  "id": "rv-a-12",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06/R13: do not refuse or agree by reflex; assess the impact first, then the change request goes to the CCB."
+ },
+ {
+  "id": "rv-a-13",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R24/R08: false reporting is unethical and refused, with a compliant alternative - honest report plus recovery plan."
+ },
+ {
+  "id": "rv-a-14",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R06 exception and R13: the request was properly assessed and rejected by the change authority and nothing is new, so the scope stands."
+ },
+ {
+  "id": "rv-a-15",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20: identified risk with approved response; the PM uses contingency without further approval."
+ },
+ {
+  "id": "rv-a-16",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R20/R07 with R01 exception: unidentified event, analysis done, funds beyond budget are the sponsor's - request management reserve with the analysis."
+ },
+ {
+  "id": "rv-a-17",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R07 exception: a matrix resource problem goes to the functional manager as negotiation, not escalation; R08 do not just accept delay."
+ },
+ {
+  "id": "rv-a-18",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10/R08: remove the impediment now by working with the unit that can remove it; do not defer to the retrospective."
+ },
+ {
+  "id": "rv-a-19",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08/R16/R17: a non-urgent idea waits for the sprint review/backlog; the sprint goal is protected and the idea is not refused."
+ },
+ {
+  "id": "rv-a-20",
+  "answer": "AC",
+  "confidence": "high",
+  "also": null,
+  "reason": "R08 exception: recovery impossible within authority - report the delay honestly and raise a change request (R13)."
+ },
+ {
+  "id": "rv-a-21",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09 exception: a delay within float needs no recovery; fixed budget means do not buy time."
+ },
+ {
+  "id": "rv-a-22",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R09: critical path affected, budget fixed with no reserve, so fast-track rather than crash; R08 forbids simply accepting the delay."
+ },
+ {
+  "id": "rv-a-23",
+  "answer": "BD",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10: private, supportive conversation and psychological safety; R05: blameless root cause with the team."
+ },
+ {
+  "id": "rv-a-24",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception: repeated violations after coaching follow the organisation's formal process."
+ },
+ {
+  "id": "rv-a-25",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R10 exception/R19: a team new to agile needs more direction for a while, with coaching towards self-organisation."
+ },
+ {
+  "id": "rv-a-26",
+  "answer": "D",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11: in agile the team self-organises and owns how; R19: engage and educate the stakeholder rather than obey."
+ },
+ {
+  "id": "rv-a-27",
+  "answer": "A",
+  "confidence": "high",
+  "also": null,
+  "reason": "R11 exception/R16: order of what to build belongs to the product owner; the developers may propose, and the PM does not prioritise."
+ },
+ {
+  "id": "rv-a-28",
+  "answer": "C",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12 exception: healthy disagreement with progress intact - do not intervene, observe."
+ },
+ {
+  "id": "rv-a-29",
+  "answer": "B",
+  "confidence": "high",
+  "also": null,
+  "reason": "R12 exception: conflict now threatens the goal and deadline and has turned personal - the PM steps in and facilitates collaboration; forcing is not the default."
+ }
+]
