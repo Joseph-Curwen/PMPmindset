@@ -12,11 +12,14 @@
 - [x] Step 5: Modules 2–8, final exam (40), review pool (66) written; 211 questions; `npm run validate -- --strict` passes.
 - [x] Step 6 (partly): PMI audit batches B1–B6 (`audit/parts/AUDIT_B*.md`), all 37 fixes applied (`audit/parts/FIXLOG_B*.json`); cold-answer tests b1–b7 all match (`audit/parts/cold_b*.json`); functional test passes (`scripts/functional-test.mjs`); screenshots in `design/screenshots/`; `content/CHECK_LIST.md` written.
 
+- [x] Step 6: re-audit (`audit/parts/REAUDIT.md`) and UX review (`audit/UX_REVIEW.md`) done and fixes applied; `audit/AUDIT_REPORT.md`, `audit/CONTENT_CHECKS.md` written; version 1.0.0.
+- [x] Step 7 (partly): `HANDOVER.md` written.
+
 ## In progress
-- [ ] Step 6: re-audit of changed items (`audit/parts/REAUDIT.md`) and independent UX review (`audit/UX_REVIEW.md`) — apply their fixes, then compile `audit/AUDIT_REPORT.md` and `audit/CONTENT_CHECKS.md` (`npm run validate -- --strict --report`).
+- [ ] UX follow-up check (appended to `audit/UX_REVIEW.md`); fix anything it reports.
 
 ## Next
-- Step 7: final build green on Actions, APK in Release, write `HANDOVER.md`.
+- Confirm the last Actions run is green (build + smoke) and the APK is in Release "latest"; fill in section 9 of `HANDOVER.md`.
 
 ## How to work on this repo
 - `npm run build` assembles `www/` from `app/` + `content/*.json`; `npm run validate` checks content; `node scripts/build-rulebook.mjs` regenerates RULEBOOK.md.
